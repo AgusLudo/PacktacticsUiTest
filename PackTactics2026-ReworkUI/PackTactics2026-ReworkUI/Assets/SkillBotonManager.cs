@@ -43,7 +43,23 @@ public class SkillBotonManager : MonoBehaviour
             {
                 checkIfHave(checkUser, slot);
             }
+            ArrangeVisibleActions();
             EvolutionBotton(checkUser);
+        }
+    }
+
+    private void ArrangeVisibleActions()
+    {
+        const float firstCenter = -916f;
+        const float spacing = 138f;
+        int visibleIndex = 0;
+        for (int slot = skills.Length - 1; slot >= 0; slot--)
+        {
+            var action = skills[slot];
+            if (!action || !action.gameObject.activeSelf) continue;
+            var rect = (RectTransform)action.transform;
+            rect.anchoredPosition = new Vector2(firstCenter + visibleIndex * spacing, rect.anchoredPosition.y);
+            visibleIndex++;
         }
     }
 

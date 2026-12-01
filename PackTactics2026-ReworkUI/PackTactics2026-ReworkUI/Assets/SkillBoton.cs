@@ -14,6 +14,7 @@ public struct Displayer
 
 public class SkillBoton : MonoBehaviour
 {
+    [SerializeField] private Sprite actionFrame;
     public Image thisImagen;
     public Button thisButton;
     public GenelarTextTranslader skillName;
@@ -108,7 +109,8 @@ public class SkillBoton : MonoBehaviour
 
         if (thisButton != null)
         {
-            thisButton.image.sprite = usar.myStats.misHabilidades[slotID].ReturnButtonSprite();
+            thisButton.image.sprite = actionFrame ? actionFrame : usar.myStats.misHabilidades[slotID].ReturnButtonSprite();
+            thisButton.image.type = Image.Type.Simple;
         }
 
         if (thisImagen != null)
