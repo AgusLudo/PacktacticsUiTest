@@ -995,6 +995,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e6196cbd9a260f34bac5df20b401037f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  energyGlyph: {fileID: 21300000, guid: cd4fa0aa934842a5907e374b71148250, type: 3}
+  damageGlyph: {fileID: 21300000, guid: cd4fa0aa934842a5907e374b71148251, type: 3}
   actionFrame: {fileID: 21300000, guid: fb51d52f00cc4294964a70578bfdcdd9, type: 3}
   thisImagen: {fileID: 5915610856342697788}
   thisButton: {fileID: 3312369945189346517}

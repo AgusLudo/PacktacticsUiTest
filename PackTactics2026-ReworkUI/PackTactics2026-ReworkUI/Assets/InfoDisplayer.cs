@@ -10,6 +10,7 @@ using TMPro;
 
 public class InfoDisplayer : MonoBehaviour
 {
+    [SerializeField] private Sprite retratoCachorroAlfa;
     public GameObject icono;
     public GameObject bandera;
     public GameObject iconator;
@@ -135,7 +136,11 @@ public class InfoDisplayer : MonoBehaviour
         {
             
             bandera.GetComponent<Image>().color = RecursosPersistentes.instancia.coloresEquipos[ficha.team].myColor ;
-            icono.GetComponent<Image>().sprite = ficha.myStats.miOrigen.estadisticaslvl0.icono;
+            var especie = ficha.myStats.miOrigen.estadisticaslvl0;
+            bool usarRetrato = retratoCachorroAlfa && string.Equals(especie.ReturnRace(Lenguage.Espaniol), "Cachorro alfa", StringComparison.OrdinalIgnoreCase);
+            var portrait = icono.GetComponent<Image>();
+            portrait.sprite = usarRetrato ? retratoCachorroAlfa : especie.icono;
+            portrait.preserveAspect = true;
             nombre.text = $"{ficha.myStats.name}";
             raza.LoadOptions(ficha.myStats.miOrigen.estadisticaslvl0.ReturnRace(), ficha.myStats.miOrigen.estadisticaslvl0.ReturnRace(Lenguage.Espaniol));
             nameTag.SetActive(nombre.text != ficha.myStats.miOrigen.estadisticaslvl0.ReturnRace(Lenguage.Espaniol));

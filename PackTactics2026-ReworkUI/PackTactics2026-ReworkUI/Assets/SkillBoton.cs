@@ -15,6 +15,8 @@ public struct Displayer
 public class SkillBoton : MonoBehaviour
 {
     [SerializeField] private Sprite actionFrame;
+    [SerializeField] private Sprite energyGlyph;
+    [SerializeField] private Sprite damageGlyph;
     public Image thisImagen;
     public Button thisButton;
     public GenelarTextTranslader skillName;
@@ -154,9 +156,9 @@ public class SkillBoton : MonoBehaviour
         int count = Visible(showEfectValue) + Visible(showSpecialCost) + Visible(showBasicCost);
         float width = 120f / Mathf.Max(1, count);
         float x = -(count - 1) * width / 2f;
-        PlaceValue(showEfectValue, ref x, width);
+        PlaceValue(showEfectValue, ref x, width, showEfectValue.displayBack && showEfectValue.displayBack.color == Color.red ? damageGlyph : null);
         PlaceValue(showSpecialCost, ref x, width);
-        PlaceValue(showBasicCost, ref x, width);
+        PlaceValue(showBasicCost, ref x, width, energyGlyph);
     }
 
     private static int Visible(Displayer value)
@@ -164,7 +166,7 @@ public class SkillBoton : MonoBehaviour
         return value.displayBack && value.displayText && value.displayBack.gameObject.activeSelf ? 1 : 0;
     }
 
-    private void PlaceValue(Displayer value, ref float x, float width)
+    private void PlaceValue(Displayer value, ref float x, float width, Sprite glyph = null)
     {
         if (Visible(value) == 0) return;
         var badge = value.displayBack.rectTransform;
@@ -178,6 +180,15 @@ public class SkillBoton : MonoBehaviour
         label.enableAutoSizing = true;
         label.fontSizeMin = 11;
         label.fontSizeMax = 19;
+        if (glyph)
+        {
+            value.displayBack.sprite = glyph;
+            value.displayBack.color = Color.white;
+            Place(badge, x - 12, -56, 18, 24);
+            Place(label.rectTransform, 24, 0, 31, 29);
+            label.color = new Color32(249, 232, 193, 255);
+        }
+        else label.color = Color.black;
         label.raycastTarget = false;
         x += width;
     }
