@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class FlagManager : MonoBehaviour
 {
+    [SerializeField] private Sprite blueFlag, redFlag, blueBanner, redBanner;
     public FlagSistem[] teamFlags;
     
     public FlagSistem littleFlag;
@@ -15,7 +16,10 @@ public class FlagManager : MonoBehaviour
             if (teamFlags[ID - 1])
             {
                 teamFlags[ID - 1].gameObject.SetActive(true);
-                teamFlags[ID - 1].UpdateFlag(generalFlag, iconFlag);
+                Sprite fabric = generalFlag;
+                if (blueBanner && generalFlag == blueFlag) fabric = blueBanner;
+                if (redBanner && generalFlag == redFlag) fabric = redBanner;
+                teamFlags[ID - 1].UpdateFlag(fabric, iconFlag);
             }
 
         }
