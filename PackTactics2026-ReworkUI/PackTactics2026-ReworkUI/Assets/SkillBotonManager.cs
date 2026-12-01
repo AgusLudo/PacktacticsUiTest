@@ -35,17 +35,16 @@ public class SkillBotonManager : MonoBehaviour
         if(!myManager) myManager = TileManager.instance;
         if (!myManager) myManager = FindObjectOfType<TileManager>();
         skillCount = 0;
-        if(checkUser)if (checkUser.CanActNow())
+        if (checkUser && checkUser.CanActNow())
         {
             skillCount = checkUser.myStats.misHabilidades.Length;
             //Debug.Log("wassCalled");
-            checkIfHave(checkUser, 0);
-            checkIfHave(checkUser, 1);
-            checkIfHave(checkUser, 2);
-            checkIfHave(checkUser, 3);
+            for (int slot = 0; slot < skills.Length; slot++)
+            {
+                checkIfHave(checkUser, slot);
+            }
             EvolutionBotton(checkUser);
         }
-        
     }
 
     public void Update()
@@ -56,13 +55,11 @@ public class SkillBotonManager : MonoBehaviour
         {
             if (Input.GetKeyDown(k))
             {
-                if((skillCount - slot -1) >= 0 || skills.Length > (skillCount - slot - 1)) if(skills[(skillCount - slot - 1)])
+                int index = skillCount - slot - 1;
+                if (index >= 0 && index < skills.Length && skills[index] && skills[index].gameObject.activeSelf)
                 {
-                        if (skills[(skillCount - slot - 1)].gameObject.activeSelf)
-                        {
-                            myManager.testSkill(skillCount - slot - 1);
-                            return;
-                        }
+                    myManager.testSkill(index);
+                    return;
                 }
             }
             slot += 1;
