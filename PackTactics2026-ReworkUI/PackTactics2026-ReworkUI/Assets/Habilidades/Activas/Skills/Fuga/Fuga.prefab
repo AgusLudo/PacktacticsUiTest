@@ -48,8 +48,8 @@ MonoBehaviour:
   Descripcion: 
   skillName: Fuga
   particles: {fileID: 0}
-  myIcon: {fileID: 21300000, guid: e5c2a91b43946504790fa89f41156068, type: 3}
-  iconoBoton: {fileID: 21300000, guid: 507b831d62ab83441baa7564c37a5033, type: 3}
+  myIcon: {fileID: 21300000, guid: cc909482db424ebeb9b1b7721e2d7eb5, type: 3}
+  iconoBoton: {fileID: 21300000, guid: fb51d52f00cc4294964a70578bfdcdd9, type: 3}
   soundName: 
   defaulTSprite: {fileID: 21300000, guid: 289703fa9977c11448729ed710f29ae6, type: 3}
   IAValue: 2

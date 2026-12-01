@@ -1009,7 +1009,7 @@ MonoBehaviour:
     displayText: {fileID: 7218822265931406681}
   slotID: 0
   colors:
-  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0.55, g: 0.55, b: 0.55, a: 1}
   - {r: 1, g: 1, b: 1, a: 1}
   chosenFeedBack: {fileID: 8859418276259390357}
 --- !u!114 &8996988628895123731
@@ -1170,7 +1170,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 4237b31e197d20c41849f0c7909e4a9e, type: 3}
+  m_Sprite: {fileID: 21300000, guid: cb3025717ded4d509f41e31512d373c4, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1

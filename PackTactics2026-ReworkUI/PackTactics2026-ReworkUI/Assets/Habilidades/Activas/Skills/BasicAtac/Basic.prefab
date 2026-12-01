@@ -48,8 +48,8 @@ MonoBehaviour:
   Descripcion: 
   skillName: "Rasgu\xF1o"
   particles: {fileID: 8430919059254772647, guid: 70be893217017e04ca7dffbd12a4eae2, type: 3}
-  myIcon: {fileID: 21300000, guid: efc25faeab57e6c4982a23fe0ce6a40a, type: 3}
-  iconoBoton: {fileID: 21300000, guid: 507b831d62ab83441baa7564c37a5033, type: 3}
+  myIcon: {fileID: 21300000, guid: 6a98febec8594bd3b78e531b0b094ad6, type: 3}
+  iconoBoton: {fileID: 21300000, guid: fb51d52f00cc4294964a70578bfdcdd9, type: 3}
   soundName: Hit
   defaulTSprite: {fileID: 21300000, guid: 289703fa9977c11448729ed710f29ae6, type: 3}
   IAValue: 7
