@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d60d1f1269d013946b050abcf6b6df48, type: 3}
+  m_Name: Ardilla
+  m_EditorClassIdentifier: 
+  estadisticaslvl0:
+    myFactions:
+    - {fileID: 11400000, guid: 8b7e348828983b748994b920f5b98001, type: 2}
+    - {fileID: 11400000, guid: 5f56efc6c6a17e34b9c531e1e2af9e88, type: 2}
+    MyEvo:
+      evolution: {fileID: 11400000, guid: 72edbcd1c2acc2b4f946cb9eee0d3a12, type: 2}
+      lvlNeeded: 10
+    preEvolution: {fileID: 11400000, guid: 43621c2a6d9f6014490b05d23b217aaa, type: 2}
+    razaCriatura: Ardilla
+    translatedRace:
+    - lenguage: 0
+      description: Ardilla
+    - lenguage: 1
+      description: Squirl
+    posiblesNombresCriatura:
+    - Nueces
+    - Dientes
+    - Peludita
+    - Canelita
+    - Hammy
+    movimientosGenerales:
+    - {fileID: 4911666892351635637, guid: b37208c680732ed4d9b3e1c0bb17b707, type: 3}
+    - {fileID: 398092147910819459, guid: 398848d381b0c1149a395dc6cb93f16e, type: 3}
+    - {fileID: 8479273985392095181, guid: 19c69558b73b4e14bab90f2543335b40, type: 3}
+    - {fileID: 5368941978306332136, guid: 4ea1dd6c9a6cb6f4487c4ed84a2cde35, type: 3}
+    myPasiva: []
+    modelo:
+    - model: {fileID: -6468418925242706460, guid: 6e04a4848129323409ecf3924e192da9, type: 3}
+      rate: 5
+    factionModels: []
+    modeloBase: {fileID: 7815895941418553716, guid: 3dc17daba4a1f1f498d1a14a8cac7a2f, type: 3}
+    icono: {fileID: 21300000, guid: fff2728b3a7e910458816da1dbe70a67, type: 3}
+    fuerzaBasica: 10
+    magiaBasica: 10
+    destrezaBasica: 0
+    puntosDeAccion: 40
+    HPbase: 10
+    fuerzaPorNivel: 2
+    magiaPorNivel: 1
+    destrezaPorNivel: 0
+    puntosDeAccionPorNivel: 11
+    HPPorNivel: 7
+    experienciaPorNivel: 50
+    experienciaBase: 50
+    fichaPropia: {fileID: 0}
+    myOwnSounds:
+    - kind: 0
+      sound: SFX_SquirrelBunnyHurt
+    - kind: 2
+      sound: SquirrelBunnyDeath
+    evolutionStage: 2

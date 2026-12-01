@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d60d1f1269d013946b050abcf6b6df48, type: 3}
+  m_Name: Mine
+  m_EditorClassIdentifier: 
+  estadisticaslvl0:
+    myFactions:
+    - {fileID: 11400000, guid: e2dca1ffb3ec37b4a8dca067e549d0b9, type: 2}
+    - {fileID: 11400000, guid: 5f56efc6c6a17e34b9c531e1e2af9e88, type: 2}
+    - {fileID: 11400000, guid: 8bc55b9ff68d8ff4fabc132c928d7672, type: 2}
+    - {fileID: 11400000, guid: 316c09ee48988ed4fa2d49b8cd61a675, type: 2}
+    - {fileID: 11400000, guid: 158dfdbda2bebbc408ec906234b66c16, type: 2}
+    - {fileID: 11400000, guid: 57df0b7f95292e44d95096a2877a1ef4, type: 2}
+    MyEvo:
+      evolution: {fileID: 0}
+      lvlNeeded: 0
+    razaCriatura: GuardianDeLaCripta
+    posiblesNombresCriatura:
+    - Calaco
+    movimientosGenerales:
+    - {fileID: 8479273985392095181, guid: 19c69558b73b4e14bab90f2543335b40, type: 3}
+    myPasiva: []
+    modelo:
+    - model: {fileID: 919132149155446097, guid: 854189149f7a53c4daf3d82ab0821abb, type: 3}
+      rate: 0
+    modeloBase: {fileID: 7815895941418553716, guid: 3dc17daba4a1f1f498d1a14a8cac7a2f, type: 3}
+    icono: {fileID: 21300000, guid: d1ca2756228a1aa40b887e92942afb8d, type: 3}
+    fuerzaBasica: 1
+    magiaBasica: 1
+    destrezaBasica: 1
+    puntosDeAccion: 5
+    HPbase: 18
+    fuerzaPorNivel: 0
+    magiaPorNivel: 0
+    destrezaPorNivel: 0
+    puntosDeAccionPorNivel: 0
+    HPPorNivel: 0
+    experienciaPorNivel: 10
+    fichaPropia: {fileID: 0}
+    myOwnSounds: []

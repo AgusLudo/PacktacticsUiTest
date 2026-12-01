@@ -1,0 +1,212 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8497304251412007981
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7234848284425609498}
+  - component: {fileID: 4789574291186338664}
+  - component: {fileID: 2554173598138468706}
+  - component: {fileID: -6178807620573509679}
+  m_Layer: 0
+  m_Name: WR_C4_4
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7234848284425609498
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4789574291186338664
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d4b1f558acf5104bae89137201d31b1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  unlimitedStamine: 0
+  firstEndTurn: 1
+  beginingText:
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: "\xA1CHICOS!"
+    speaker: Lola
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: "\xA1ENCONTRE OTRA DE ESAS COSAS!"
+    speaker: Lola
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: Perfecto. nosotros nos la quedamos
+    speaker: ???
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: "\xBFquien eres tu?"
+    speaker: Huellitas
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: soy huesos y esa cosa es mia
+    speaker: Huesos
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: "\xBFsabes lo que es?"
+    speaker: Lola
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: no, pero ahora es mia
+    speaker: Huesos
+  halfwayText: []
+  failsText:
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: como les dije. mia
+    speaker: Huesos
+  winMesage:
+  - imageRigth: {fileID: 0}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: "\xA1LO LOGRE!"
+    speaker: Mordiscos
+  - imageRigth: {fileID: 0}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: la roca malvada ya es historia...
+    speaker: Mordiscos
+  - imageRigth: {fileID: 0}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: "no no. verdad... \xA1ACABE CON EL GRAN MOSNTRUO DE ROCA!"
+    speaker: Mordiscos
+  begining:
+  - coordinates: {x: 17, y: 7}
+    owner: 2
+    lvl: 2
+    unit: {fileID: 11400000, guid: 8180371e3592e07418cc3ca80bb84027, type: 2}
+    specialName: Huesos
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 1
+    specialSkin: {fileID: -7979351857852296566, guid: 55600c1c3f040164ca9a85fac44e95ab, type: 3}
+  - coordinates: {x: 16, y: 6}
+    owner: 2
+    lvl: 2
+    unit: {fileID: 11400000, guid: 8180371e3592e07418cc3ca80bb84027, type: 2}
+    specialName: Manchas
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 1
+    specialSkin: {fileID: -7979351857852296566, guid: c37a51941517e5e4fb3c5b91a83dc9f0, type: 3}
+  - coordinates: {x: 16, y: 7}
+    owner: 2
+    lvl: 1
+    unit: {fileID: 11400000, guid: 8180371e3592e07418cc3ca80bb84027, type: 2}
+    specialName: Domino
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 1
+    specialSkin: {fileID: -7979351857852296566, guid: 67ae723804302fa48ab98678196f8447, type: 3}
+  - coordinates: {x: 17, y: 11}
+    owner: 2
+    lvl: 1
+    unit: {fileID: 11400000, guid: 8180371e3592e07418cc3ca80bb84027, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 1
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 17, y: 10}
+    owner: 2
+    lvl: 1
+    unit: {fileID: 11400000, guid: 8180371e3592e07418cc3ca80bb84027, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 1
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 17, y: 12}
+    owner: 2
+    lvl: 1
+    unit: {fileID: 11400000, guid: 8180371e3592e07418cc3ca80bb84027, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 1
+    specialSkin: {fileID: 0}
+  cardSlots: 3
+  customMarket: []
+  cards: []
+  points: {x: 0, y: 1}
+  currenttry: 0
+  maxTry: 6
+  diplomaticT1: 01000100
+  diplomaticT2: 00010100
+  diplomaticT3: 01010100
+  diplomaticT4: 00000000
+  resetMap: 0
+  resetPoints: 0
+  resetCards: 0
+  haveIA: 0000010000
+  changeBeginin: []
+  savedManager: {fileID: 0}
+  checkeingChange: 0
+  movingCheck: 0
+  killCheck: 1
+  newChalengeDescription:
+  - Derrota a Huesos y el resto de su grupo
+  transitionListi:
+  - inverter: 1
+    win: 0
+    lose: 1
+    openScreenCover: 1
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: 2554173598138468706}
+    nextStep: {fileID: 4789574291186338664, guid: 54fcba61010cdf04e8ce5f5e5d7b0a52, type: 3}
+  - inverter: 0
+    win: 0
+    lose: 0
+    openScreenCover: 0
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: -6178807620573509679}
+    nextStep: {fileID: -6496516567940072292, guid: 6fbef71b3ce9ab74fa7e874f722655e4, type: 3}
+--- !u!114 &2554173598138468706
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e221b0ad04837d45814923d4f548b32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  team: 1
+--- !u!114 &-6178807620573509679
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 215dc54e74f5db24aa72a6f1a98d9f62, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 

@@ -1,0 +1,142 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8497304251412007981
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7234848284425609498}
+  - component: {fileID: 8603397608286076967}
+  - component: {fileID: -2251275602684706063}
+  m_Layer: 0
+  m_Name: WR_C4_2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7234848284425609498
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8603397608286076967
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8bb827fc2c7f22146bf9dbe0a047463f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  unlimitedStamine: 1
+  firstEndTurn: 1
+  beginingText:
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: "\xBFcomo te sientes?"
+    speaker: Lola
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: me siento... mas fuerte
+    speaker: Mordiscos
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: "\xA1ME PIDO LA SIGUIENTE!"
+    speaker: Huellitas
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: quizas podamos encontrar una en el bosque
+    speaker: Ojos azules
+  halfwayText: []
+  failsText: []
+  winMesage: []
+  begining: []
+  cardSlots: 3
+  customMarket: []
+  cards: []
+  points: {x: 0, y: 0}
+  currenttry: 0
+  maxTry: 0
+  diplomaticT1: 01000100
+  diplomaticT2: 01000100
+  diplomaticT3: 01000100
+  diplomaticT4: 00000000
+  resetMap: 0
+  resetPoints: 0
+  resetCards: 0
+  haveIA: 0000000000
+  changeFactions: []
+  changeBeginin:
+  - changeByName: 0
+    changeByTeam: 0
+    changeByRace: 1
+    changeByTag: 0
+    haveThisFaction: {fileID: 0}
+    targetName: 
+    originTeam: 0
+    origenRace: {fileID: 11400000, guid: 8180371e3592e07418cc3ca80bb84027, type: 2}
+    newTeam: 1
+    killThem: 0
+    setHP: 0
+    FullHeal: 0
+    HPSeted: 0
+    giveExp: 0
+    exp: 0
+    changeName: 0
+    newName: 
+  savedManager: {fileID: 0}
+  checkeingChange: 0
+  OrConditionsWining:
+  - AndCondi:
+    - OrCondi:
+      - {fileID: -2251275602684706063}
+  OrConditionsDailing: []
+  movingCheck: 1
+  killCheck: 0
+  newChalengeDescription:
+  - Sal de la cueva a explorar
+  transitionListi:
+  - inverter: 0
+    win: 0
+    lose: 0
+    openScreenCover: 0
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: -2251275602684706063}
+    nextStep: {fileID: 7479487352159777076, guid: b20b840c9d6c9aa4488680f407774cc5, type: 3}
+  targets:
+  - {x: 8, y: 9}
+  - {x: 8, y: 8}
+--- !u!114 &-2251275602684706063
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef942cb66e2586f40a6ee961a5a0ea6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targets:
+  - {x: 8, y: 9}
+  - {x: 8, y: 8}

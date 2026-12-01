@@ -1,0 +1,175 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8497304251412007981
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7234848284425609498}
+  - component: {fileID: 4789574291186338664}
+  - component: {fileID: 9143679093455821633}
+  m_Layer: 0
+  m_Name: WR_C1_2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7234848284425609498
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4789574291186338664
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d4b1f558acf5104bae89137201d31b1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  unlimitedStamine: 0
+  firstEndTurn: 1
+  beginingText:
+  - imageRigth: {fileID: 0}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: "\xBFeh?... la salida esta bloqueada..."
+    speaker: Mordiscos
+  - imageRigth: {fileID: 0}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: "\xA1BIEN! solo Mordiscos romper esa barrera y salvar a la jauria"
+    speaker: Mordiscos
+  halfwayText: []
+  failsText:
+  - imageRigth: {fileID: 0}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: No puedo seguir
+    speaker: Lobo
+  winMesage:
+  - imageRigth: {fileID: 0}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: "\xA1LO LOGRE!"
+    speaker: Mordiscos
+  - imageRigth: {fileID: 0}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: la roca malvada ya es historia...
+    speaker: Mordiscos
+  - imageRigth: {fileID: 0}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: "no no. verdad... \xA1ACABE CON EL GRAN MOSNTRUO DE ROCA!"
+    speaker: Mordiscos
+  begining:
+  - coordinates: {x: 6, y: 7}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 3fcf1f3733c9c5b45b19128e3caea140, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 7, y: 7}
+    owner: 2
+    lvl: 0
+    unit: {fileID: 11400000, guid: 677ce81473dffd444bd60b1689070714, type: 2}
+    specialName: Pedrusco Malvado
+    tileTipe: {fileID: 6962069941255468770, guid: 3fcf1f3733c9c5b45b19128e3caea140, type: 3}
+    register: 1
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 6, y: 6}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 7, y: 6}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 6, y: 8}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 7, y: 8}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  cardSlots: 3
+  customMarket: []
+  cards: []
+  points: {x: 0, y: 1}
+  currenttry: 0
+  maxTry: 6
+  diplomaticT1: 
+  diplomaticT2: 
+  diplomaticT3: 
+  diplomaticT4: 
+  resetMap: 0
+  resetPoints: 0
+  resetCards: 0
+  haveIA: 
+  changeFactions: []
+  changeBeginin: []
+  savedManager: {fileID: 0}
+  checkeingChange: 0
+  OrConditionsWining:
+  - AndCondi:
+    - OrCondi:
+      - {fileID: 9143679093455821633}
+  OrConditionsDailing: []
+  movingCheck: 0
+  killCheck: 1
+  newChalengeDescription:
+  - Acaba con el gran monstruo de roca
+  transitionListi:
+  - inverter: 0
+    win: 0
+    lose: 0
+    openScreenCover: 0
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: 9143679093455821633}
+    nextStep: {fileID: 7479487352159777076, guid: 109969b78712f5d41a68f1110fc6dc1d, type: 3}
+--- !u!114 &9143679093455821633
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 215dc54e74f5db24aa72a6f1a98d9f62, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 

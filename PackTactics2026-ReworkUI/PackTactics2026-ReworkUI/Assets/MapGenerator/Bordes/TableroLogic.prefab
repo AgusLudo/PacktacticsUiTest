@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7307718498057921503
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8156530049298564636}
+  - component: {fileID: 7546079047650807290}
+  m_Layer: 0
+  m_Name: TableroLogic
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8156530049298564636
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7307718498057921503}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.89519656, y: 0, z: -0.7824521}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7546079047650807290
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7307718498057921503}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd423459f9540b443a97c894fe760124, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Equina1: {fileID: 7094187389140795214, guid: 530cf154a14ab314a87ff9089e452903, type: 3}
+  Equina2: {fileID: 4275921897463282946, guid: fba0a092940eb9146a2016364d64a4db, type: 3}
+  Equina3: {fileID: 3827368001219639564, guid: a7cd432f13dcf834995a464f4a8ab462, type: 3}
+  Equina4: {fileID: 4071587303427183708, guid: 1c18c6ed16006624c87b523059e3e914, type: 3}
+  lado1: {fileID: 7693534962236673455, guid: 753fb34d92c68c6448653e9ba3441db2, type: 3}
+  lado2: {fileID: 5980324804681198060, guid: 7ed9b82f95816a649827ef1be20cf508, type: 3}
+  tope1: {fileID: 4339343597068603845, guid: f79bb74a20a97a345b031ab48ab106ce, type: 3}
+  tope2: {fileID: 572480161862257592, guid: 75eb281b4fcdf9445b99a8990de3265e, type: 3}
+  Centro: {fileID: 4145272513846507465, guid: 5530290c09fa9e24dbe10185746fed47, type: 3}

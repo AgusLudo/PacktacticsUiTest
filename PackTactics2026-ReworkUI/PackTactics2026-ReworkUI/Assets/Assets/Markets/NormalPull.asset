@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e0075892591974380097847c3c8464, type: 3}
+  m_Name: NormalPull
+  m_EditorClassIdentifier: 
+  cards:
+  - card: {fileID: 7057353286782703305, guid: 73394eca3d7780040b75fe2997ee67a5, type: 3}
+    price: 1
+    cardSprite: {fileID: 21300000, guid: 761c0be3b09a23b47adfd7f8ca1dc3c5, type: 3}
+  - card: {fileID: 6394821346385291198, guid: 1ecb40e48b55c5e4bac1efd381f21e2d, type: 3}
+    price: 0
+    cardSprite: {fileID: 21300000, guid: f7671d157ebb71c459e592790d7266ff, type: 3}
+  - card: {fileID: 7836986759668958013, guid: 1af9d1573a766ec44a2b06820e4e0177, type: 3}
+    price: 1
+    cardSprite: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+  - card: {fileID: 7836986759668958013, guid: 425b0ecc872b69643bbc25a6c128cf2f, type: 3}
+    price: 1
+    cardSprite: {fileID: 21300000, guid: c9a60c4ca016c90449bdea8fc158ca3f, type: 3}
+  - card: {fileID: 7836986759668958013, guid: b072d71cb70f8a643b79a586c00a5668, type: 3}
+    price: 1
+    cardSprite: {fileID: 21300000, guid: a155b0526cd2f8a4da72384277cb4d95, type: 3}
+  - card: {fileID: 7836986759668958013, guid: 59ad985b9e4d6a840b3b5ced0016cdc1, type: 3}
+    price: 1
+    cardSprite: {fileID: 21300000, guid: 8c09e1a7fdf43e44f9ee953ef3f81c67, type: 3}
+  - card: {fileID: 7836986759668958013, guid: 968c9945d09db1e4895ef223fe616ec1, type: 3}
+    price: 1
+    cardSprite: {fileID: 21300000, guid: fff2728b3a7e910458816da1dbe70a67, type: 3}

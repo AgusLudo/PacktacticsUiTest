@@ -1,0 +1,6 @@
+.aullido-invocar: este seria para cuando el lobo invoca a un lobo pequeño, tambien pense que se podria usar cuando crece
+.bite sound effect: este pense que serviria como sonido de ataque 
+.healingSOund: este para cuando se cura a un personaje
+.plantar: cuando la ardilla planta un arbvusto
+.switch tap sound effect: este pense que se podria usar para cuado se mueve la ficha 
+.vanish sound effect: este pense que se podria usar cuando un personaje es eliminado.

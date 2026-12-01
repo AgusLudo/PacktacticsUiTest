@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d60d1f1269d013946b050abcf6b6df48, type: 3}
+  m_Name: TutorialPuppy
+  m_EditorClassIdentifier: 
+  estadisticaslvl0:
+    myFactions:
+    - {fileID: 11400000, guid: 11b130bac6affe844a23472a9b76a5b7, type: 2}
+    - {fileID: 11400000, guid: bd7f8596cca087244a94bb0b3cf6403f, type: 2}
+    - {fileID: 11400000, guid: 5f56efc6c6a17e34b9c531e1e2af9e88, type: 2}
+    MyEvo:
+      evolution: {fileID: 11400000, guid: a732417b34b9db6429ac32ac43c3f6ff, type: 2}
+      lvlNeeded: 3
+    razaCriatura: Cachorro
+    posiblesNombresCriatura:
+    - Fido
+    - Bites
+    - Rengo
+    - Cerbero
+    - Rayo
+    - Firulais
+    - Volt
+    - Free of lies
+    - Pulgoso
+    - Lola
+    - Brujita
+    - Cucho
+    - Colmillo
+    - ' Whisper'
+    - Titan
+    - ' Lupin'
+    - Loki
+    - Dagger
+    - Polo
+    - Asphalt
+    - Lycaon
+    - Scarscar
+    - Claw
+    - Hammerteeth
+    - Trigger
+    - Croqueta
+    movimientosGenerales:
+    - {fileID: 8479273985392095181, guid: 19c69558b73b4e14bab90f2543335b40, type: 3}
+    - {fileID: 5368941978306332136, guid: 4ea1dd6c9a6cb6f4487c4ed84a2cde35, type: 3}
+    myPasiva: []
+    modelo:
+    - model: {fileID: -4557709816442647258, guid: 047836f6e0942864b846c45e73c565f6, type: 3}
+      rate: 85
+    - model: {fileID: -7979351857852296566, guid: 8e6ce1e5f5ef12e44969b41b9c765596, type: 3}
+      rate: 15
+    factionModels: []
+    modeloBase: {fileID: 7815895941418553716, guid: 3dc17daba4a1f1f498d1a14a8cac7a2f, type: 3}
+    icono: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    fuerzaBasica: 1
+    magiaBasica: 1
+    destrezaBasica: 1
+    puntosDeAccion: 1
+    HPbase: 2
+    fuerzaPorNivel: 0.4
+    magiaPorNivel: 0.2
+    destrezaPorNivel: 0.2
+    puntosDeAccionPorNivel: 1
+    HPPorNivel: 1
+    experienciaPorNivel: 7
+    experienciaBase: 0
+    fichaPropia: {fileID: 0}
+    myOwnSounds: []

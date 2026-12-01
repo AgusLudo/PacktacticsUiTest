@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8497304251412007981
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7234848284425609498}
+  - component: {fileID: 4789574291186338664}
+  m_Layer: 0
+  m_Name: TutorialSurvive 3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7234848284425609498
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4789574291186338664
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d4b1f558acf5104bae89137201d31b1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  firstEndTurn: 0
+  beginingText: []
+  halfwayText: []
+  failsText: []
+  winMesage: []
+  begining:
+  - coordinates: {x: 7, y: 7}
+    owner: 1
+    lvl: 2
+    unit: {fileID: 11400000, guid: 1a946a2c1188ebc4b910aed897186a12, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 1
+  - coordinates: {x: 7, y: 8}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 3fcf1f3733c9c5b45b19128e3caea140, type: 3}
+    register: 0
+  - coordinates: {x: 7, y: 9}
+    owner: 2
+    lvl: 2
+    unit: {fileID: 11400000, guid: 4b6d226702dd8b94da38fbc47c5d59d8, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 3fcf1f3733c9c5b45b19128e3caea140, type: 3}
+    register: 1
+  cardSlots: 3
+  customMarket:
+  - card:
+      card: {fileID: 7057353286782703305, guid: 73394eca3d7780040b75fe2997ee67a5, type: 3}
+      price: 1
+      cardSprite: {fileID: 21300000, guid: 761c0be3b09a23b47adfd7f8ca1dc3c5, type: 3}
+    avail: 1
+    pullColor: {r: 1, g: 0.55135626, b: 0, a: 1}
+  cards: []
+  points: {x: 2, y: 2}
+  currenttry: 0
+  maxTry: 8
+  diplomaticT1: 
+  diplomaticT2: 
+  diplomaticT3: 
+  diplomaticT4: 
+  resetMap: 1
+  resetPoints: 0
+  resetCards: 0
+  haveIA: 00000000

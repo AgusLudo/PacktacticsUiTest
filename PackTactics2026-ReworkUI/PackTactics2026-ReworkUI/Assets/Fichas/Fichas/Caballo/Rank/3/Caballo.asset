@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d60d1f1269d013946b050abcf6b6df48, type: 3}
+  m_Name: Caballo
+  m_EditorClassIdentifier: 
+  estadisticaslvl0:
+    myFactions:
+    - {fileID: 11400000, guid: 8b7e348828983b748994b920f5b98001, type: 2}
+    - {fileID: 11400000, guid: 5f56efc6c6a17e34b9c531e1e2af9e88, type: 2}
+    MyEvo:
+      evolution: {fileID: 0}
+      lvlNeeded: 0
+    preEvolution: {fileID: 11400000, guid: c8ba982dc0814824e9045eedf4dee3b6, type: 2}
+    razaCriatura: Caballo
+    translatedRace:
+    - lenguage: 0
+      description: Corsel
+    - lenguage: 1
+      description: Steed
+    posiblesNombresCriatura:
+    - Tiro al blanco
+    - Galopes
+    - Manzanita
+    - Juan
+    movimientosGenerales:
+    - {fileID: 3056166445540809431, guid: 72e64face2d60404bb61ba86879a01e4, type: 3}
+    - {fileID: 8479273985392095181, guid: 5c00d7c9efd345346b1008758cbf9f39, type: 3}
+    - {fileID: 5368941978306332136, guid: 4ea1dd6c9a6cb6f4487c4ed84a2cde35, type: 3}
+    myPasiva: []
+    modelo:
+    - model: {fileID: 6124777928540159594, guid: 7a5af0fa658ce374789e21fa44397928, type: 3}
+      rate: 25
+    - model: {fileID: 6124777928540159594, guid: 05e262d9856b0c241a5f3f8f41ad0ae6, type: 3}
+      rate: 25
+    - model: {fileID: 6124777928540159594, guid: 56659002d28fed944b85c4fc1003a069, type: 3}
+      rate: 25
+    - model: {fileID: 6124777928540159594, guid: a488455ae96d0a84185f1f93dae168bd, type: 3}
+      rate: 25
+    - model: {fileID: 6124777928540159594, guid: a7ee66ce4d5596147abf311b2a1e959a, type: 3}
+      rate: 25
+    - model: {fileID: 6124777928540159594, guid: 05df9dbfc9d360a4ea3ba7135419753a, type: 3}
+      rate: 10
+    - model: {fileID: 6124777928540159594, guid: 3ae8213f526a3784d8b4d561bf8cbfb4, type: 3}
+      rate: 10
+    - model: {fileID: 6124777928540159594, guid: 284bdd5aba03ea8408bd83ebeaf5e291, type: 3}
+      rate: 10
+    - model: {fileID: 6124777928540159594, guid: cbebd3343a7ec6f43a759d27094f4695, type: 3}
+      rate: 10
+    - model: {fileID: 6124777928540159594, guid: e580dd967f5f72544903f77a54a98e8b, type: 3}
+      rate: 10
+    factionModels: []
+    modeloBase: {fileID: 7815895941418553716, guid: 3dc17daba4a1f1f498d1a14a8cac7a2f, type: 3}
+    icono: {fileID: 21300000, guid: 8c09e1a7fdf43e44f9ee953ef3f81c67, type: 3}
+    fuerzaBasica: 10
+    magiaBasica: 10
+    destrezaBasica: 0
+    puntosDeAccion: 30
+    HPbase: 30
+    fuerzaPorNivel: 2
+    magiaPorNivel: 1
+    destrezaPorNivel: 0
+    puntosDeAccionPorNivel: 7
+    HPPorNivel: 14
+    experienciaPorNivel: 50
+    experienciaBase: 50
+    fichaPropia: {fileID: 0}
+    myOwnSounds:
+    - kind: 0
+      sound: SFX_HorseHurt
+    - kind: 2
+      sound: SFX_HorseDeath
+    evolutionStage: 3

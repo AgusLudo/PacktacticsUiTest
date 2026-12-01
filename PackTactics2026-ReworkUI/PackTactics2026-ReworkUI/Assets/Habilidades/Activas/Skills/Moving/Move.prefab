@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1650417638996517145
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3885369821633230080}
+  - component: {fileID: 5368941978306332136}
+  m_Layer: 0
+  m_Name: Move
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3885369821633230080
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1650417638996517145}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5368941978306332136
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1650417638996517145}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29639ce8f12900e489c55281ca54a7de, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Cost: 10
+  Descripcion: 
+  skillName: Mover
+  particles: {fileID: 0}
+  myIcon: {fileID: 21300000, guid: e5c2a91b43946504790fa89f41156068, type: 3}
+  iconoBoton: {fileID: 21300000, guid: 507b831d62ab83441baa7564c37a5033, type: 3}
+  soundName: 
+  defaulTSprite: {fileID: 21300000, guid: 289703fa9977c11448729ed710f29ae6, type: 3}
+  IAValue: 5
+  BasicExp: 0
+  expBlocks: []
+  efectcMultiplier: 0
+  descriptionGame:
+  - lenguage: 0
+    description: "Mueve a la unidad a una casilla libre consumiendo <color=blue><b>-cost-
+      puntos de acci\uFFFDn por cada casillero de distancia</b></color>."
+  - lenguage: 1
+    description: move the unit to a free space <color=blue><b>-cost- for tile</b></color>.
+  descriptionSelector:
+  - lenguage: 0
+    description: "Mueve a la unidad a una casilla libre consumiendo <color=blue><b>-cost-
+      puntos de acci\uFFFDn por cada casillero de distancia</b></color>."
+  - lenguage: 1
+    description: move the unit to a free space <color=blue><b>-cost- for tile</b></color>.
+  skillTranslatedName:
+  - lenguage: 0
+    description: Mover
+  - lenguage: 1
+    description: Move
+  skillKind:
+    move: 1
+    atack: 0
+    randomiced: 0
+  stepsTimes: {x: 2, y: 7, z: 1}
+  moveSpeed: 0.5
+  invalidTiles:
+  - {fileID: 6962069941255468770, guid: 27bfb6d0d031a9a4c90ac5a2adc82036, type: 3}
+  - {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+  IAJustSeeEnemies: 4
+  IASeeRangeMultiplier: 5

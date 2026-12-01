@@ -1,0 +1,614 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8497304251412007981
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7234848284425609498}
+  - component: {fileID: -6496516567940072292}
+  - component: {fileID: -6483496819652850155}
+  - component: {fileID: 8893814572918738371}
+  - component: {fileID: -7693620948504121365}
+  - component: {fileID: 6364603358224954334}
+  - component: {fileID: -1202584058566226976}
+  - component: {fileID: 3303780645460763954}
+  - component: {fileID: 2533520798806707022}
+  - component: {fileID: -6249528071867734720}
+  - component: {fileID: 2149016816820745088}
+  - component: {fileID: -7472595011739057035}
+  - component: {fileID: 6583943368521115943}
+  m_Layer: 0
+  m_Name: WR_C8_2_2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7234848284425609498
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &-6496516567940072292
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90629f7ea46651f4681b8c5e630d8d5a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  unlimitedStamine: 0
+  firstEndTurn: 1
+  beginingText:
+  - imageRigth: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    imageLeft: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    mesage: La Gran Rosa. uno de los conejos mas...
+    speaker: Colita de Algodon
+  - imageRigth: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    imageLeft: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    mesage: si dices vieja... o anciana o algo parecido... yo misma te rompo las
+      patas
+    speaker: Gran Rosa
+  - imageRigth: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    imageLeft: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    mesage: n-no. N-nada de eso!
+    speaker: Colita de Algodon
+  - imageRigth: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    imageLeft: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    mesage: las crias no deberian estar en las llanuras solas
+    speaker: Gran Rosa
+  - imageRigth: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    imageLeft: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    mesage: "\xA1TRAJIMOS AMIGOS!"
+    speaker: Rosa
+  - imageRigth: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    imageLeft: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    mesage: "\xBFlos lobos? mientras los mantengan a raya"
+    speaker: Gran Rosa
+  - imageRigth: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    imageLeft: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    mesage: no atacaran a nadie. lo prometemos
+    speaker: Colita de Algodon
+  - imageRigth: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: si llegan a intentar algo yo misma los partire en dos
+    speaker: Gran Rosa
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    mesage: "\xA1NOS PORTAREMOS BIEN!"
+    speaker: Mordiscos
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: (esa loca da miedo)
+    speaker: Mordiscos
+  - imageRigth: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    imageLeft: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    mesage: "\xBFque sintomas tienen? yo los veo sanos"
+    speaker: Gran Rosa
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    mesage: es nuestro hermano...
+    speaker: Ojos Azules
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    mesage: sus heridas no se cierran bien. tiene fiebre y esta ardiendo
+    speaker: Ojos Azules
+  - imageRigth: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: "hay unas flores en la monta\xF1a. pueden hacer un unguento con ellas
+      y bajar la fiebre"
+    speaker: Gran Rosa
+  - imageRigth: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: creo que les sera facil localizarlas. es territorios de lobos
+    speaker: Gran Rosa
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    mesage: "\xBFlos lobos de las monta\xF1as? no sera facil tratar con ellos"
+    speaker: Ojos Azules
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    mesage: "\xBFhuesos no era un lobo de las monta\xF1as?"
+    speaker: Mordiscos
+  - imageRigth: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: solo les pedire que me traigan algunas flores ya que iran ahi
+    speaker: Gran Rosa
+  - imageRigth: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    imageLeft: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    mesage: "\xA1JEFA!"
+    speaker: Vigia Brincos
+  - imageRigth: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    imageLeft: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    mesage: "\xA1\xBFQUE?! \xA1\xBFNO VES QUE ESTOY OCUPADA?!"
+    speaker: Gran Rosa
+  - imageRigth: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    imageLeft: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    mesage: "\xA1HAY ALGO EN EL AGUA!"
+    speaker: Vigia Brincos
+  halfwayText: []
+  failsText: []
+  winMesage: []
+  begining:
+  - coordinates: {x: 16, y: 9}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 17, y: 9}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 16, y: 10}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 17, y: 10}
+    owner: 2
+    lvl: 6
+    unit: {fileID: 11400000, guid: 70b2bdd60754a06478ff856c21991fec, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 1
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 17, y: 11}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  cardSlots: 0
+  customMarket: []
+  cards: []
+  points: {x: 0, y: 1}
+  currenttry: 0
+  maxTry: 5
+  diplomaticT1: 01000101
+  diplomaticT2: 00010100
+  diplomaticT3: 01000101
+  diplomaticT4: 01000101
+  resetMap: 0
+  resetPoints: 0
+  resetCards: 0
+  haveIA: 0101010001
+  changeBeginin:
+  - changeByName: 1
+    changeByTeam: 0
+    changeByRace: 0
+    changeByTag: 0
+    haveThisFaction: {fileID: 0}
+    targetName: Gran rosa
+    originTeam: 0
+    origenRace: {fileID: 0}
+    newTeam: 4
+    killThem: 0
+    setHP: 0
+    FullHeal: 0
+    HPSeted: 0
+    giveExp: 0
+    exp: 0
+    changeName: 0
+    newName: 
+  - changeByName: 1
+    changeByTeam: 0
+    changeByRace: 0
+    changeByTag: 0
+    haveThisFaction: {fileID: 0}
+    targetName: Vigia brincos
+    originTeam: 0
+    origenRace: {fileID: 0}
+    newTeam: 4
+    killThem: 0
+    setHP: 0
+    FullHeal: 0
+    HPSeted: 0
+    giveExp: 0
+    exp: 0
+    changeName: 0
+    newName: 
+  - changeByName: 1
+    changeByTeam: 0
+    changeByRace: 0
+    changeByTag: 0
+    haveThisFaction: {fileID: 0}
+    targetName: Vigia giros
+    originTeam: 0
+    origenRace: {fileID: 0}
+    newTeam: 4
+    killThem: 0
+    setHP: 0
+    FullHeal: 0
+    HPSeted: 0
+    giveExp: 0
+    exp: 0
+    changeName: 0
+    newName: 
+  - changeByName: 1
+    changeByTeam: 0
+    changeByRace: 0
+    changeByTag: 0
+    haveThisFaction: {fileID: 0}
+    targetName: Vigia flecos
+    originTeam: 0
+    origenRace: {fileID: 0}
+    newTeam: 4
+    killThem: 0
+    setHP: 0
+    FullHeal: 0
+    HPSeted: 0
+    giveExp: 0
+    exp: 0
+    changeName: 0
+    newName: 
+  savedManager: {fileID: 0}
+  checkeingChange: 0
+  movingCheck: 1
+  killCheck: 1
+  newChalengeDescription:
+  - lleva a Colita de algodon o Rosa a hablar con los grandes conejos
+  - Colita de Algodon o Rosa deben sobrevivir
+  transitionListi:
+  - inverter: 1
+    win: 0
+    lose: 0
+    openScreenCover: 1
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: -6483496819652850155}
+        - {fileID: 8893814572918738371}
+    nextStep: {fileID: -6496516567940072292, guid: 87fa18b45ba1bd6418c825d57337f0cb, type: 3}
+  - inverter: 1
+    win: 1
+    lose: 0
+    openScreenCover: 0
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: 2149016816820745088}
+        - {fileID: -7472595011739057035}
+        - {fileID: 6583943368521115943}
+    nextStep: {fileID: -6496516567940072292, guid: cf231b008e5742642bc3c30223158df7, type: 3}
+  - inverter: 0
+    win: 0
+    lose: 0
+    openScreenCover: 0
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: -7693620948504121365}
+        - {fileID: 6364603358224954334}
+      - OrCondi:
+        - {fileID: 6583943368521115943}
+    nextStep: {fileID: -6496516567940072292, guid: 040d4ac6169601542a247c9a34e13c6a, type: 3}
+  - inverter: 0
+    win: 0
+    lose: 0
+    openScreenCover: 0
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: -1202584058566226976}
+        - {fileID: 3303780645460763954}
+      - OrCondi:
+        - {fileID: 2149016816820745088}
+    nextStep: {fileID: -6496516567940072292, guid: 2fb8d8637aa23de46b9645c0cb5b8b29, type: 3}
+  - inverter: 0
+    win: 0
+    lose: 0
+    openScreenCover: 0
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: 2533520798806707022}
+        - {fileID: -6249528071867734720}
+      - OrCondi:
+        - {fileID: -7472595011739057035}
+    nextStep: {fileID: -6496516567940072292}
+  - inverter: 0
+    win: 0
+    lose: 0
+    openScreenCover: 0
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: 1949892891051995924, guid: 63899151f64cd8944a5207b122d5d342, type: 3}
+    nextStep: {fileID: -6496516567940072292, guid: 87d866e58f89e9742a51a439d601a0b3, type: 3}
+  cameraPositioner:
+    haveMovingCamera: 0
+    coordenates: {x: 0, y: 0}
+--- !u!114 &-6483496819652850155
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 639917259ded6bf449ab9375ac08d270, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  invert: 0
+  chechLevel: 0
+  targetLevel: 0
+  checkRace: 0
+  unitRace: {fileID: 0}
+  chekunitName: 1
+  unitName: Colita de Algodon
+  TargetTeam: 1
+--- !u!114 &8893814572918738371
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 639917259ded6bf449ab9375ac08d270, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  invert: 0
+  chechLevel: 0
+  targetLevel: 0
+  checkRace: 0
+  unitRace: {fileID: 0}
+  chekunitName: 1
+  unitName: Rosa
+  TargetTeam: 1
+--- !u!114 &-7693620948504121365
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d00dbb320ec11e41b6c87a987389be0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  invert: 0
+  targets:
+  - {x: 17, y: 15}
+  - {x: 16, y: 16}
+  - {x: 16, y: 17}
+  - {x: 15, y: 18}
+  - {x: 15, y: 19}
+  chechLevel: 0
+  targetLevel: 0
+  checkRace: 0
+  unitRace: {fileID: 0}
+  chekunitName: 1
+  unitName: Colita de Algodon
+  checkTeam: 1
+  TargetTeam: 1
+--- !u!114 &6364603358224954334
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d00dbb320ec11e41b6c87a987389be0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  invert: 0
+  targets:
+  - {x: 17, y: 15}
+  - {x: 16, y: 16}
+  - {x: 16, y: 17}
+  - {x: 15, y: 18}
+  - {x: 15, y: 19}
+  chechLevel: 0
+  targetLevel: 0
+  checkRace: 0
+  unitRace: {fileID: 0}
+  chekunitName: 1
+  unitName: Rosa
+  checkTeam: 1
+  TargetTeam: 1
+--- !u!114 &-1202584058566226976
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d00dbb320ec11e41b6c87a987389be0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  invert: 0
+  targets:
+  - {x: 9, y: 8}
+  - {x: 9, y: 9}
+  - {x: 8, y: 10}
+  - {x: 7, y: 10}
+  - {x: 6, y: 10}
+  chechLevel: 0
+  targetLevel: 0
+  checkRace: 0
+  unitRace: {fileID: 0}
+  chekunitName: 1
+  unitName: Colita de Algodon
+  checkTeam: 1
+  TargetTeam: 1
+--- !u!114 &3303780645460763954
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d00dbb320ec11e41b6c87a987389be0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  invert: 0
+  targets:
+  - {x: 9, y: 8}
+  - {x: 9, y: 9}
+  - {x: 8, y: 10}
+  - {x: 7, y: 10}
+  - {x: 6, y: 10}
+  chechLevel: 0
+  targetLevel: 0
+  checkRace: 0
+  unitRace: {fileID: 0}
+  chekunitName: 1
+  unitName: Rosa
+  checkTeam: 1
+  TargetTeam: 1
+--- !u!114 &2533520798806707022
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d00dbb320ec11e41b6c87a987389be0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  invert: 0
+  targets:
+  - {x: 12, y: 8}
+  - {x: 12, y: 9}
+  - {x: 11, y: 10}
+  - {x: 12, y: 10}
+  - {x: 12, y: 11}
+  - {x: 13, y: 11}
+  chechLevel: 0
+  targetLevel: 0
+  checkRace: 0
+  unitRace: {fileID: 0}
+  chekunitName: 1
+  unitName: Colita de Algodon
+  checkTeam: 1
+  TargetTeam: 1
+--- !u!114 &-6249528071867734720
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d00dbb320ec11e41b6c87a987389be0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  invert: 0
+  targets:
+  - {x: 12, y: 8}
+  - {x: 12, y: 9}
+  - {x: 11, y: 10}
+  - {x: 12, y: 10}
+  - {x: 12, y: 11}
+  - {x: 13, y: 11}
+  chechLevel: 0
+  targetLevel: 0
+  checkRace: 0
+  unitRace: {fileID: 0}
+  chekunitName: 1
+  unitName: Rosa
+  checkTeam: 1
+  TargetTeam: 1
+--- !u!114 &2149016816820745088
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 639917259ded6bf449ab9375ac08d270, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  invert: 0
+  chechLevel: 0
+  targetLevel: 0
+  checkRace: 0
+  unitRace: {fileID: 0}
+  chekunitName: 1
+  unitName: Gran Hapu
+  TargetTeam: 3
+--- !u!114 &-7472595011739057035
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 639917259ded6bf449ab9375ac08d270, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  invert: 0
+  chechLevel: 0
+  targetLevel: 0
+  checkRace: 0
+  unitRace: {fileID: 0}
+  chekunitName: 1
+  unitName: Gran rosa
+  TargetTeam: 3
+--- !u!114 &6583943368521115943
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 639917259ded6bf449ab9375ac08d270, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  invert: 0
+  chechLevel: 0
+  targetLevel: 0
+  checkRace: 0
+  unitRace: {fileID: 0}
+  chekunitName: 1
+  unitName: Gran Salto
+  TargetTeam: 3

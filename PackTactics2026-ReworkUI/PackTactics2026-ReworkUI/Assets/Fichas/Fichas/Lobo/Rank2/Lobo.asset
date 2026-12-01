@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d60d1f1269d013946b050abcf6b6df48, type: 3}
+  m_Name: Lobo
+  m_EditorClassIdentifier: 
+  estadisticaslvl0:
+    myFactions:
+    - {fileID: 11400000, guid: 8b7e348828983b748994b920f5b98001, type: 2}
+    - {fileID: 11400000, guid: 11b130bac6affe844a23472a9b76a5b7, type: 2}
+    - {fileID: 11400000, guid: 5f56efc6c6a17e34b9c531e1e2af9e88, type: 2}
+    MyEvo:
+      evolution: {fileID: 11400000, guid: 03e79ed222c078c439dbf56313a72a22, type: 2}
+      lvlNeeded: 10
+    preEvolution: {fileID: 11400000, guid: 8180371e3592e07418cc3ca80bb84027, type: 2}
+    razaCriatura: Lobo
+    translatedRace:
+    - lenguage: 0
+      description: Lobo
+    - lenguage: 1
+      description: Wolf
+    posiblesNombresCriatura:
+    - Fido
+    - Bites
+    - Rengo
+    - Cerbero
+    - Rayo
+    - Firulais
+    - Volt
+    - Free of lies
+    - Pulgoso
+    - Lola
+    - Brujita
+    - Cucho
+    - Colmillo
+    - ' Whisper'
+    - Titan
+    - ' Lupin'
+    - Loki
+    - Dagger
+    - Polo
+    - Asphalt
+    - Lycaon
+    - Scarscar
+    - Claw
+    - Hammerteeth
+    - Trigger
+    - Frenton
+    movimientosGenerales:
+    - {fileID: 8382396189580281343, guid: 1a9b3d5ffcdf7ac429c37060d58f7038, type: 3}
+    - {fileID: 398092147910819459, guid: 1b79414ea79f3a44d9b7d6afd6dff95c, type: 3}
+    - {fileID: 8479273985392095181, guid: c74d377ab99213f4ca335adede0e5646, type: 3}
+    - {fileID: 5368941978306332136, guid: 4ea1dd6c9a6cb6f4487c4ed84a2cde35, type: 3}
+    myPasiva: []
+    modelo:
+    - model: {fileID: -7979351857852296566, guid: 711b858f961a8eb4a8a5511857d4fb00, type: 3}
+      rate: 30
+    - model: {fileID: -7979351857852296566, guid: e2feeb57de2137a4b96f6f0fcafd96e3, type: 3}
+      rate: 30
+    - model: {fileID: -7979351857852296566, guid: abed55fc6cadf9b489c411891a4f0dbc, type: 3}
+      rate: 5
+    - model: {fileID: -7979351857852296566, guid: 120ef9fddbb61f949a7fb0b5caf5b23e, type: 3}
+      rate: 30
+    - model: {fileID: -7979351857852296566, guid: 0488754bf048bc54a8c1402e8fddebff, type: 3}
+      rate: 30
+    factionModels:
+    - kingdom: {fileID: 11400000, guid: 903bd5ce470a86e43b7078c42c6fb976, type: 2}
+      models:
+      - model: {fileID: -7979351857852296566, guid: 257f993c13a63314a84bf049eff4ea39, type: 3}
+        rate: 15
+      - model: {fileID: -7979351857852296566, guid: 7c911f41d28fe584a8b70413230257b3, type: 3}
+        rate: 30
+    - kingdom: {fileID: 11400000, guid: 7b826ee99d51374489f1153372666ab9, type: 2}
+      models:
+      - model: {fileID: -7979351857852296566, guid: 4dc828d57970d9a49890843a815178d8, type: 3}
+        rate: 15
+      - model: {fileID: -7979351857852296566, guid: f73df3bb330f2d4409e12810f31e0323, type: 3}
+        rate: 15
+      - model: {fileID: -7979351857852296566, guid: 7afed7e28d7520f4aa729039512599dd, type: 3}
+        rate: 15
+    modeloBase: {fileID: 7815895941418553716, guid: 3dc17daba4a1f1f498d1a14a8cac7a2f, type: 3}
+    icono: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    fuerzaBasica: 20
+    magiaBasica: 10
+    destrezaBasica: 0
+    puntosDeAccion: 20
+    HPbase: 20
+    fuerzaPorNivel: 6
+    magiaPorNivel: 1
+    destrezaPorNivel: 0
+    puntosDeAccionPorNivel: 3
+    HPPorNivel: 11
+    experienciaPorNivel: 50
+    experienciaBase: 50
+    fichaPropia: {fileID: 0}
+    myOwnSounds:
+    - kind: 0
+      sound: SFX_WolfHurt
+    - kind: 2
+      sound: SFX_WolfDeath
+    evolutionStage: 2

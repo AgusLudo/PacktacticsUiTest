@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d60d1f1269d013946b050abcf6b6df48, type: 3}
+  m_Name: Totem
+  m_EditorClassIdentifier: 
+  estadisticaslvl0:
+    razaCriatura: Totem
+    posiblesNombresCriatura: []
+    movimientosGenerales: []
+    myPasiva:
+    - {fileID: 8720430961952435771, guid: 0dddfbd77db40ca4fad368ec964d18d4, type: 3}
+    - {fileID: 2219780845081820523, guid: 941372f79bf1e754f8e1039ce882ecf3, type: 3}
+    modelo: {fileID: 257404317457086451, guid: 29c7c039bab1e044ab6349d7ddea2ad7, type: 3}
+    modeloBase: {fileID: 7815895941418553716, guid: 3dc17daba4a1f1f498d1a14a8cac7a2f, type: 3}
+    icono: {fileID: 21300000, guid: 2dcea94cf3cb4e441acd86348beaee8a, type: 3}
+    fuerzaBasica: 0
+    magiaBasica: 0
+    destrezaBasica: 0
+    puntosDeAccion: 0
+    HPbase: 15
+    fuerzaPorNivel: 0
+    magiaPorNivel: 0
+    destrezaPorNivel: 0
+    puntosDeAccionPorNivel: 0
+    HPPorNivel: 5
+    experienciaPorNivel: 10
+    fichaPropia: {fileID: 2446354202248176964, guid: 860e7f6e5db02a04daa72737ef490830, type: 3}

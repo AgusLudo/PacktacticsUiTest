@@ -1,0 +1,233 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8497304251412007981
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7234848284425609498}
+  - component: {fileID: -6496516567940072292}
+  - component: {fileID: 470663877308888946}
+  - component: {fileID: 3558584477174319163}
+  m_Layer: 0
+  m_Name: WR_C5_5
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7234848284425609498
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &-6496516567940072292
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90629f7ea46651f4681b8c5e630d8d5a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  unlimitedStamine: 1
+  firstEndTurn: 1
+  beginingText:
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: la tercera sera la vencida...
+    speaker: Huesos
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: la tercera sera la tercer paliza que te daremos
+    speaker: Huellitas
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: je je je. me gusta como hablas
+    speaker: ???
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: muy bien. sera mejor que me presente
+    speaker: ???
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: mi nombre es Ruby. es un gusto conocerlos y hacemos un buen equipo
+    speaker: Ruby
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: te debemos una por...
+    speaker: Mordiscos
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: chicos... no me siento nada bien... creo que sera mejor que valla a descansar
+      un rato...
+    speaker: Huellitas
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: ire a remojarme un poco en el estanque de la cueva
+    speaker: Huellitas
+  halfwayText: []
+  failsText: []
+  winMesage:
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 0}
+    mesage: esto... esto se siente bien...
+    speaker: Huellitas
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 0}
+    mesage: cof... quizas... quizas no es solo las heridas
+    speaker: Huellitas
+  begining: []
+  cardSlots: 0
+  customMarket: []
+  cards: []
+  points: {x: 0, y: 1}
+  currenttry: 0
+  maxTry: 5
+  diplomaticT1: 0101010101
+  diplomaticT2: 0101010101
+  diplomaticT3: 0101010101
+  diplomaticT4: 0101010101
+  resetMap: 0
+  resetPoints: 0
+  resetCards: 0
+  haveIA: 01010101
+  changeBeginin:
+  - changeByName: 0
+    changeByTeam: 1
+    changeByRace: 0
+    changeByTag: 0
+    haveThisFaction: {fileID: 0}
+    targetName: 
+    originTeam: 2
+    origenRace: {fileID: 0}
+    newTeam: 4
+    killThem: 0
+    setHP: 0
+    FullHeal: 0
+    HPSeted: 0
+    giveExp: 0
+    exp: 0
+    changeName: 0
+    newName: 
+  - changeByName: 1
+    changeByTeam: 0
+    changeByRace: 0
+    changeByTag: 0
+    haveThisFaction: {fileID: 0}
+    targetName: ???
+    originTeam: 0
+    origenRace: {fileID: 0}
+    newTeam: 0
+    killThem: 0
+    setHP: 0
+    FullHeal: 0
+    HPSeted: 0
+    giveExp: 0
+    exp: 0
+    changeName: 1
+    newName: Ruby
+  savedManager: {fileID: 0}
+  checkeingChange: 0
+  movingCheck: 1
+  killCheck: 0
+  newChalengeDescription:
+  - Lleva a huesos al estanque de la cueva
+  transitionListi:
+  - inverter: 1
+    win: 0
+    lose: 1
+    openScreenCover: 1
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: 470663877308888946}
+    nextStep: {fileID: 0}
+  - inverter: 0
+    win: 1
+    lose: 0
+    openScreenCover: 1
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: 3558584477174319163}
+    nextStep: {fileID: -6496516567940072292, guid: 80cec752dcb8c2c48bef052995afb089, type: 3}
+  chalenge:
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: 6837100853545309679, guid: a930b40a8fc9f3b48995ec556c879101, type: 3}
+    - AndCondi:
+      - OrCondi:
+        - {fileID: 6837100853545309679, guid: 6c96540a82644cb459583cd90f646f1a, type: 3}
+    - AndCondi:
+      - OrCondi:
+        - {fileID: 6837100853545309679, guid: 3a5b3f138f84d9044b123243d68f7cb8, type: 3}
+    - AndCondi:
+      - OrCondi:
+        - {fileID: 6837100853545309679, guid: 7af890ddd21d9744bbb2f9ddecf35731, type: 3}
+    chapterName: {x: 1, y: 4}
+    prise: c8000000c8000000c8000000c8000000c8000000
+    MaxStars: 5
+  cameraPositioner:
+    haveMovingCamera: 0
+    coordenates: {x: 0, y: 0}
+--- !u!114 &470663877308888946
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 639917259ded6bf449ab9375ac08d270, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  invert: 0
+  chechLevel: 0
+  targetLevel: 0
+  checkRace: 0
+  unitRace: {fileID: 0}
+  chekunitName: 1
+  unitName: Huellitas
+  TargetTeam: 1
+--- !u!114 &3558584477174319163
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d00dbb320ec11e41b6c87a987389be0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  invert: 0
+  targets:
+  - {x: 2, y: 8}
+  chechLevel: 0
+  targetLevel: 0
+  checkRace: 0
+  unitRace: {fileID: 0}
+  chekunitName: 1
+  unitName: Huellitas
+  checkTeam: 0
+  TargetTeam: 1

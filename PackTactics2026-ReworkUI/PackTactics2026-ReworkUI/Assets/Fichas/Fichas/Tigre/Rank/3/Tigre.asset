@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d60d1f1269d013946b050abcf6b6df48, type: 3}
+  m_Name: Tigre
+  m_EditorClassIdentifier: 
+  estadisticaslvl0:
+    myFactions:
+    - {fileID: 11400000, guid: 4c5ca7115a37edc4ca1a1f9f98a58246, type: 2}
+    - {fileID: 11400000, guid: 8b7e348828983b748994b920f5b98001, type: 2}
+    - {fileID: 11400000, guid: 5f56efc6c6a17e34b9c531e1e2af9e88, type: 2}
+    MyEvo:
+      evolution: {fileID: 0}
+      lvlNeeded: 0
+    preEvolution: {fileID: 11400000, guid: 4b6d226702dd8b94da38fbc47c5d59d8, type: 2}
+    razaCriatura: Pantera
+    translatedRace:
+    - lenguage: 0
+      description: Acechador
+    - lenguage: 1
+      description: Stalker
+    posiblesNombresCriatura:
+    - Sombra
+    - Kitty
+    - Bagheera
+    movimientosGenerales:
+    - {fileID: 2090646765214352653, guid: f4bbfaa528cbf89419960b5e4b705688, type: 3}
+    - {fileID: 1047632258607499712, guid: 4db9feb5ebd4d80459d8102e98469348, type: 3}
+    - {fileID: 8479273985392095181, guid: 5c00d7c9efd345346b1008758cbf9f39, type: 3}
+    - {fileID: 5368941978306332136, guid: 4ea1dd6c9a6cb6f4487c4ed84a2cde35, type: 3}
+    myPasiva: []
+    modelo:
+    - model: {fileID: 4914032587567543090, guid: cd05067e47407e74f8acb8693bb20c54, type: 3}
+      rate: 100
+    factionModels: []
+    modeloBase: {fileID: 7815895941418553716, guid: 3dc17daba4a1f1f498d1a14a8cac7a2f, type: 3}
+    icono: {fileID: 21300000, guid: 2eb259ed5eb537c4f9a757c2918d1bc7, type: 3}
+    fuerzaBasica: 20
+    magiaBasica: 10
+    destrezaBasica: 0
+    puntosDeAccion: 20
+    HPbase: 30
+    fuerzaPorNivel: 9
+    magiaPorNivel: 1
+    destrezaPorNivel: 0
+    puntosDeAccionPorNivel: 2
+    HPPorNivel: 12
+    experienciaPorNivel: 50
+    experienciaBase: 50
+    fichaPropia: {fileID: 0}
+    myOwnSounds:
+    - kind: 0
+      sound: SFX_PantherHurt
+    - kind: 2
+      sound: SFX_PantherDeath
+    evolutionStage: 3

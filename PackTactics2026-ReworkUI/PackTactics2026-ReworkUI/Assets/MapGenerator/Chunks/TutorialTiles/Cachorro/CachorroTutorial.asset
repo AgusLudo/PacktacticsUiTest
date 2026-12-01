@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d60d1f1269d013946b050abcf6b6df48, type: 3}
+  m_Name: CachorroTutorial
+  m_EditorClassIdentifier: 
+  estadisticaslvl0:
+    myFactions: []
+    MyEvo:
+      evolution: {fileID: 0}
+      lvlNeeded: 0
+    razaCriatura: Cachorro
+    posiblesNombresCriatura:
+    - Fido
+    - Bites
+    - Rengo
+    - Cerbero
+    - Rayo
+    - Firulais
+    - Volt
+    - Free of lies
+    - Pulgoso
+    - Lola
+    - Brujita
+    - Cucho
+    - Colmillo
+    - ' Whisper'
+    - Titan
+    - ' Lupin'
+    - Loki
+    - Dagger
+    - Polo
+    - Asphalt
+    - Lycaon
+    - Scarscar
+    - Claw
+    - Hammerteeth
+    - Trigger
+    - Croqueta
+    movimientosGenerales:
+    - {fileID: 4911666892351635637, guid: ccbce13629c274d41a712ac2fef5e1ba, type: 3}
+    - {fileID: 8479273985392095181, guid: 19c69558b73b4e14bab90f2543335b40, type: 3}
+    - {fileID: 5368941978306332136, guid: 4ea1dd6c9a6cb6f4487c4ed84a2cde35, type: 3}
+    myPasiva: []
+    modelo:
+    - model: {fileID: 6527992303782955416, guid: 047836f6e0942864b846c45e73c565f6, type: 3}
+      rate: 0
+    factionModels: []
+    modeloBase: {fileID: 7815895941418553716, guid: 3dc17daba4a1f1f498d1a14a8cac7a2f, type: 3}
+    icono: {fileID: 21300000, guid: f90cc605eb00df34cb7cef669da6508b, type: 3}
+    fuerzaBasica: 1
+    magiaBasica: 0
+    destrezaBasica: 0
+    puntosDeAccion: 2
+    HPbase: 1
+    fuerzaPorNivel: 1
+    magiaPorNivel: 0
+    destrezaPorNivel: 0
+    puntosDeAccionPorNivel: 1
+    HPPorNivel: 1
+    experienciaPorNivel: 2
+    experienciaBase: 0
+    fichaPropia: {fileID: 0}
+    myOwnSounds: []

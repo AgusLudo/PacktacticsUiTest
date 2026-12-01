@@ -1,0 +1,180 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8497304251412007981
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7234848284425609498}
+  - component: {fileID: -6496516567940072292}
+  m_Layer: 0
+  m_Name: WR_C6_5
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7234848284425609498
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &-6496516567940072292
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90629f7ea46651f4681b8c5e630d8d5a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  unlimitedStamine: 1
+  firstEndTurn: 1
+  beginingText:
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: Muy bien. he escuchado que los conejos saben como tratar las heridas
+    speaker: Ruby
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: "\xBFte buscamos esa cosa solo por eso?"
+    speaker: Ojos Azules
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: "si \xBFno es la informacion que buscaban?"
+    speaker: Ruby
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: "\xA1NO! esperaba que nos dijeras dpnde"
+    speaker: Ojos Azules
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: suelen pasar por estas lla...
+    speaker: Mordiscos
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: esos no les serviran. los que suelen venir aqui correran al verlos
+    speaker: Ruby
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: "\xBFque conejo no lo haria?"
+    speaker: Ojos Azules
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: eso mismo
+    speaker: Mordiscos
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: en el bosque. muchos conejos son perseguidos. quizas puedan cambiar pata
+      por pata
+    speaker: Ruby
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: "\xBFpata por pata?"
+    speaker: Mordiscos
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: dice que les hagamos un favor por un favor
+    speaker: Ojos Azules
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: 'exacto. '
+    speaker: Ruby
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: Ya pensaremos en algo
+    speaker: Mordiscos
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: Suele haber muchos tesoros en el bosque. asi que por mi sera una bueana
+      ide encontremos su ayuda o no
+    speaker: Ojos Azules
+  halfwayText: []
+  failsText: []
+  winMesage: []
+  begining: []
+  cardSlots: 0
+  customMarket: []
+  cards: []
+  points: {x: 0, y: 1}
+  currenttry: 0
+  maxTry: 5
+  diplomaticT1: 0100010101
+  diplomaticT2: 0001000101
+  diplomaticT3: 0100010101
+  diplomaticT4: 0101010101
+  resetMap: 0
+  resetPoints: 0
+  resetCards: 0
+  haveIA: 01000000
+  changeBeginin:
+  - changeByName: 0
+    changeByTeam: 1
+    changeByRace: 0
+    changeByTag: 0
+    haveThisFaction: {fileID: 0}
+    targetName: 
+    originTeam: 2
+    origenRace: {fileID: 0}
+    newTeam: 4
+    killThem: 0
+    setHP: 0
+    FullHeal: 0
+    HPSeted: 0
+    giveExp: 0
+    exp: 0
+    changeName: 0
+    newName: 
+  - changeByName: 1
+    changeByTeam: 0
+    changeByRace: 0
+    changeByTag: 0
+    haveThisFaction: {fileID: 0}
+    targetName: ???
+    originTeam: 0
+    origenRace: {fileID: 0}
+    newTeam: 0
+    killThem: 0
+    setHP: 0
+    FullHeal: 0
+    HPSeted: 0
+    giveExp: 0
+    exp: 0
+    changeName: 1
+    newName: Ruby
+  savedManager: {fileID: 0}
+  checkeingChange: 0
+  movingCheck: 0
+  killCheck: 0
+  newChalengeDescription: []
+  transitionListi:
+  - inverter: 0
+    win: 1
+    lose: 0
+    openScreenCover: 1
+    Conditions: []
+    nextStep: {fileID: -6496516567940072292, guid: e54d4a676df7e9943b9207d8d9cc86d1, type: 3}
+  chalenge:
+    Conditions: []
+    chapterName: {x: 1, y: 5}
+    prise: 32000000
+    MaxStars: 1
+  cameraPositioner:
+    haveMovingCamera: 0
+    coordenates: {x: 0, y: 0}

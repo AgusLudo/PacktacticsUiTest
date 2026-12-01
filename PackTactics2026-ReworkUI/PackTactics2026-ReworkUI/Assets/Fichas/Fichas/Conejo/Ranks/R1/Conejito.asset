@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d60d1f1269d013946b050abcf6b6df48, type: 3}
+  m_Name: Conejito
+  m_EditorClassIdentifier: 
+  estadisticaslvl0:
+    myFactions:
+    - {fileID: 11400000, guid: bd7f8596cca087244a94bb0b3cf6403f, type: 2}
+    - {fileID: 11400000, guid: 5f56efc6c6a17e34b9c531e1e2af9e88, type: 2}
+    MyEvo:
+      evolution: {fileID: 11400000, guid: 900248e2d478b844a8746603f31fb77e, type: 2}
+      lvlNeeded: 5
+    preEvolution: {fileID: 0}
+    razaCriatura: Conejito
+    translatedRace:
+    - lenguage: 0
+      description: Conejito
+    - lenguage: 1
+      description: Bunny
+    posiblesNombresCriatura:
+    - Colita De Algodon
+    movimientosGenerales:
+    - {fileID: 4911666892351635637, guid: b37208c680732ed4d9b3e1c0bb17b707, type: 3}
+    - {fileID: 6912731554220772958, guid: 32ad701b540c33b4c9d4e4b8d0c481c4, type: 3}
+    - {fileID: 8479273985392095181, guid: 19c69558b73b4e14bab90f2543335b40, type: 3}
+    - {fileID: 5368941978306332136, guid: 4ea1dd6c9a6cb6f4487c4ed84a2cde35, type: 3}
+    myPasiva: []
+    modelo:
+    - model: {fileID: 2489620626479139671, guid: 8215435c29caf6a4d870c1e43680c7ec, type: 3}
+      rate: 25
+    - model: {fileID: 2489620626479139671, guid: 5cb91975a451bb740b880fb268c3b9c7, type: 3}
+      rate: 25
+    - model: {fileID: 2489620626479139671, guid: 98e6f86001816bf4a9ed0e7747154d5c, type: 3}
+      rate: 25
+    - model: {fileID: 2489620626479139671, guid: a72dbd8461107ef418f1da149e9fc4fe, type: 3}
+      rate: 25
+    - model: {fileID: 2489620626479139671, guid: 3019ec9477f5b174cad62b8d14340258, type: 3}
+      rate: 25
+    - model: {fileID: 2489620626479139671, guid: bdd3322415a24e54caa450917ddd5cc3, type: 3}
+      rate: 25
+    factionModels:
+    - kingdom: {fileID: 11400000, guid: 7b826ee99d51374489f1153372666ab9, type: 2}
+      models:
+      - model: {fileID: 2489620626479139671, guid: 21eafb982c5ea99469a5aa372395ad86, type: 3}
+        rate: 25
+      - model: {fileID: 2489620626479139671, guid: 17650c47b160fb648b13830ade2cf825, type: 3}
+        rate: 5
+    - kingdom: {fileID: 11400000, guid: 903bd5ce470a86e43b7078c42c6fb976, type: 2}
+      models:
+      - model: {fileID: 2489620626479139671, guid: 39fc0f92517726d47b7c5a7db5d5dd08, type: 3}
+        rate: 100
+    modeloBase: {fileID: 7815895941418553716, guid: 3dc17daba4a1f1f498d1a14a8cac7a2f, type: 3}
+    icono: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    fuerzaBasica: 10
+    magiaBasica: 20
+    destrezaBasica: 0
+    puntosDeAccion: 20
+    HPbase: 10
+    fuerzaPorNivel: 1
+    magiaPorNivel: 10
+    destrezaPorNivel: 0
+    puntosDeAccionPorNivel: 2
+    HPPorNivel: 5
+    experienciaPorNivel: 50
+    experienciaBase: 50
+    fichaPropia: {fileID: 0}
+    myOwnSounds:
+    - kind: 0
+      sound: SFX_SquirrelBunnyHurt
+    - kind: 2
+      sound: SFX_SquirrelBunnyDeath
+    evolutionStage: 1

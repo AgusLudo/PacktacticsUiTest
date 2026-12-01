@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d60d1f1269d013946b050abcf6b6df48, type: 3}
+  m_Name: Fenryr
+  m_EditorClassIdentifier: 
+  estadisticaslvl0:
+    myFactions:
+    - {fileID: 11400000, guid: 8b7e348828983b748994b920f5b98001, type: 2}
+    - {fileID: 11400000, guid: 11b130bac6affe844a23472a9b76a5b7, type: 2}
+    - {fileID: 11400000, guid: 5f56efc6c6a17e34b9c531e1e2af9e88, type: 2}
+    MyEvo:
+      evolution: {fileID: 11400000, guid: 888e84d85e6e7e64fb6e9e0a556ee15f, type: 2}
+      lvlNeeded: 10
+    preEvolution: {fileID: 11400000, guid: bdadb09782985f64bbae4d7d1a7455c2, type: 2}
+    razaCriatura: Fenryr
+    translatedRace:
+    - lenguage: 0
+      description: Fenrir
+    - lenguage: 1
+      description: Fenrir
+    posiblesNombresCriatura:
+    - Fenrir
+    movimientosGenerales:
+    - {fileID: 1047632258607499712, guid: 4db9feb5ebd4d80459d8102e98469348, type: 3}
+    - {fileID: 398092147910819459, guid: 1b79414ea79f3a44d9b7d6afd6dff95c, type: 3}
+    - {fileID: 8479273985392095181, guid: c74d377ab99213f4ca335adede0e5646, type: 3}
+    - {fileID: 5368941978306332136, guid: 4ea1dd6c9a6cb6f4487c4ed84a2cde35, type: 3}
+    myPasiva: []
+    modelo:
+    - model: {fileID: -7979351857852296566, guid: 157108c89f6481946b0a787c5eec4ca7, type: 3}
+      rate: 5
+    factionModels: []
+    modeloBase: {fileID: 7815895941418553716, guid: c4804e3a8a4cfa643af9ca2f4b2be20e, type: 3}
+    icono: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    fuerzaBasica: 20
+    magiaBasica: 10
+    destrezaBasica: 0
+    puntosDeAccion: 20
+    HPbase: 20
+    fuerzaPorNivel: 8
+    magiaPorNivel: 1
+    destrezaPorNivel: 0
+    puntosDeAccionPorNivel: 3
+    HPPorNivel: 12
+    experienciaPorNivel: 50
+    experienciaBase: 50
+    fichaPropia: {fileID: 0}
+    myOwnSounds:
+    - kind: 0
+      sound: SFX_WolfHurt
+    - kind: 2
+      sound: SFX_WolfDeath
+    evolutionStage: 2

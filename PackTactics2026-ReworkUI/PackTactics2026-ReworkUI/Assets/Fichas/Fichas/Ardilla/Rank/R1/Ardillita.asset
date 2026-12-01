@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d60d1f1269d013946b050abcf6b6df48, type: 3}
+  m_Name: Ardillita
+  m_EditorClassIdentifier: 
+  estadisticaslvl0:
+    myFactions:
+    - {fileID: 11400000, guid: bd7f8596cca087244a94bb0b3cf6403f, type: 2}
+    - {fileID: 11400000, guid: 5f56efc6c6a17e34b9c531e1e2af9e88, type: 2}
+    MyEvo:
+      evolution: {fileID: 11400000, guid: 41ea9d325c2b7164c9ab79093f2bd255, type: 2}
+      lvlNeeded: 5
+    preEvolution: {fileID: 0}
+    razaCriatura: Ardillita
+    translatedRace:
+    - lenguage: 0
+      description: Ardillita
+    - lenguage: 1
+      description: Squirly
+    posiblesNombresCriatura:
+    - Nueces
+    - Dientes
+    - Peludita
+    - Canelita
+    - Hammy
+    movimientosGenerales:
+    - {fileID: 4911666892351635637, guid: b37208c680732ed4d9b3e1c0bb17b707, type: 3}
+    - {fileID: 8479273985392095181, guid: 19c69558b73b4e14bab90f2543335b40, type: 3}
+    - {fileID: 5368941978306332136, guid: 4ea1dd6c9a6cb6f4487c4ed84a2cde35, type: 3}
+    myPasiva: []
+    modelo:
+    - model: {fileID: 542279713345879696, guid: 66366047cbf1ac04397c93faf7e1a943, type: 3}
+      rate: 5
+    factionModels: []
+    modeloBase: {fileID: 7815895941418553716, guid: 3dc17daba4a1f1f498d1a14a8cac7a2f, type: 3}
+    icono: {fileID: 21300000, guid: fff2728b3a7e910458816da1dbe70a67, type: 3}
+    fuerzaBasica: 10
+    magiaBasica: 10
+    destrezaBasica: 0
+    puntosDeAccion: 30
+    HPbase: 10
+    fuerzaPorNivel: 1
+    magiaPorNivel: 1
+    destrezaPorNivel: 0
+    puntosDeAccionPorNivel: 10
+    HPPorNivel: 6
+    experienciaPorNivel: 50
+    experienciaBase: 50
+    fichaPropia: {fileID: 0}
+    myOwnSounds:
+    - kind: 0
+      sound: SFX_SquirrelBunnyHurt
+    - kind: 2
+      sound: SquirrelBunnyDeath
+    evolutionStage: 1

@@ -1,0 +1,112 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8497304251412007981
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7234848284425609498}
+  - component: {fileID: -6496516567940072292}
+  m_Layer: 0
+  m_Name: WR_C4_5
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7234848284425609498
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &-6496516567940072292
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90629f7ea46651f4681b8c5e630d8d5a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  unlimitedStamine: 1
+  firstEndTurn: 1
+  beginingText:
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: No es la ultima vez que nos vemos
+    speaker: Huesos
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: "\xA1Y NO VUELVAN!"
+    speaker: Lola
+  halfwayText: []
+  failsText: []
+  winMesage: []
+  begining: []
+  cardSlots: 3
+  customMarket: []
+  cards:
+  - card: {fileID: 6394821346385291198, guid: bd12944d5f3bcf240bfbb7714514d38c, type: 3}
+    team: 1
+  - card: {fileID: 7057353286782703305, guid: 73394eca3d7780040b75fe2997ee67a5, type: 3}
+    team: 1
+  points: {x: 0, y: 2}
+  currenttry: 0
+  maxTry: 5
+  diplomaticT1: 
+  diplomaticT2: 
+  diplomaticT3: 
+  diplomaticT4: 
+  resetMap: 0
+  resetPoints: 0
+  resetCards: 0
+  haveIA: 00000000
+  changeBeginin: []
+  savedManager: {fileID: 0}
+  checkeingChange: 0
+  movingCheck: 0
+  killCheck: 0
+  newChalengeDescription: []
+  transitionListi:
+  - inverter: 0
+    win: 1
+    lose: 0
+    openScreenCover: 1
+    Conditions: []
+    nextStep: {fileID: -6496516567940072292, guid: b83a0d8f84386fa49a9e671c8cc75226, type: 3}
+  chalenge:
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: 6837100853545309679, guid: a930b40a8fc9f3b48995ec556c879101, type: 3}
+    - AndCondi:
+      - OrCondi:
+        - {fileID: 6837100853545309679, guid: 6c96540a82644cb459583cd90f646f1a, type: 3}
+    - AndCondi:
+      - OrCondi:
+        - {fileID: 6837100853545309679, guid: 3a5b3f138f84d9044b123243d68f7cb8, type: 3}
+    - AndCondi:
+      - OrCondi:
+        - {fileID: 6837100853545309679, guid: 7af890ddd21d9744bbb2f9ddecf35731, type: 3}
+    chapterName: {x: 1, y: 3}
+    prise: c8000000c8000000c8000000c8000000c8000000
+    MaxStars: 5
+  cameraPositioner:
+    haveMovingCamera: 0
+    coordenates: {x: 0, y: 0}

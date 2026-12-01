@@ -1,0 +1,199 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1859137814989110506
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1859137814989110508}
+  - component: {fileID: 1859137814989110507}
+  - component: {fileID: 1859137814989110509}
+  - component: {fileID: -2771979199824603224}
+  m_Layer: 0
+  m_Name: Recursos
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1859137814989110508
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1859137814989110506}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.8139307, y: -8.472647, z: -1.6108171}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1859137814989110507
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1859137814989110506}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7a23287bbf5d6247ae631a521a8e0d7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  subidaXbajadaY: {x: 0.9, y: 0.3}
+  unidadDefault: {fileID: 11400000, guid: 6ab394eb62533614ab4c323ce2d805e4, type: 2}
+  moveDex: {fileID: 11400000, guid: 05af121617cd44c4c952a0483152a660, type: 2}
+  fichasDex: {fileID: 11400000, guid: 20909588aa3d08f4f9e8172ece889ab2, type: 2}
+  Controls: {fileID: 11400000, guid: 60edbaaf0cc7210418c09aef16b13e13, type: 2}
+  maker: {fileID: 1859137814989110509}
+  posiblesTilesParaPartido:
+  - {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+  - {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+  - {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+  fichaDefault: {fileID: 2451060341486945596, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+  coloresEquipos:
+  - myterial: {fileID: 2100000, guid: a65d5a01c645de546a8bd643104004f6, type: 2}
+    bandera: {fileID: 21300000, guid: 3f5bd6eef65be2243966563753e766c3, type: 3}
+    icon: {fileID: 0}
+    icono: {fileID: 21300000, guid: 52683b62805425940938585a69e36188, type: 3}
+    myColor: {r: 1, g: 1, b: 1, a: 1}
+    myShinyColor: {r: 1, g: 1, b: 1, a: 1}
+    modifiedUnitColor: {r: 0, g: 0, b: 0, a: 0}
+  - myterial: {fileID: 2100000, guid: 0ee484798affd2942a19ce45901df261, type: 2}
+    bandera: {fileID: 21300000, guid: 193b0e4ec8d42d9438c6592a9cd337e6, type: 3}
+    icon: {fileID: 0}
+    icono: {fileID: 21300000, guid: e42e96cc325fd1b4f83cbc08d9afc1a5, type: 3}
+    myColor: {r: 0, g: 0.0377028, b: 1, a: 1}
+    myShinyColor: {r: 0.4575472, g: 0.47399122, b: 1, a: 1}
+    modifiedUnitColor: {r: 0, g: 0, b: 0, a: 0}
+  - myterial: {fileID: 2100000, guid: d9fd7bd4613a33443b1fde7a7ed3215e, type: 2}
+    bandera: {fileID: 21300000, guid: 86bd33d5d6cdd79478a55e27a31d5804, type: 3}
+    icon: {fileID: 0}
+    icono: {fileID: 21300000, guid: a8e5239e9a1c21b4db6417e7fa65652d, type: 3}
+    myColor: {r: 1, g: 0, b: 0, a: 1}
+    myShinyColor: {r: 1, g: 0.4009434, b: 0.4009434, a: 1}
+    modifiedUnitColor: {r: 0, g: 0, b: 0, a: 0}
+  - myterial: {fileID: 2100000, guid: 97f091488357e354fa99fcb7bda88131, type: 2}
+    bandera: {fileID: 21300000, guid: c5d6b614e4ca36744b792e31c6830b93, type: 3}
+    icon: {fileID: 0}
+    icono: {fileID: 21300000, guid: efe2cbc5228fdc949b562663494cec0a, type: 3}
+    myColor: {r: 0, g: 1, b: 0, a: 1}
+    myShinyColor: {r: 0.61781716, g: 1, b: 0.5613208, a: 1}
+    modifiedUnitColor: {r: 0, g: 0, b: 0, a: 0}
+  - myterial: {fileID: 2100000, guid: 6cfa7460f4c48fd49bdce1a1a0d0b704, type: 2}
+    bandera: {fileID: 21300000, guid: a5989d5c9b5a4f14c8355f7e655f4692, type: 3}
+    icon: {fileID: 0}
+    icono: {fileID: 21300000, guid: 902f703bc273bea40a6f85b237e1dda3, type: 3}
+    myColor: {r: 1, g: 0.8503309, b: 0, a: 1}
+    myShinyColor: {r: 1, g: 0.98063135, b: 0.504717, a: 1}
+    modifiedUnitColor: {r: 0, g: 0, b: 0, a: 0}
+  numeroEquipos: 2
+  misFichas: []
+  money: 0
+  maxPoints: 0
+  winer: 0
+  size: {x: 0, y: 0}
+  scenManager: {fileID: -2771979199824603224}
+  myObstacles:
+  - posibleSpawn:
+    - {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    - {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    token: {fileID: 11400000, guid: cd69240d2e935da47878bcf97451058e, type: 2}
+    maxObstacles: 5
+  - posibleSpawn:
+    - {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    - {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    token: {fileID: 11400000, guid: 643d7db7052afd947a4bb7aee73e5d33, type: 2}
+    maxObstacles: 5
+  equiposTraspaso:
+  - unidades:
+    - {fileID: 11400000, guid: 8180371e3592e07418cc3ca80bb84027, type: 2}
+    - {fileID: 11400000, guid: 8180371e3592e07418cc3ca80bb84027, type: 2}
+    - {fileID: 11400000, guid: 43621c2a6d9f6014490b05d23b217aaa, type: 2}
+    - {fileID: 11400000, guid: dc782f7835321344c88ae7a608fbea19, type: 2}
+    teamColor:
+      myterial: {fileID: 2100000, guid: 0ee484798affd2942a19ce45901df261, type: 2}
+      bandera: {fileID: 21300000, guid: b2812d7cf855e8e498a94f9b2171c972, type: 3}
+      icon: {fileID: 0}
+      icono: {fileID: 21300000, guid: e42e96cc325fd1b4f83cbc08d9afc1a5, type: 3}
+      myColor: {r: 0, g: 0.021962166, b: 1, a: 1}
+      myShinyColor: {r: 0, g: 0, b: 0, a: 0}
+      modifiedUnitColor: {r: 0, g: 0, b: 0, a: 0}
+    nombreEquipo: Azul
+  - unidades:
+    - {fileID: 11400000, guid: 8180371e3592e07418cc3ca80bb84027, type: 2}
+    - {fileID: 11400000, guid: 8180371e3592e07418cc3ca80bb84027, type: 2}
+    - {fileID: 11400000, guid: 43621c2a6d9f6014490b05d23b217aaa, type: 2}
+    - {fileID: 11400000, guid: dc782f7835321344c88ae7a608fbea19, type: 2}
+    teamColor:
+      myterial: {fileID: 2100000, guid: d9fd7bd4613a33443b1fde7a7ed3215e, type: 2}
+      bandera: {fileID: 21300000, guid: 256fb6fb66897d945950785ba4d3834c, type: 3}
+      icon: {fileID: 0}
+      icono: {fileID: 21300000, guid: a8e5239e9a1c21b4db6417e7fa65652d, type: 3}
+      myColor: {r: 1, g: 0, b: 0, a: 1}
+      myShinyColor: {r: 0, g: 0, b: 0, a: 0}
+      modifiedUnitColor: {r: 0, g: 0, b: 0, a: 0}
+    nombreEquipo: Rojo
+  - unidades:
+    - {fileID: 11400000, guid: 8180371e3592e07418cc3ca80bb84027, type: 2}
+    - {fileID: 11400000, guid: 8180371e3592e07418cc3ca80bb84027, type: 2}
+    - {fileID: 11400000, guid: 43621c2a6d9f6014490b05d23b217aaa, type: 2}
+    - {fileID: 11400000, guid: dc782f7835321344c88ae7a608fbea19, type: 2}
+    teamColor:
+      myterial: {fileID: 2100000, guid: 97f091488357e354fa99fcb7bda88131, type: 2}
+      bandera: {fileID: 21300000, guid: 5580b46765835df45b5b5de124995c2c, type: 3}
+      icon: {fileID: 0}
+      icono: {fileID: 21300000, guid: efe2cbc5228fdc949b562663494cec0a, type: 3}
+      myColor: {r: 0.066278696, g: 1, b: 0, a: 1}
+      myShinyColor: {r: 0, g: 0, b: 0, a: 0}
+      modifiedUnitColor: {r: 0, g: 0, b: 0, a: 0}
+    nombreEquipo: Verde
+  - unidades:
+    - {fileID: 11400000, guid: 8180371e3592e07418cc3ca80bb84027, type: 2}
+    - {fileID: 11400000, guid: 8180371e3592e07418cc3ca80bb84027, type: 2}
+    - {fileID: 11400000, guid: 43621c2a6d9f6014490b05d23b217aaa, type: 2}
+    - {fileID: 11400000, guid: dc782f7835321344c88ae7a608fbea19, type: 2}
+    teamColor:
+      myterial: {fileID: 2100000, guid: 6cfa7460f4c48fd49bdce1a1a0d0b704, type: 2}
+      bandera: {fileID: 21300000, guid: e679a81f0a595d84cb40341f51f02ab4, type: 3}
+      icon: {fileID: 0}
+      icono: {fileID: 21300000, guid: 902f703bc273bea40a6f85b237e1dda3, type: 3}
+      myColor: {r: 1, g: 0.9864793, b: 0, a: 1}
+      myShinyColor: {r: 0, g: 0, b: 0, a: 0}
+      modifiedUnitColor: {r: 0, g: 0, b: 0, a: 0}
+    nombreEquipo: Amarillo
+  specialPoints: 0
+  glowingMaterial: {fileID: 2100000, guid: 343154f039ac4d9488bc392b1d3c4703, type: 2}
+  mercados: 0
+  probabilidadSpawn: 0
+  winCondition: []
+--- !u!114 &1859137814989110509
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1859137814989110506}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 652d79b4075f44047a490f8b676e2e92, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &-2771979199824603224
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1859137814989110506}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eddf6e2c6fdf0e546a05b08055723f5d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 

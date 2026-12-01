@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: def114e731467574a864f000f8502bc7, type: 3}
+  m_Name: Scauts
+  m_EditorClassIdentifier: 
+  factionIcon: {fileID: 21300000, guid: 1134133333dc9d04a9cbfde4f18e9494, type: 3}
+  factionName: Pack
+  factionCards:
+    pull: {fileID: 11400000, guid: 4596061a2ea4eea4997e403dccddebf5, type: 2}
+    priority: 20
+    pullColor: {r: 0.4433962, g: 0.40365788, b: 0.40365788, a: 1}
+  factionUnit: {fileID: 11400000, guid: e984133351b715443b5af9173a5e0453, type: 2}
+  factionEvents: []

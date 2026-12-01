@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d60d1f1269d013946b050abcf6b6df48, type: 3}
+  m_Name: TiendaLobos
+  m_EditorClassIdentifier: 
+  estadisticaslvl0:
+    MyEvo:
+      evolution: {fileID: 0}
+      lvlNeeded: 0
+    razaCriatura: Mercado Lobos
+    posiblesNombresCriatura: []
+    movimientosGenerales:
+    - {fileID: 4429779994319437765, guid: b229c196fab2c5b49955eae0ce3e6175, type: 3}
+    - {fileID: 4429779994319437765, guid: a5bf1b90b9064b543b25070e7f5165a9, type: 3}
+    - {fileID: 1799413410370730763, guid: 879b4dd86e15fdb428eb70376f63c747, type: 3}
+    myPasiva:
+    - {fileID: 8720430961952435771, guid: 0dddfbd77db40ca4fad368ec964d18d4, type: 3}
+    - {fileID: 5318224428258784195, guid: 298da51a190d6d64eaba1c9941b6dd9f, type: 3}
+    modelo:
+    - model: {fileID: 4724236943255890767, guid: c63112e1cf20c8d4b8417c0157d017ff, type: 3}
+      rate: 0
+    modeloBase: {fileID: 7815895941418553716, guid: 3dc17daba4a1f1f498d1a14a8cac7a2f, type: 3}
+    icono: {fileID: 21300000, guid: bea168367f6d5ae4b96077915b17ff01, type: 3}
+    fuerzaBasica: 0
+    magiaBasica: 0
+    destrezaBasica: 0
+    puntosDeAccion: 1
+    HPbase: 10
+    fuerzaPorNivel: 0
+    magiaPorNivel: 0
+    destrezaPorNivel: 0
+    puntosDeAccionPorNivel: 0
+    HPPorNivel: 5
+    experienciaPorNivel: 500
+    fichaPropia: {fileID: -3190905808409911857, guid: e3625f658ef799d4ba953148d645ae6a, type: 3}
+    myOwnSounds: []

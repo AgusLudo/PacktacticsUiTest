@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d60d1f1269d013946b050abcf6b6df48, type: 3}
+  m_Name: Cachorro
+  m_EditorClassIdentifier: 
+  estadisticaslvl0:
+    myFactions:
+    - {fileID: 11400000, guid: 11b130bac6affe844a23472a9b76a5b7, type: 2}
+    - {fileID: 11400000, guid: bd7f8596cca087244a94bb0b3cf6403f, type: 2}
+    - {fileID: 11400000, guid: 5f56efc6c6a17e34b9c531e1e2af9e88, type: 2}
+    MyEvo:
+      evolution: {fileID: 11400000, guid: 6ab394eb62533614ab4c323ce2d805e4, type: 2}
+      lvlNeeded: 5
+    preEvolution: {fileID: 0}
+    razaCriatura: Cachorro
+    translatedRace:
+    - lenguage: 0
+      description: Cachorro
+    - lenguage: 1
+      description: Puppy
+    posiblesNombresCriatura:
+    - Fido
+    - Bites
+    - Rengo
+    - Cerbero
+    - Rayo
+    - Firulais
+    - Volt
+    - Free of lies
+    - Pulgoso
+    - Lola
+    - Brujita
+    - Cucho
+    - Colmillo
+    - ' Whisper'
+    - Titan
+    - ' Lupin'
+    - Loki
+    - Dagger
+    - Polo
+    - Asphalt
+    - Lycaon
+    - Scarscar
+    - Claw
+    - Hammerteeth
+    - Trigger
+    - Croqueta
+    movimientosGenerales:
+    - {fileID: 4911666892351635637, guid: b37208c680732ed4d9b3e1c0bb17b707, type: 3}
+    - {fileID: 8479273985392095181, guid: 19c69558b73b4e14bab90f2543335b40, type: 3}
+    - {fileID: 5368941978306332136, guid: 4ea1dd6c9a6cb6f4487c4ed84a2cde35, type: 3}
+    myPasiva: []
+    modelo:
+    - model: {fileID: -7979351857852296566, guid: c01fb41aa5226294d9c43ef071f1af76, type: 3}
+      rate: 30
+    - model: {fileID: -7979351857852296566, guid: f6f89c9234840904ebcc4142e4c4f727, type: 3}
+      rate: 30
+    - model: {fileID: -7979351857852296566, guid: 67ae723804302fa48ab98678196f8447, type: 3}
+      rate: 5
+    - model: {fileID: -7979351857852296566, guid: 2f4d789022653bb4c8cd3f072c172693, type: 3}
+      rate: 30
+    - model: {fileID: -7979351857852296566, guid: 36ff7801f3326e848a16a5915445f865, type: 3}
+      rate: 30
+    factionModels:
+    - kingdom: {fileID: 11400000, guid: 903bd5ce470a86e43b7078c42c6fb976, type: 2}
+      models:
+      - model: {fileID: -7979351857852296566, guid: 44f7bf272286e3046aa1d2766f3a8227, type: 3}
+        rate: 15
+      - model: {fileID: -7979351857852296566, guid: f6a17c83d08d0e34d8b678e9e24f5825, type: 3}
+        rate: 30
+    - kingdom: {fileID: 11400000, guid: 7b826ee99d51374489f1153372666ab9, type: 2}
+      models:
+      - model: {fileID: -7979351857852296566, guid: 1f7674c78acf4f842a3232c3de09ad43, type: 3}
+        rate: 15
+      - model: {fileID: -7979351857852296566, guid: 7a8c753f9868beb468547e9166d6cefa, type: 3}
+        rate: 15
+      - model: {fileID: -7979351857852296566, guid: 7b48ba2a4e252ef41803bc73686b1663, type: 3}
+        rate: 15
+    modeloBase: {fileID: 7815895941418553716, guid: 3dc17daba4a1f1f498d1a14a8cac7a2f, type: 3}
+    icono: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    fuerzaBasica: 20
+    magiaBasica: 10
+    destrezaBasica: 0
+    puntosDeAccion: 10
+    HPbase: 20
+    fuerzaPorNivel: 5
+    magiaPorNivel: 1
+    destrezaPorNivel: 0
+    puntosDeAccionPorNivel: 2
+    HPPorNivel: 10
+    experienciaPorNivel: 50
+    experienciaBase: 50
+    fichaPropia: {fileID: 0}
+    myOwnSounds: []
+    evolutionStage: 1

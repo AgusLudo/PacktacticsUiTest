@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5469546405138483225
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5145806180003485630}
+  - component: {fileID: 6912731554220772958}
+  m_Layer: 0
+  m_Name: HealingTouch
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5145806180003485630
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5469546405138483225}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 592.2235, y: 325.45053, z: -207.74136}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6912731554220772958
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5469546405138483225}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 268dfea39aea28e4e9cccde83f2cc9e3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Cost: 10
+  Descripcion: 
+  skillName: Toque suave
+  particles: {fileID: 5969342519948097031, guid: 13e3f1a01e32ffa439ba2f6b1cde3fd6, type: 3}
+  myIcon: {fileID: 21300000, guid: 251c7ef47a293994c8e8cd54e1a4e94a, type: 3}
+  iconoBoton: {fileID: 21300000, guid: 507b831d62ab83441baa7564c37a5033, type: 3}
+  soundName: heal
+  defaulTSprite: {fileID: 21300000, guid: 289703fa9977c11448729ed710f29ae6, type: 3}
+  IAValue: 4
+  BasicExp: 100
+  expBlocks:
+  - factions:
+    - {fileID: 11400000, guid: e2dca1ffb3ec37b4a8dca067e549d0b9, type: 2}
+    expMultiplier: 10
+  efectcMultiplier: 100
+  descriptionGame:
+  - lenguage: 0
+    description: Cura a <b>un aliado</b> por <b>-unitHeal-</b> puntos.
+  - lenguage: 1
+    description: heal <b>a ally</b> for <b>-unitHeal-</b> points.
+  descriptionSelector:
+  - lenguage: 0
+    description: gasta <b><color=blue> -cost- puntos de accion</color></b> y cura
+      <b><color=green>-%-% curacion</color><b> a un aliado
+  - lenguage: 1
+    description: use <b><color=blue> -cost- action points</color></b> and <b><color=green>heal
+      for -%-% Heal</color><b> to a unit
+  skillTranslatedName:
+  - lenguage: 0
+    description: toque suave
+  - lenguage: 1
+    description: little touch

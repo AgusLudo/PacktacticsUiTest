@@ -1,0 +1,671 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8497304251412007981
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7234848284425609498}
+  - component: {fileID: 4789574291186338664}
+  - component: {fileID: 4350098765488696145}
+  - component: {fileID: 21966866100130860}
+  m_Layer: 0
+  m_Name: WR_D_C9
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7234848284425609498
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4789574291186338664
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d4b1f558acf5104bae89137201d31b1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  unlimitedStamine: 0
+  tutorialProg: []
+  PreopenTutorial: 1
+  firstEndTurn: 1
+  beginingText:
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    translatedMesage:
+    - lenguage: 0
+      description: "\xBFcomo nos metimos en esto?...."
+    - lenguage: 1
+      description: How did we get into this?...
+    mesage: "\xBFcomo nos metimos en esto?...."
+    speaker: Ojos Azules
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    translatedMesage:
+    - lenguage: 0
+      description: necesitamos la informacion para la medicina
+    - lenguage: 1
+      description: we need the information for that medicine
+    mesage: necesitamos la informacion para la medicina
+    speaker: Mordiscos
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    translatedMesage:
+    - lenguage: 0
+      description: "tranquilos peque\xF1os, solo recuperaremos la pradera y luego
+        les diremos lo que necesitan"
+    - lenguage: 1
+      description: calm down little ones, we'll just take back the meadow and then
+        we'll tell them what they need
+    mesage: "tranquilos peque\xF1os, solo recuperaremos la pradera y luego les diremos
+      lo que necesitan"
+    speaker: Gran Salto
+  halfwayText: []
+  failsText:
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    translatedMesage: []
+    mesage: "Parese que aun estas muy peque\xF1o hermanito"
+    speaker: Huellitas
+  winMesage:
+  - imageRigth: {fileID: 0}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    translatedMesage: []
+    mesage: "\xA1LO LOGRE!"
+    speaker: Mordiscos
+  - imageRigth: {fileID: 0}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    translatedMesage: []
+    mesage: la roca malvada ya es historia...
+    speaker: Mordiscos
+  - imageRigth: {fileID: 0}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    translatedMesage: []
+    mesage: "no no. verdad... \xA1ACABE CON EL GRAN MOSNTRUO DE ROCA!"
+    speaker: Mordiscos
+  begining: []
+  beginingTiles:
+  - firstCoordinates: {x: 6, y: 6}
+    secondCcoordinates: {x: 15, y: 20}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+  - firstCoordinates: {x: 5, y: 11}
+    secondCcoordinates: {x: 5, y: 18}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+  - firstCoordinates: {x: 4, y: 12}
+    secondCcoordinates: {x: 4, y: 16}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+  - firstCoordinates: {x: 15, y: 7}
+    secondCcoordinates: {x: 15, y: 19}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+  - firstCoordinates: {x: 16, y: 12}
+    secondCcoordinates: {x: 17, y: 20}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+  - firstCoordinates: {x: 18, y: 13}
+    secondCcoordinates: {x: 18, y: 20}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+  - firstCoordinates: {x: 19, y: 15}
+    secondCcoordinates: {x: 19, y: 20}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+  - firstCoordinates: {x: 7, y: 14}
+    secondCcoordinates: {x: 7, y: 20}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: 3fcf1f3733c9c5b45b19128e3caea140, type: 3}
+  - firstCoordinates: {x: 6, y: 20}
+    secondCcoordinates: {x: 6, y: 20}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: 3fcf1f3733c9c5b45b19128e3caea140, type: 3}
+  - firstCoordinates: {x: 6, y: 16}
+    secondCcoordinates: {x: 6, y: 16}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: 3fcf1f3733c9c5b45b19128e3caea140, type: 3}
+  - firstCoordinates: {x: 8, y: 13}
+    secondCcoordinates: {x: 8, y: 13}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: 3fcf1f3733c9c5b45b19128e3caea140, type: 3}
+  - firstCoordinates: {x: 4, y: 7}
+    secondCcoordinates: {x: 5, y: 9}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+  - firstCoordinates: {x: 3, y: 8}
+    secondCcoordinates: {x: 3, y: 8}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+  - firstCoordinates: {x: 5, y: 10}
+    secondCcoordinates: {x: 5, y: 10}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+  - firstCoordinates: {x: 6, y: 11}
+    secondCcoordinates: {x: 6, y: 12}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+  - firstCoordinates: {x: 16, y: 8}
+    secondCcoordinates: {x: 19, y: 11}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+  - firstCoordinates: {x: 15, y: 10}
+    secondCcoordinates: {x: 15, y: 11}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+  - firstCoordinates: {x: 14, y: 11}
+    secondCcoordinates: {x: 17, y: 11}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+  - firstCoordinates: {x: 6, y: 12}
+    secondCcoordinates: {x: 14, y: 12}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+  - firstCoordinates: {x: 9, y: 13}
+    secondCcoordinates: {x: 9, y: 13}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+  - firstCoordinates: {x: 10, y: 13}
+    secondCcoordinates: {x: 10, y: 14}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+  - firstCoordinates: {x: 11, y: 15}
+    secondCcoordinates: {x: 11, y: 16}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+  - firstCoordinates: {x: 12, y: 17}
+    secondCcoordinates: {x: 12, y: 18}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+  - firstCoordinates: {x: 13, y: 19}
+    secondCcoordinates: {x: 13, y: 20}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+  - firstCoordinates: {x: 8, y: 8}
+    secondCcoordinates: {x: 9, y: 8}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+  - firstCoordinates: {x: 12, y: 8}
+    secondCcoordinates: {x: 14, y: 9}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+  - firstCoordinates: {x: 6, y: 10}
+    secondCcoordinates: {x: 7, y: 10}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+  - firstCoordinates: {x: 7, y: 11}
+    secondCcoordinates: {x: 8, y: 11}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+  - firstCoordinates: {x: 5, y: 11}
+    secondCcoordinates: {x: 5, y: 12}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+  - firstCoordinates: {x: 6, y: 13}
+    secondCcoordinates: {x: 7, y: 13}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+  - firstCoordinates: {x: 11, y: 13}
+    secondCcoordinates: {x: 15, y: 13}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+  - firstCoordinates: {x: 15, y: 12}
+    secondCcoordinates: {x: 15, y: 13}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+  - firstCoordinates: {x: 7, y: 16}
+    secondCcoordinates: {x: 7, y: 16}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+  - firstCoordinates: {x: 9, y: 19}
+    secondCcoordinates: {x: 9, y: 19}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+  - firstCoordinates: {x: 14, y: 16}
+    secondCcoordinates: {x: 14, y: 16}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+  - firstCoordinates: {x: 16, y: 18}
+    secondCcoordinates: {x: 17, y: 19}
+    changeOwner: 1
+    owner: 0
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+  beginingUnits:
+  - coordinates: {x: 6, y: 16}
+    owner: 1
+    lvl: 4
+    unit: {fileID: 11400000, guid: 8180371e3592e07418cc3ca80bb84027, type: 2}
+    specialName: Mordiscos
+    register: 1
+    specialSkin: {fileID: -7979351857852296566, guid: 1044b57fe92d2a84d88e6dd84efdd307, type: 3}
+  - coordinates: {x: 5, y: 15}
+    owner: 1
+    lvl: 4
+    unit: {fileID: 11400000, guid: 8180371e3592e07418cc3ca80bb84027, type: 2}
+    specialName: Ojos Azules
+    register: 1
+    specialSkin: {fileID: -7979351857852296566, guid: 6021a57da786eb24986a8143b053be03, type: 3}
+  - coordinates: {x: 5, y: 16}
+    owner: 1
+    lvl: 4
+    unit: {fileID: 11400000, guid: d407f7da4fb793f4ab85f48b74c41174, type: 2}
+    specialName: Colita de Algodon
+    register: 1
+    specialSkin: {fileID: 2489620626479139671, guid: f703978f68c487f4e80f47a69f9e4b16, type: 3}
+  - coordinates: {x: 7, y: 17}
+    owner: 1
+    lvl: 2
+    unit: {fileID: 11400000, guid: d407f7da4fb793f4ab85f48b74c41174, type: 2}
+    specialName: Rosa
+    register: 1
+    specialSkin: {fileID: 2489620626479139671, guid: 36d524cdd5bb3f64c8a8be1ceeb05cb3, type: 3}
+  - coordinates: {x: 7, y: 14}
+    owner: 1
+    lvl: 7
+    unit: {fileID: 11400000, guid: 0b7a7a8d052fe1144a19e39e3bce87ec, type: 2}
+    specialName: Gran Rosa
+    register: 1
+    specialSkin: {fileID: 2489620626479139671, guid: f2f4d2f8558b87e4e966c4f61439dd18, type: 3}
+  - coordinates: {x: 8, y: 14}
+    owner: 1
+    lvl: 7
+    unit: {fileID: 11400000, guid: 0b7a7a8d052fe1144a19e39e3bce87ec, type: 2}
+    specialName: Salto
+    register: 1
+    specialSkin: {fileID: 2489620626479139671, guid: 67d7853dbc4555344bf254c264314f2d, type: 3}
+  - coordinates: {x: 9, y: 15}
+    owner: 1
+    lvl: 7
+    unit: {fileID: 11400000, guid: 0b7a7a8d052fe1144a19e39e3bce87ec, type: 2}
+    specialName: Carbonillo
+    register: 1
+    specialSkin: {fileID: 2489620626479139671, guid: d6bfc6d96abd3564988f815fc7e9604b, type: 3}
+  - coordinates: {x: 6, y: 6}
+    owner: 2
+    lvl: 5
+    unit: {fileID: 11400000, guid: 6ab394eb62533614ab4c323ce2d805e4, type: 2}
+    specialName: 
+    register: 1
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 7, y: 6}
+    owner: 2
+    lvl: 4
+    unit: {fileID: 11400000, guid: 8180371e3592e07418cc3ca80bb84027, type: 2}
+    specialName: 
+    register: 1
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 6, y: 7}
+    owner: 2
+    lvl: 4
+    unit: {fileID: 11400000, guid: 8180371e3592e07418cc3ca80bb84027, type: 2}
+    specialName: 
+    register: 1
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 16, y: 10}
+    owner: 3
+    lvl: 6
+    unit: {fileID: 11400000, guid: 70b2bdd60754a06478ff856c21991fec, type: 2}
+    specialName: 
+    register: 1
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 17, y: 9}
+    owner: 3
+    lvl: 4
+    unit: {fileID: 11400000, guid: 998edba9d5e099d4d97cf435f0536e2d, type: 2}
+    specialName: 
+    register: 1
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 17, y: 10}
+    owner: 3
+    lvl: 4
+    unit: {fileID: 11400000, guid: 998edba9d5e099d4d97cf435f0536e2d, type: 2}
+    specialName: 
+    register: 1
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 19, y: 20}
+    owner: 4
+    lvl: 5
+    unit: {fileID: 11400000, guid: 4b6d226702dd8b94da38fbc47c5d59d8, type: 2}
+    specialName: 
+    register: 1
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 19, y: 19}
+    owner: 4
+    lvl: 4
+    unit: {fileID: 11400000, guid: dc782f7835321344c88ae7a608fbea19, type: 2}
+    specialName: 
+    register: 1
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 18, y: 20}
+    owner: 4
+    lvl: 4
+    unit: {fileID: 11400000, guid: dc782f7835321344c88ae7a608fbea19, type: 2}
+    specialName: 
+    register: 1
+    specialSkin: {fileID: 0}
+  Decorations:
+  - firstCoordinates: {x: 5, y: 13}
+    secondCcoordinates: {x: 5, y: 13}
+    lvl: 1
+    unit: {fileID: 11400000, guid: cd69240d2e935da47878bcf97451058e, type: 2}
+    specialName: 
+    register: 0
+    specialSkin: {fileID: 0}
+  - firstCoordinates: {x: 11, y: 8}
+    secondCcoordinates: {x: 11, y: 8}
+    lvl: 1
+    unit: {fileID: 11400000, guid: cd69240d2e935da47878bcf97451058e, type: 2}
+    specialName: 
+    register: 0
+    specialSkin: {fileID: 0}
+  - firstCoordinates: {x: 14, y: 9}
+    secondCcoordinates: {x: 14, y: 9}
+    lvl: 1
+    unit: {fileID: 11400000, guid: cd69240d2e935da47878bcf97451058e, type: 2}
+    specialName: 
+    register: 0
+    specialSkin: {fileID: 0}
+  - firstCoordinates: {x: 13, y: 13}
+    secondCcoordinates: {x: 13, y: 13}
+    lvl: 1
+    unit: {fileID: 11400000, guid: cd69240d2e935da47878bcf97451058e, type: 2}
+    specialName: 
+    register: 0
+    specialSkin: {fileID: 0}
+  - firstCoordinates: {x: 16, y: 15}
+    secondCcoordinates: {x: 16, y: 15}
+    lvl: 1
+    unit: {fileID: 11400000, guid: cd69240d2e935da47878bcf97451058e, type: 2}
+    specialName: 
+    register: 0
+    specialSkin: {fileID: 0}
+  - firstCoordinates: {x: 10, y: 17}
+    secondCcoordinates: {x: 10, y: 17}
+    lvl: 1
+    unit: {fileID: 11400000, guid: cd69240d2e935da47878bcf97451058e, type: 2}
+    specialName: 
+    register: 0
+    specialSkin: {fileID: 0}
+  - firstCoordinates: {x: 10, y: 8}
+    secondCcoordinates: {x: 10, y: 8}
+    lvl: 1
+    unit: {fileID: 11400000, guid: 643d7db7052afd947a4bb7aee73e5d33, type: 2}
+    specialName: 
+    register: 0
+    specialSkin: {fileID: 0}
+  - firstCoordinates: {x: 8, y: 10}
+    secondCcoordinates: {x: 8, y: 10}
+    lvl: 1
+    unit: {fileID: 11400000, guid: 643d7db7052afd947a4bb7aee73e5d33, type: 2}
+    specialName: 
+    register: 0
+    specialSkin: {fileID: 0}
+  - firstCoordinates: {x: 5, y: 13}
+    secondCcoordinates: {x: 6, y: 14}
+    lvl: 1
+    unit: {fileID: 11400000, guid: 643d7db7052afd947a4bb7aee73e5d33, type: 2}
+    specialName: 
+    register: 0
+    specialSkin: {fileID: 0}
+  - firstCoordinates: {x: 12, y: 13}
+    secondCcoordinates: {x: 14, y: 14}
+    lvl: 1
+    unit: {fileID: 11400000, guid: 643d7db7052afd947a4bb7aee73e5d33, type: 2}
+    specialName: 
+    register: 0
+    specialSkin: {fileID: 0}
+  - firstCoordinates: {x: 15, y: 16}
+    secondCcoordinates: {x: 16, y: 16}
+    lvl: 1
+    unit: {fileID: 11400000, guid: 643d7db7052afd947a4bb7aee73e5d33, type: 2}
+    specialName: 
+    register: 0
+    specialSkin: {fileID: 0}
+  - firstCoordinates: {x: 9, y: 16}
+    secondCcoordinates: {x: 10, y: 18}
+    lvl: 1
+    unit: {fileID: 11400000, guid: 643d7db7052afd947a4bb7aee73e5d33, type: 2}
+    specialName: 
+    register: 0
+    specialSkin: {fileID: 0}
+  - firstCoordinates: {x: 11, y: 17}
+    secondCcoordinates: {x: 11, y: 17}
+    lvl: 1
+    unit: {fileID: 11400000, guid: 643d7db7052afd947a4bb7aee73e5d33, type: 2}
+    specialName: 
+    register: 0
+    specialSkin: {fileID: 0}
+  - firstCoordinates: {x: 9, y: 12}
+    secondCcoordinates: {x: 9, y: 12}
+    lvl: 1
+    unit: {fileID: 11400000, guid: 34ff1da9b81f1034687d4960e69d3348, type: 2}
+    specialName: 
+    register: 0
+    specialSkin: {fileID: 0}
+  - firstCoordinates: {x: 8, y: 17}
+    secondCcoordinates: {x: 8, y: 17}
+    lvl: 10
+    unit: {fileID: 11400000, guid: 34ff1da9b81f1034687d4960e69d3348, type: 2}
+    specialName: 
+    register: 0
+    specialSkin: {fileID: 0}
+  - firstCoordinates: {x: 16, y: 18}
+    secondCcoordinates: {x: 16, y: 18}
+    lvl: 10
+    unit: {fileID: 11400000, guid: 34ff1da9b81f1034687d4960e69d3348, type: 2}
+    specialName: 
+    register: 0
+    specialSkin: {fileID: 0}
+  cardSlots: 3
+  customMarket: []
+  cards:
+  - card: {fileID: 7057353286782703305, guid: 73394eca3d7780040b75fe2997ee67a5, type: 3}
+    team: 1
+  points: {x: 1, y: 1}
+  currenttry: 0
+  maxTry: 6
+  diplomaticT1: 01000000
+  diplomaticT2: 00010000
+  diplomaticT3: 00000100
+  diplomaticT4: 00000001
+  resetMap: 1
+  resetPoints: 1
+  resetCards: 1
+  resetTurns: 1
+  haveIA: 0000010101
+  changeBeginin: []
+  savedManager: {fileID: 0}
+  checkeingChange: 0
+  movingCheck: 0
+  killCheck: 1
+  newChalengeDescription:
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: 4559492383138652176, guid: 5802c1526f25f3546bced7e9b9a05621, type: 3}
+      ConditionDescription: Gana la partida con al menos 4 unidades vivas
+      translatedDescription:
+      - lenguage: 0
+        description: Gana la partida con al menos 4 unidades vivas
+      - lenguage: 1
+        description: Win the game with at least 4 living units
+    - AndCondi:
+      - OrCondi:
+        - {fileID: 4559492383138652176, guid: 40880f628d7a79243855bc9970210fa1, type: 3}
+      ConditionDescription: Gana la partida sin perder unidades
+      translatedDescription:
+      - lenguage: 0
+        description: Gana la partida sin perder unidades
+      - lenguage: 1
+        description: ' Win the game without losing units'
+    - AndCondi:
+      - OrCondi:
+        - {fileID: -209480881771881780, guid: 2d1d3672fc0cc1846901225c2a59f39c, type: 3}
+      ConditionDescription: Gana la partida en menos de 10 turnos
+      translatedDescription:
+      - lenguage: 0
+        description: Gana la partida en menos de 10 turnos
+      - lenguage: 1
+        description: Win the game in less than 10 turns
+    - AndCondi:
+      - OrCondi:
+        - {fileID: -6486140607434441404, guid: 47fb9b5fa29da28468e6154048123803, type: 3}
+      ConditionDescription: Gana la partida sin usar cartas
+      translatedDescription:
+      - lenguage: 0
+        description: Gana la partida sin usar cartas
+      - lenguage: 1
+        description: ' Win the game without using cards'
+    chapterName: {x: 0, y: 0}
+    prise: 
+    MaxStars: 0
+  transitionListi:
+  - inverter: 1
+    win: 0
+    lose: 1
+    openScreenCover: 1
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: 4350098765488696145}
+      ConditionDescription: 
+      translatedDescription: []
+    nextStep: {fileID: 4789574291186338664, guid: 73253b26a98b6f04c97ea00fa1a1e307, type: 3}
+  - inverter: 0
+    win: 1
+    lose: 0
+    openScreenCover: 1
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: 21966866100130860}
+      ConditionDescription: 
+      translatedDescription: []
+    nextStep: {fileID: 4789574291186338664, guid: 3dd65a205252e0b4187e4a8510fcdb4e, type: 3}
+  chalenge:
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: 4559492383138652176, guid: 5802c1526f25f3546bced7e9b9a05621, type: 3}
+      ConditionDescription: Gana la partida con al menos 4 unidades vivas
+      translatedDescription:
+      - lenguage: 0
+        description: Gana la partida con al menos 4 unidades vivas
+      - lenguage: 1
+        description: Win the game with at least 4 living units
+    - AndCondi:
+      - OrCondi:
+        - {fileID: 4559492383138652176, guid: 40880f628d7a79243855bc9970210fa1, type: 3}
+      ConditionDescription: Gana la partida sin perder unidades
+      translatedDescription:
+      - lenguage: 0
+        description: Gana la partida sin perder unidades
+      - lenguage: 1
+        description: ' Win the game without losing units'
+    - AndCondi:
+      - OrCondi:
+        - {fileID: -209480881771881780, guid: 2d1d3672fc0cc1846901225c2a59f39c, type: 3}
+      ConditionDescription: Gana la partida en menos de 10 turnos
+      translatedDescription:
+      - lenguage: 0
+        description: Gana la partida en menos de 10 turnos
+      - lenguage: 1
+        description: Win the game in less than 10 turns
+    - AndCondi:
+      - OrCondi:
+        - {fileID: -6486140607434441404, guid: 47fb9b5fa29da28468e6154048123803, type: 3}
+      ConditionDescription: Gana la partida sin usar cartas
+      translatedDescription:
+      - lenguage: 0
+        description: Gana la partida sin usar cartas
+      - lenguage: 1
+        description: ' Win the game without using cards'
+    chapterName: {x: 0, y: 8}
+    prise: c8000000c8000000c8000000c8000000c8000000
+    MaxStars: 5
+  cameraPositioner:
+    haveMovingCamera: 1
+    coordenates: {x: 9, y: 13}
+--- !u!114 &4350098765488696145
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e221b0ad04837d45814923d4f548b32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  invert: 0
+  team: 1
+--- !u!114 &21966866100130860
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 215dc54e74f5db24aa72a6f1a98d9f62, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  invert: 0

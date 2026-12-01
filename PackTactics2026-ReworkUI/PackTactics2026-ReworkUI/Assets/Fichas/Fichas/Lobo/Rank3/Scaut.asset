@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d60d1f1269d013946b050abcf6b6df48, type: 3}
+  m_Name: Scaut
+  m_EditorClassIdentifier: 
+  estadisticaslvl0:
+    myFactions:
+    - {fileID: 11400000, guid: 8b7e348828983b748994b920f5b98001, type: 2}
+    - {fileID: 11400000, guid: 11b130bac6affe844a23472a9b76a5b7, type: 2}
+    - {fileID: 11400000, guid: 5f56efc6c6a17e34b9c531e1e2af9e88, type: 2}
+    MyEvo:
+      evolution: {fileID: 0}
+      lvlNeeded: 0
+    preEvolution: {fileID: 11400000, guid: ccbb5f50dc253dd4ba78e346a3c486ef, type: 2}
+    razaCriatura: Gran Lobo
+    translatedRace:
+    - lenguage: 0
+      description: Gran lobo alfa
+    - lenguage: 1
+      description: Great alpha wolf
+    posiblesNombresCriatura:
+    - Scaut
+    movimientosGenerales:
+    - {fileID: 2090646765214352653, guid: f4bbfaa528cbf89419960b5e4b705688, type: 3}
+    - {fileID: 398092147910819459, guid: 1b79414ea79f3a44d9b7d6afd6dff95c, type: 3}
+    - {fileID: 8479273985392095181, guid: 5c00d7c9efd345346b1008758cbf9f39, type: 3}
+    - {fileID: 5368941978306332136, guid: 4ea1dd6c9a6cb6f4487c4ed84a2cde35, type: 3}
+    myPasiva: []
+    modelo:
+    - model: {fileID: -7979351857852296566, guid: e438b22ef1c48b940884b311e3a1fd65, type: 3}
+      rate: 50
+    factionModels:
+    - kingdom: {fileID: 11400000, guid: 7b826ee99d51374489f1153372666ab9, type: 2}
+      models:
+      - model: {fileID: -7979351857852296566, guid: f3be763c7ec424d43ad208e51b89f6b3, type: 3}
+        rate: 50
+    modeloBase: {fileID: 7815895941418553716, guid: c4804e3a8a4cfa643af9ca2f4b2be20e, type: 3}
+    icono: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    fuerzaBasica: 20
+    magiaBasica: 10
+    destrezaBasica: 0
+    puntosDeAccion: 20
+    HPbase: 30
+    fuerzaPorNivel: 9.5
+    magiaPorNivel: 1
+    destrezaPorNivel: 0
+    puntosDeAccionPorNivel: 4
+    HPPorNivel: 12.5
+    experienciaPorNivel: 50
+    experienciaBase: 50
+    fichaPropia: {fileID: 0}
+    myOwnSounds:
+    - kind: 0
+      sound: SFX_WolfHurt
+    - kind: 2
+      sound: SFX_WolfDeath
+    evolutionStage: 3

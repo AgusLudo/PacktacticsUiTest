@@ -1,0 +1,529 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8497304251412007981
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7234848284425609498}
+  - component: {fileID: 4789574291186338664}
+  - component: {fileID: 4350098765488696145}
+  - component: {fileID: 21966866100130860}
+  m_Layer: 0
+  m_Name: WR_D_C3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7234848284425609498
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4789574291186338664
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d4b1f558acf5104bae89137201d31b1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  unlimitedStamine: 0
+  tutorialProg: []
+  PreopenTutorial: 1
+  firstEndTurn: 1
+  beginingText:
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    translatedMesage:
+    - lenguage: 0
+      description: Cacemos un conejo, pero mantente en pie
+    - lenguage: 1
+      description: Let's hunt a rabbit, but stay on your feet
+    mesage: Cacemos un conejo, pero mantente en pie
+    speaker: Huellitas
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    translatedMesage:
+    - lenguage: 0
+      description: No dejes que te humille uno de esos chiquitines
+    - lenguage: 1
+      description: Don't let one of those little ones humiliate you.
+    mesage: No dejes que te umille un conejo
+    speaker: Huellitas
+  halfwayText: []
+  failsText:
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    translatedMesage: []
+    mesage: "Parese que aun estas muy peque\xF1o hermanito"
+    speaker: Huellitas
+  winMesage:
+  - imageRigth: {fileID: 0}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    translatedMesage: []
+    mesage: "\xA1LO LOGRE!"
+    speaker: Mordiscos
+  - imageRigth: {fileID: 0}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    translatedMesage: []
+    mesage: la roca malvada ya es historia...
+    speaker: Mordiscos
+  - imageRigth: {fileID: 0}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    translatedMesage: []
+    mesage: "no no. verdad... \xA1ACABE CON EL GRAN MOSNTRUO DE ROCA!"
+    speaker: Mordiscos
+  begining:
+  - coordinates: {x: 12, y: 4}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 9, y: 5}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 10, y: 5}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 11, y: 5}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 13, y: 5}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 8, y: 6}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 9, y: 6}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 10, y: 6}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 12, y: 6}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 13, y: 6}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 12, y: 5}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 3fcf1f3733c9c5b45b19128e3caea140, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 11, y: 6}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 3fcf1f3733c9c5b45b19128e3caea140, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 9, y: 7}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 10, y: 7}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 12, y: 7}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 13, y: 7}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 10, y: 12}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 11, y: 12}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 10, y: 13}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 11, y: 13}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 12, y: 13}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 10, y: 14}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 11, y: 14}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 11, y: 7}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 9, y: 8}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 10, y: 8}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 11, y: 8}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 12, y: 8}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 10, y: 9}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 11, y: 9}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 12, y: 9}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 10, y: 10}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 11, y: 10}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 10, y: 11}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 11, y: 11}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 12, y: 11}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 11, y: 7}
+    owner: 1
+    lvl: 1
+    unit: {fileID: 11400000, guid: 8180371e3592e07418cc3ca80bb84027, type: 2}
+    specialName: Mordiscos
+    tileTipe: {fileID: 0}
+    register: 1
+    specialSkin: {fileID: -7979351857852296566, guid: 1044b57fe92d2a84d88e6dd84efdd307, type: 3}
+  - coordinates: {x: 11, y: 6}
+    owner: 1
+    lvl: 1
+    unit: {fileID: 11400000, guid: 8180371e3592e07418cc3ca80bb84027, type: 2}
+    specialName: Huellitas
+    tileTipe: {fileID: 0}
+    register: 1
+    specialSkin: {fileID: -7979351857852296566, guid: 5e8eed2996c4da34d9895ea900a5cf17, type: 3}
+  - coordinates: {x: 11, y: 13}
+    owner: 2
+    lvl: 1
+    unit: {fileID: 11400000, guid: d407f7da4fb793f4ab85f48b74c41174, type: 2}
+    specialName: Conejo silvestre
+    tileTipe: {fileID: 0}
+    register: 1
+    specialSkin: {fileID: 2489620626479139671, guid: 39fc0f92517726d47b7c5a7db5d5dd08, type: 3}
+  beginingTiles: []
+  beginingUnits: []
+  Decorations: []
+  cardSlots: 3
+  customMarket: []
+  cards: []
+  points: {x: 0, y: 1}
+  currenttry: 0
+  maxTry: 6
+  diplomaticT1: 
+  diplomaticT2: 
+  diplomaticT3: 
+  diplomaticT4: 
+  resetMap: 1
+  resetPoints: 1
+  resetCards: 1
+  resetTurns: 0
+  haveIA: 0000010000
+  changeBeginin: []
+  savedManager: {fileID: 0}
+  checkeingChange: 0
+  movingCheck: 0
+  killCheck: 1
+  newChalengeDescription:
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: 6837100853545309679, guid: a930b40a8fc9f3b48995ec556c879101, type: 3}
+      ConditionDescription: Huellitas Debe sobrevivir
+      translatedDescription:
+      - lenguage: 0
+        description: Huellitas Debe sobrevivir
+      - lenguage: 1
+        description: Huellitas must survive
+    - AndCondi:
+      - OrCondi:
+        - {fileID: 6837100853545309679, guid: 6c96540a82644cb459583cd90f646f1a, type: 3}
+      ConditionDescription: Mordiscos Debe sobrevivir
+      translatedDescription:
+      - lenguage: 0
+        description: Mordiscos Debe sobrevivir
+      - lenguage: 1
+        description: Mordiscos must survive
+    chapterName: {x: 0, y: 0}
+    prise: 
+    MaxStars: 0
+  transitionListi:
+  - inverter: 1
+    win: 0
+    lose: 1
+    openScreenCover: 1
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: 4350098765488696145}
+      ConditionDescription: 
+      translatedDescription: []
+    nextStep: {fileID: 4789574291186338664, guid: 08ce05d934331284eac6c8791c1970d4, type: 3}
+  - inverter: 0
+    win: 1
+    lose: 0
+    openScreenCover: 1
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: 21966866100130860}
+      ConditionDescription: 
+      translatedDescription: []
+    nextStep: {fileID: 4789574291186338664, guid: 4c39e7165895c1a4990afaec7eec2d24, type: 3}
+  chalenge:
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: 6837100853545309679, guid: a930b40a8fc9f3b48995ec556c879101, type: 3}
+      ConditionDescription: Huellitas Debe sobrevivir
+      translatedDescription:
+      - lenguage: 0
+        description: Huellitas Debe sobrevivir
+      - lenguage: 1
+        description: Huellitas must survive
+    - AndCondi:
+      - OrCondi:
+        - {fileID: 6837100853545309679, guid: 6c96540a82644cb459583cd90f646f1a, type: 3}
+      ConditionDescription: Mordiscos Debe sobrevivir
+      translatedDescription:
+      - lenguage: 0
+        description: Mordiscos Debe sobrevivir
+      - lenguage: 1
+        description: Mordiscos must survive
+    chapterName: {x: 0, y: 2}
+    prise: 32000000c8000000c8000000
+    MaxStars: 3
+  cameraPositioner:
+    haveMovingCamera: 1
+    coordenates: {x: 11, y: 9}
+--- !u!114 &4350098765488696145
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e221b0ad04837d45814923d4f548b32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  invert: 0
+  team: 1
+--- !u!114 &21966866100130860
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 215dc54e74f5db24aa72a6f1a98d9f62, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  invert: 0

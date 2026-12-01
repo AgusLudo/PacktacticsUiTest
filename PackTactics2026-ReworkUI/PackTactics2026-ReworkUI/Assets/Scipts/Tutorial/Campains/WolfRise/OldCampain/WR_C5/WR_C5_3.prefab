@@ -1,0 +1,279 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8497304251412007981
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7234848284425609498}
+  - component: {fileID: -6496516567940072292}
+  - component: {fileID: -3502455936417015614}
+  m_Layer: 0
+  m_Name: WR_C5_3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7234848284425609498
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &-6496516567940072292
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90629f7ea46651f4681b8c5e630d8d5a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  unlimitedStamine: 1
+  firstEndTurn: 1
+  beginingText:
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: "chicos. ya tengo algo de hambre \xBFque tal si buscamos algun conejo?"
+    speaker: Lola
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: ni hablar. tenemos que buscar un objeto
+    speaker: Ojos Azules
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: "\xBFolvidaron que podemos hacer ambas?"
+    speaker: Mordiscos
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: busquemos en los pastos altos
+    speaker: Mordiscos
+  halfwayText: []
+  failsText: []
+  winMesage: []
+  begining:
+  - coordinates: {x: 6, y: 10}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 7, y: 10}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 8, y: 10}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 9, y: 10}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 7, y: 11}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 8, y: 11}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 9, y: 11}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 7, y: 12}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 8, y: 12}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 7, y: 13}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 8, y: 13}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 9, y: 13}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 7, y: 14}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 8, y: 14}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 7, y: 15}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 8, y: 15}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 9, y: 15}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 7, y: 16}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 8, y: 16}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  cardSlots: 0
+  customMarket: []
+  cards: []
+  points: {x: 0, y: 1}
+  currenttry: 0
+  maxTry: 5
+  diplomaticT1: 0101010101
+  diplomaticT2: 0101010101
+  diplomaticT3: 0101010101
+  diplomaticT4: 0101010101
+  resetMap: 0
+  resetPoints: 0
+  resetCards: 0
+  haveIA: 01010101
+  changeFactions: []
+  changeBeginin: []
+  savedManager: {fileID: 0}
+  checkeingChange: 0
+  OrConditionsWining:
+  - AndCondi:
+    - OrCondi:
+      - {fileID: -3502455936417015614}
+  OrConditionsDailing: []
+  movingCheck: 1
+  killCheck: 0
+  newChalengeDescription:
+  - Ve a los pastos altos
+  transitionListi:
+  - inverter: 0
+    win: 0
+    lose: 0
+    openScreenCover: 0
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: -3502455936417015614}
+    nextStep: {fileID: -6496516567940072292, guid: 0475a80b40aadf341b0b056d0c03bca0, type: 3}
+--- !u!114 &-3502455936417015614
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef942cb66e2586f40a6ee961a5a0ea6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targets:
+  - {x: 7, y: 14}
+  - {x: 8, y: 14}
+  - {x: 7, y: 15}
+  - {x: 8, y: 15}
+  - {x: 9, y: 15}
+  - {x: 7, y: 16}
+  - {x: 8, y: 16}

@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d60d1f1269d013946b050abcf6b6df48, type: 3}
+  m_Name: Kitty
+  m_EditorClassIdentifier: 
+  estadisticaslvl0:
+    myFactions:
+    - {fileID: 11400000, guid: 4c5ca7115a37edc4ca1a1f9f98a58246, type: 2}
+    - {fileID: 11400000, guid: bd7f8596cca087244a94bb0b3cf6403f, type: 2}
+    - {fileID: 11400000, guid: 5f56efc6c6a17e34b9c531e1e2af9e88, type: 2}
+    MyEvo:
+      evolution: {fileID: 11400000, guid: 4b6d226702dd8b94da38fbc47c5d59d8, type: 2}
+      lvlNeeded: 5
+    preEvolution: {fileID: 0}
+    razaCriatura: Gatito
+    translatedRace:
+    - lenguage: 0
+      description: Gatito
+    - lenguage: 1
+      description: Kitty
+    posiblesNombresCriatura:
+    - Sombra
+    - Kitty
+    - Bagheera
+    movimientosGenerales:
+    - {fileID: 2090646765214352653, guid: 2810eb2194d173c4b84e8ee90324c60f, type: 3}
+    - {fileID: 8479273985392095181, guid: 19c69558b73b4e14bab90f2543335b40, type: 3}
+    - {fileID: 5368941978306332136, guid: 4ea1dd6c9a6cb6f4487c4ed84a2cde35, type: 3}
+    myPasiva: []
+    modelo:
+    - model: {fileID: 5290842320106421692, guid: bb6e01754eb69d744bb94e4b25110ba4, type: 3}
+      rate: 100
+    factionModels: []
+    modeloBase: {fileID: 7815895941418553716, guid: 3dc17daba4a1f1f498d1a14a8cac7a2f, type: 3}
+    icono: {fileID: 21300000, guid: 2eb259ed5eb537c4f9a757c2918d1bc7, type: 3}
+    fuerzaBasica: 10
+    magiaBasica: 10
+    destrezaBasica: 0
+    puntosDeAccion: 20
+    HPbase: 20
+    fuerzaPorNivel: 4
+    magiaPorNivel: 1
+    destrezaPorNivel: 0
+    puntosDeAccionPorNivel: 2
+    HPPorNivel: 11
+    experienciaPorNivel: 50
+    experienciaBase: 50
+    fichaPropia: {fileID: 0}
+    myOwnSounds:
+    - kind: 0
+      sound: SFX_PantherHurt
+    - kind: 2
+      sound: SFX_PantherDeath
+    evolutionStage: 1

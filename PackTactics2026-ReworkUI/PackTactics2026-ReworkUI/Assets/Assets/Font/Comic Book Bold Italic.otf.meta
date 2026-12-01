@@ -1,0 +1,24 @@
+fileFormatVersion: 2
+guid: 6e9cf5e84eadfdb489c648f1d5b0bc24
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Comic Book
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 56068ef1810188e47a43bd60d5220116, type: 3}
+  - {fileID: 12800000, guid: 90ec998b6bdadab4e89436ca95dfecf8, type: 3}
+  - {fileID: 12800000, guid: 6bd7fb2e807711d4ba03485e326c4a55, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

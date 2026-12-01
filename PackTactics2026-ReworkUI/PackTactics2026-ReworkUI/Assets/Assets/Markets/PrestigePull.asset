@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e0075892591974380097847c3c8464, type: 3}
+  m_Name: PrestigePull
+  m_EditorClassIdentifier: 
+  cards:
+  - card: {fileID: 7836986759668958013, guid: b74c369f22703d2428747a21a1afeadd, type: 3}
+    price: 2
+    cardSprite: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+  - card: {fileID: 6394821346385291198, guid: bd12944d5f3bcf240bfbb7714514d38c, type: 3}
+    price: 0
+    cardSprite: {fileID: 21300000, guid: 445165ce02fe57c40b69079cce254669, type: 3}
+  - card: {fileID: 7836986759668958013, guid: 1b2fc5a2f1575c745b4fbaa785f35dc9, type: 3}
+    price: 2
+    cardSprite: {fileID: 21300000, guid: c9a60c4ca016c90449bdea8fc158ca3f, type: 3}
+  - card: {fileID: 7836986759668958013, guid: d9a5f7d9f6311e34d8a405a839396f59, type: 3}
+    price: 2
+    cardSprite: {fileID: 21300000, guid: 2eb259ed5eb537c4f9a757c2918d1bc7, type: 3}

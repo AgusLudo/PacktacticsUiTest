@@ -1,0 +1,436 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9efb12b942a6b5346888ae7c49c2d84a, type: 3}
+  m_Name: Sound
+  m_EditorClassIdentifier: 
+  Sounds:
+  - parent: {fileID: 0}
+    name: Aullido
+    clip: {fileID: 8300000, guid: d571df8f14563624f8a81a89261f18bb, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.4
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: heal
+    clip: {fileID: 8300000, guid: ee34b46aa2db7184591c9213ce83482a, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.4
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: plant
+    clip: {fileID: 8300000, guid: f4ab02851855f924586c2be7ad34e73c, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.4
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: CapturaTriunfal
+    clip: {fileID: 8300000, guid: 29b55c6af582a7644a7a9a543e4c820e, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.4
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: Hit
+    clip: {fileID: 8300000, guid: 9a47c812954a9de4e9133b79403fe7f5, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.4
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: Vanish
+    clip: {fileID: 8300000, guid: c299a15ee902b994aa580cfeeee9896e, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.4
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: Move
+    clip: {fileID: 8300000, guid: c8169182190d0f4458f67fcd8b6f3c12, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.4
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: Piano
+    clip: {fileID: 8300000, guid: c7048b8000470c049b4c9acd2f4b1910, type: 3}
+    Mix: {fileID: -8219739203331983533, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.988
+    pitch: 1
+    playOnAwake: 1
+    loop: 1
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: SFX_WolfHurt
+    clip: {fileID: 8300000, guid: 62fb2437b100d0142b18bbbbe0ce9163, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.412
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: SFX_WolfDeath
+    clip: {fileID: 8300000, guid: 01b628e856261174e93e073ce45d5a71, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.379
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: SFX_SquirrelBunnyHurt
+    clip: {fileID: 8300000, guid: c195f5f31df4fb344a991ddd47aca4de, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.379
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: SFX_SquirrelBunnyDeath
+    clip: {fileID: 8300000, guid: eeb311f071652804d8e96e8abceb2f50, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.379
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: SFX_SharkHurt
+    clip: {fileID: 8300000, guid: 600d1e78e29daf14fb7b6a00269f2617, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.379
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: SFX_SharkDeath
+    clip: {fileID: 8300000, guid: 752458211c3d658479b83a53c1513434, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.379
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: SFX_PantherHurt
+    clip: {fileID: 8300000, guid: 6319e1409f0afa9478bb3582a7fd16d8, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.379
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: SFX_PantherDeath
+    clip: {fileID: 8300000, guid: 5f2f66cefe5cd8f4590f78179c3e8330, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.379
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: SFX_WoodDamaged
+    clip: {fileID: 8300000, guid: fe73ee02b39cb5d4296d09aedca7ba50, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.379
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: SFX_WoodDestroy
+    clip: {fileID: 8300000, guid: e7602a8ddbc88c8408e38ee6546780af, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.379
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: SFX_RockDamaged
+    clip: {fileID: 8300000, guid: 1ec2a4bb028b7fb40ae1ad82740d22fd, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.379
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: SFX_RockDestroy
+    clip: {fileID: 8300000, guid: bf340ff78fc3405449ef6e945b7bec93, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.379
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: SFX_HorseHurt
+    clip: {fileID: 8300000, guid: ff0912952cf6348429d187cb0ace77c6, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.379
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: SFX_HorseDeath
+    clip: {fileID: 8300000, guid: 518728e362432464eb19cc1d72867cd0, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.379
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: SFX_ButtonPress
+    clip: {fileID: 8300000, guid: e0041ccd4407104408e4adc215513d64, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.815
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: SFX_CoinFall
+    clip: {fileID: 8300000, guid: 8f871eeaaee05a24e80e8bcdf996a8bd, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.815
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: SFX_SwapTurn
+    clip: {fileID: 8300000, guid: a2008d245d18782409aef7d54c02a2a4, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.815
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: SFX_Card
+    clip: {fileID: 8300000, guid: a43634c299be4194298a68b8cf8483a6, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.815
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: SFX_Burn
+    clip: {fileID: 8300000, guid: 7f153ad81bb0ad14e896dc0a232a4664, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.815
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: SFX_Shine
+    clip: {fileID: 8300000, guid: 4eeb2e375e423da4ea0646ca3e6ad30a, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.405
+    pitch: 2.14
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 1
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: ButtonPress
+    clip: {fileID: 8300000, guid: e0041ccd4407104408e4adc215513d64, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.824
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: MenuMusic
+    clip: {fileID: 8300000, guid: 1c96588de2557ea45a85dbbfe3f21c39, type: 3}
+    Mix: {fileID: -8219739203331983533, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.437
+    pitch: 1
+    playOnAwake: 1
+    loop: 1
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  defaultControler: {fileID: 3084546780369102694, guid: ab672e40974c7184e80302ac15e10ae8, type: 3}

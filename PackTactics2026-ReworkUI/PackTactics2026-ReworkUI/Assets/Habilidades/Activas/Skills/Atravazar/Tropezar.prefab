@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &683923721860849300
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7666429033092700766}
+  - component: {fileID: 3056166445540809431}
+  m_Layer: 0
+  m_Name: Tropezar
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7666429033092700766
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 683923721860849300}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3056166445540809431
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 683923721860849300}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70d7eb1c4bd909e459057beb5cacb2bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Cost: 10
+  Descripcion: 
+  skillName: Tropiezo
+  particles: {fileID: 8430919059254772647, guid: 70be893217017e04ca7dffbd12a4eae2, type: 3}
+  myIcon: {fileID: 21300000, guid: e5c2a91b43946504790fa89f41156068, type: 3}
+  iconoBoton: {fileID: 21300000, guid: 507b831d62ab83441baa7564c37a5033, type: 3}
+  soundName: Hit
+  defaulTSprite: {fileID: 21300000, guid: 289703fa9977c11448729ed710f29ae6, type: 3}
+  IAValue: 3
+  BasicExp: 75
+  expBlocks:
+  - factions:
+    - {fileID: 11400000, guid: e2dca1ffb3ec37b4a8dca067e549d0b9, type: 2}
+    expMultiplier: 25
+  efectcMultiplier: 50
+  descriptionGame:
+  - lenguage: 0
+    description: "Mueve a la unidad a una casilla libre consumiendo <b>-cost- puntos
+      + -acost- puntos de acci\uFFFDn</b> por cada casillero de distancia y da\uFFFDando
+      las unidades en el camino por <b>-unitDamage-</b>."
+  - lenguage: 1
+    description: move the unit to a empty space for <b>-cost- AP + -acost- AP</b>
+      for each tile and make <b>-unitDamage-</b> damage to all enemy units in the
+      path.
+  descriptionSelector:
+  - lenguage: 0
+    description: Se mueve a una casilla libre consumiendo <b><color=blue> -cost-
+      + -acost-*casilla </color></b> y causando dano por <b><color=red>-%-% fuerza</color><b>
+  - lenguage: 1
+    description: move the unit to a empty space for <b><color=blue> -cost- + -acost-*tile
+      </color></b> and make damage for <b><color=red>-%-% streight</color><b>
+  skillTranslatedName:
+  - lenguage: 0
+    description: Tropiezo
+  - lenguage: 1
+    description: Trip over
+  stepsTimes: {x: 2, y: 7, z: 1}
+  moveSpeed: 0.5
+  invalidTiles:
+  - {fileID: 6962069941255468770, guid: 27bfb6d0d031a9a4c90ac5a2adc82036, type: 3}
+  - {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+  aditionalCost: 10

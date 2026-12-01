@@ -1,0 +1,1632 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8497304251412007981
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7234848284425609498}
+  - component: {fileID: -6496516567940072292}
+  m_Layer: 0
+  m_Name: WR_C8_1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7234848284425609498
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &-6496516567940072292
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90629f7ea46651f4681b8c5e630d8d5a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  unlimitedStamine: 1
+  firstEndTurn: 1
+  beginingText:
+  - imageRigth: {fileID: 21300000, guid: 3931046d6d19a8f43add424cc07976a2, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: "\xBFEl gran monstruo de roca?"
+    speaker: ???
+  - imageRigth: {fileID: 21300000, guid: 3931046d6d19a8f43add424cc07976a2, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: ?!
+    speaker: Mordiscos
+  - imageRigth: {fileID: 21300000, guid: 3931046d6d19a8f43add424cc07976a2, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: conosco esa voz...
+    speaker: Mordiscos
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    mesage: "\xBFmi peque\xF1o ha tenido una aventura en la madriguera?"
+    speaker: Madre
+  halfwayText: []
+  failsText: []
+  winMesage: []
+  begining:
+  - coordinates: {x: 7, y: 7}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 8, y: 7}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 9, y: 7}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 10, y: 7}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 11, y: 7}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 12, y: 7}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 13, y: 7}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 14, y: 7}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 6, y: 8}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 7, y: 8}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 8, y: 8}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 10, y: 8}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 11, y: 8}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 12, y: 8}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 14, y: 8}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 6, y: 9}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 7, y: 9}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 8, y: 9}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 9, y: 9}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 10, y: 9}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 11, y: 9}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 12, y: 9}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 13, y: 9}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 14, y: 9}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 15, y: 9}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 6, y: 10}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 8, y: 10}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 9, y: 10}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 10, y: 10}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 11, y: 10}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 12, y: 10}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 13, y: 10}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 14, y: 10}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 5, y: 11}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 7, y: 11}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 8, y: 11}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 9, y: 11}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 10, y: 11}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 11, y: 11}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 12, y: 11}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 13, y: 11}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 4, y: 12}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 5, y: 12}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 4, y: 13}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 5, y: 13}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 7, y: 13}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 11, y: 13}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 13, y: 13}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 14, y: 13}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 15, y: 13}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 16, y: 13}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 4, y: 14}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 5, y: 14}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 6, y: 14}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 8, y: 14}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 9, y: 14}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 11, y: 14}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 12, y: 14}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 13, y: 14}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 14, y: 14}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 15, y: 14}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 16, y: 14}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 5, y: 15}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 6, y: 15}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 8, y: 15}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 9, y: 15}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 10, y: 15}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 12, y: 15}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 13, y: 15}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 14, y: 15}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 16, y: 15}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 17, y: 15}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 4, y: 16}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 5, y: 16}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 8, y: 16}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 9, y: 16}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 10, y: 16}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 12, y: 16}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 13, y: 16}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 15, y: 16}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 16, y: 16}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 5, y: 17}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 6, y: 17}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 8, y: 17}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 9, y: 17}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 10, y: 17}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 11, y: 17}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 13, y: 17}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 14, y: 17}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 15, y: 17}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 16, y: 17}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 17, y: 17}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 5, y: 18}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 6, y: 18}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 8, y: 18}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 9, y: 18}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 10, y: 18}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 11, y: 18}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 13, y: 18}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 14, y: 18}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 15, y: 18}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 16, y: 18}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 17, y: 18}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 6, y: 19}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 8, y: 19}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 10, y: 19}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 11, y: 19}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 12, y: 19}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 14, y: 19}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 15, y: 19}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 16, y: 19}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 18, y: 19}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 9, y: 8}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 13, y: 8}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 7, y: 10}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 15, y: 12}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 6, y: 13}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 12, y: 13}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 7, y: 16}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 14, y: 16}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 9, y: 19}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 17, y: 19}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 8, y: 13}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 3fcf1f3733c9c5b45b19128e3caea140, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 7, y: 14}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 3fcf1f3733c9c5b45b19128e3caea140, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 7, y: 15}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 3fcf1f3733c9c5b45b19128e3caea140, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 6, y: 16}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 3fcf1f3733c9c5b45b19128e3caea140, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 7, y: 17}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 3fcf1f3733c9c5b45b19128e3caea140, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 7, y: 18}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 3fcf1f3733c9c5b45b19128e3caea140, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 7, y: 19}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 3fcf1f3733c9c5b45b19128e3caea140, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 5, y: 10}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 15, y: 10}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 6, y: 11}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 14, y: 11}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 15, y: 11}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 16, y: 11}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 6, y: 12}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 7, y: 12}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 8, y: 12}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 9, y: 12}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 10, y: 12}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 11, y: 12}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 12, y: 12}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 13, y: 12}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 14, y: 12}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 9, y: 13}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 10, y: 13}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 10, y: 14}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 11, y: 15}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 11, y: 16}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 12, y: 17}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 12, y: 18}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 13, y: 19}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 9, y: 12}
+    owner: 0
+    lvl: 1
+    unit: {fileID: 11400000, guid: 34ff1da9b81f1034687d4960e69d3348, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 8, y: 17}
+    owner: 0
+    lvl: 10
+    unit: {fileID: 11400000, guid: 34ff1da9b81f1034687d4960e69d3348, type: 2}
+    specialName: GranRocaVigilante
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 16, y: 18}
+    owner: 0
+    lvl: 1
+    unit: {fileID: 11400000, guid: 34ff1da9b81f1034687d4960e69d3348, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 11, y: 8}
+    owner: 0
+    lvl: 1
+    unit: {fileID: 11400000, guid: cd69240d2e935da47878bcf97451058e, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 14, y: 9}
+    owner: 0
+    lvl: 1
+    unit: {fileID: 11400000, guid: cd69240d2e935da47878bcf97451058e, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 5, y: 13}
+    owner: 0
+    lvl: 1
+    unit: {fileID: 11400000, guid: cd69240d2e935da47878bcf97451058e, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 13, y: 13}
+    owner: 0
+    lvl: 1
+    unit: {fileID: 11400000, guid: cd69240d2e935da47878bcf97451058e, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 16, y: 15}
+    owner: 0
+    lvl: 1
+    unit: {fileID: 11400000, guid: cd69240d2e935da47878bcf97451058e, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 10, y: 17}
+    owner: 0
+    lvl: 1
+    unit: {fileID: 11400000, guid: cd69240d2e935da47878bcf97451058e, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 10, y: 8}
+    owner: 0
+    lvl: 1
+    unit: {fileID: 11400000, guid: 643d7db7052afd947a4bb7aee73e5d33, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 8, y: 10}
+    owner: 0
+    lvl: 1
+    unit: {fileID: 11400000, guid: 643d7db7052afd947a4bb7aee73e5d33, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 6, y: 13}
+    owner: 0
+    lvl: 1
+    unit: {fileID: 11400000, guid: 643d7db7052afd947a4bb7aee73e5d33, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 14, y: 13}
+    owner: 0
+    lvl: 1
+    unit: {fileID: 11400000, guid: 643d7db7052afd947a4bb7aee73e5d33, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 5, y: 14}
+    owner: 0
+    lvl: 1
+    unit: {fileID: 11400000, guid: 643d7db7052afd947a4bb7aee73e5d33, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 12, y: 14}
+    owner: 0
+    lvl: 1
+    unit: {fileID: 11400000, guid: 643d7db7052afd947a4bb7aee73e5d33, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 13, y: 14}
+    owner: 0
+    lvl: 1
+    unit: {fileID: 11400000, guid: 643d7db7052afd947a4bb7aee73e5d33, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 9, y: 16}
+    owner: 0
+    lvl: 1
+    unit: {fileID: 11400000, guid: 643d7db7052afd947a4bb7aee73e5d33, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 10, y: 16}
+    owner: 0
+    lvl: 1
+    unit: {fileID: 11400000, guid: 643d7db7052afd947a4bb7aee73e5d33, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 15, y: 16}
+    owner: 0
+    lvl: 1
+    unit: {fileID: 11400000, guid: 643d7db7052afd947a4bb7aee73e5d33, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 16, y: 16}
+    owner: 0
+    lvl: 1
+    unit: {fileID: 11400000, guid: 643d7db7052afd947a4bb7aee73e5d33, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 9, y: 17}
+    owner: 0
+    lvl: 1
+    unit: {fileID: 11400000, guid: 643d7db7052afd947a4bb7aee73e5d33, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 11, y: 17}
+    owner: 0
+    lvl: 1
+    unit: {fileID: 11400000, guid: 643d7db7052afd947a4bb7aee73e5d33, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 9, y: 18}
+    owner: 0
+    lvl: 1
+    unit: {fileID: 11400000, guid: 643d7db7052afd947a4bb7aee73e5d33, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 10, y: 18}
+    owner: 0
+    lvl: 1
+    unit: {fileID: 11400000, guid: 643d7db7052afd947a4bb7aee73e5d33, type: 2}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 7, y: 19}
+    owner: 1
+    lvl: 2
+    unit: {fileID: 11400000, guid: 8180371e3592e07418cc3ca80bb84027, type: 2}
+    specialName: Mordiscos
+    tileTipe: {fileID: 6962069941255468770, guid: 3fcf1f3733c9c5b45b19128e3caea140, type: 3}
+    register: 1
+    specialSkin: {fileID: -7979351857852296566, guid: 1044b57fe92d2a84d88e6dd84efdd307, type: 3}
+  - coordinates: {x: 7, y: 18}
+    owner: 1
+    lvl: 2
+    unit: {fileID: 11400000, guid: 8180371e3592e07418cc3ca80bb84027, type: 2}
+    specialName: Ojos Azules
+    tileTipe: {fileID: 6962069941255468770, guid: 3fcf1f3733c9c5b45b19128e3caea140, type: 3}
+    register: 1
+    specialSkin: {fileID: -7979351857852296566, guid: 6021a57da786eb24986a8143b053be03, type: 3}
+  - coordinates: {x: 7, y: 17}
+    owner: 1
+    lvl: 2
+    unit: {fileID: 11400000, guid: d407f7da4fb793f4ab85f48b74c41174, type: 2}
+    specialName: Colita de Algodon
+    tileTipe: {fileID: 6962069941255468770, guid: 3fcf1f3733c9c5b45b19128e3caea140, type: 3}
+    register: 1
+    specialSkin: {fileID: 2489620626479139671, guid: f703978f68c487f4e80f47a69f9e4b16, type: 3}
+  - coordinates: {x: 7, y: 8}
+    owner: 3
+    lvl: 10
+    unit: {fileID: 11400000, guid: 0b7a7a8d052fe1144a19e39e3bce87ec, type: 2}
+    specialName: Gran Hapu
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 1
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 8, y: 8}
+    owner: 3
+    lvl: 8
+    unit: {fileID: 11400000, guid: 900248e2d478b844a8746603f31fb77e, type: 2}
+    specialName: Vigia Hik
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 1
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 7, y: 9}
+    owner: 3
+    lvl: 8
+    unit: {fileID: 11400000, guid: 900248e2d478b844a8746603f31fb77e, type: 2}
+    specialName: Vigia Rabos
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 1
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 8, y: 9}
+    owner: 3
+    lvl: 8
+    unit: {fileID: 11400000, guid: 900248e2d478b844a8746603f31fb77e, type: 2}
+    specialName: Vigia Orejas
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 1
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 13, y: 8}
+    owner: 3
+    lvl: 10
+    unit: {fileID: 11400000, guid: 0b7a7a8d052fe1144a19e39e3bce87ec, type: 2}
+    specialName: Gran rosa
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 1
+    specialSkin: {fileID: 2489620626479139671, guid: f2f4d2f8558b87e4e966c4f61439dd18, type: 3}
+  - coordinates: {x: 13, y: 9}
+    owner: 3
+    lvl: 8
+    unit: {fileID: 11400000, guid: 900248e2d478b844a8746603f31fb77e, type: 2}
+    specialName: Vigia brincos
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 1
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 13, y: 10}
+    owner: 3
+    lvl: 8
+    unit: {fileID: 11400000, guid: 900248e2d478b844a8746603f31fb77e, type: 2}
+    specialName: Vigia giros
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 1
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 14, y: 10}
+    owner: 3
+    lvl: 8
+    unit: {fileID: 11400000, guid: 900248e2d478b844a8746603f31fb77e, type: 2}
+    specialName: Vigia flecos
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 1
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 17, y: 19}
+    owner: 3
+    lvl: 10
+    unit: {fileID: 11400000, guid: 0b7a7a8d052fe1144a19e39e3bce87ec, type: 2}
+    specialName: Gran Salto
+    tileTipe: {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    register: 1
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 17, y: 17}
+    owner: 3
+    lvl: 8
+    unit: {fileID: 11400000, guid: 900248e2d478b844a8746603f31fb77e, type: 2}
+    specialName: Vigia Sofia
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 1
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 17, y: 18}
+    owner: 3
+    lvl: 8
+    unit: {fileID: 11400000, guid: 900248e2d478b844a8746603f31fb77e, type: 2}
+    specialName: Vigia gracia
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 1
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 16, y: 19}
+    owner: 3
+    lvl: 8
+    unit: {fileID: 11400000, guid: 900248e2d478b844a8746603f31fb77e, type: 2}
+    specialName: Vigia Socorro
+    tileTipe: {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    register: 1
+    specialSkin: {fileID: 0}
+  cardSlots: 0
+  customMarket: []
+  cards: []
+  points: {x: 0, y: 1}
+  currenttry: 0
+  maxTry: 5
+  diplomaticT1: 01000001
+  diplomaticT2: 00000000
+  diplomaticT3: 00000000
+  diplomaticT4: 01000001
+  resetMap: 0
+  resetPoints: 0
+  resetCards: 0
+  haveIA: 00000000
+  changeBeginin: []
+  savedManager: {fileID: 0}
+  checkeingChange: 0
+  movingCheck: 0
+  killCheck: 0
+  newChalengeDescription: []
+  transitionListi:
+  - inverter: 0
+    win: 1
+    lose: 0
+    openScreenCover: 1
+    Conditions: []
+    nextStep: {fileID: 7479487352159777076, guid: d63ee2fe1a08e65488e182e7616d8e36, type: 3}
+  chalenge:
+    Conditions: []
+    chapterName: {x: 10, y: 10}
+    prise: 
+    MaxStars: 0
+  cameraPositioner:
+    haveMovingCamera: 0
+    coordenates: {x: 0, y: 0}

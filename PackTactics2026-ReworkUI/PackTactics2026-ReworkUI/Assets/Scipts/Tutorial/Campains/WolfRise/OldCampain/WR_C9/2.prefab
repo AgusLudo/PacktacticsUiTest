@@ -1,0 +1,706 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8497304251412007981
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7234848284425609498}
+  - component: {fileID: -6496516567940072292}
+  - component: {fileID: 133996170267996210}
+  - component: {fileID: 7209054476032876687}
+  - component: {fileID: 8314172835905412662}
+  - component: {fileID: -6758023730738380497}
+  - component: {fileID: 946107499142418536}
+  - component: {fileID: 4196630466992919255}
+  - component: {fileID: -8899506677411819665}
+  m_Layer: 0
+  m_Name: 2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7234848284425609498
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &-6496516567940072292
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90629f7ea46651f4681b8c5e630d8d5a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  unlimitedStamine: 0
+  firstEndTurn: 1
+  beginingText:
+  - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    imageLeft: {fileID: 0}
+    mesage: ooo un desvio. quizas haya tesoros
+    speaker: Ojos Azules
+  halfwayText: []
+  failsText: []
+  winMesage: []
+  begining:
+  - coordinates: {x: 15, y: 12}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 3bf5ce23f9ffe6a49a62aaa087d61838, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 15, y: 13}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 3bf5ce23f9ffe6a49a62aaa087d61838, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 15, y: 14}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 3bf5ce23f9ffe6a49a62aaa087d61838, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 14, y: 15}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 3bf5ce23f9ffe6a49a62aaa087d61838, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 15, y: 15}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 3bf5ce23f9ffe6a49a62aaa087d61838, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 13, y: 16}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 3bf5ce23f9ffe6a49a62aaa087d61838, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 14, y: 17}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 3bf5ce23f9ffe6a49a62aaa087d61838, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 14, y: 18}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 3bf5ce23f9ffe6a49a62aaa087d61838, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 15, y: 18}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 3bf5ce23f9ffe6a49a62aaa087d61838, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 16, y: 18}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 3bf5ce23f9ffe6a49a62aaa087d61838, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 17, y: 18}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 3bf5ce23f9ffe6a49a62aaa087d61838, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 12, y: 14}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 13, y: 15}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 12, y: 16}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 14, y: 12}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 14, y: 13}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 16, y: 13}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 11, y: 14}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 13, y: 14}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 14, y: 14}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 16, y: 14}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 12, y: 15}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 16, y: 15}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 11, y: 16}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 14, y: 16}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 15, y: 16}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 13, y: 17}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 15, y: 17}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 16, y: 17}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 17, y: 17}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 13, y: 18}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 14, y: 19}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 15, y: 19}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 16, y: 19}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  - coordinates: {x: 17, y: 19}
+    owner: 0
+    lvl: 0
+    unit: {fileID: 0}
+    specialName: 
+    tileTipe: {fileID: 6962069941255468770, guid: 7d91a3c83e22c0a4d8b826c8869ac3c0, type: 3}
+    register: 0
+    specialSkin: {fileID: 0}
+  cardSlots: 3
+  customMarket: []
+  cards: []
+  points: {x: 3, y: 3}
+  currenttry: 0
+  maxTry: 5
+  diplomaticT1: 01000101
+  diplomaticT2: 00010001
+  diplomaticT3: 01000101
+  diplomaticT4: 01010101
+  resetMap: 0
+  resetPoints: 0
+  resetCards: 0
+  haveIA: 0101010101
+  changeBeginin:
+  - changeByName: 1
+    changeByTeam: 0
+    changeByRace: 0
+    changeByTag: 0
+    haveThisFaction: {fileID: 0}
+    targetName: 2
+    originTeam: 0
+    origenRace: {fileID: 0}
+    newTeam: 0
+    killThem: 1
+    setHP: 0
+    FullHeal: 0
+    HPSeted: 0
+    giveExp: 0
+    exp: 0
+    changeName: 0
+    newName: 
+  savedManager: {fileID: 0}
+  checkeingChange: 0
+  movingCheck: 1
+  killCheck: 1
+  newChalengeDescription:
+  - "Busca las Flores de la monta\xF1a"
+  - Colita de Algodon o Rosa deben sobrevivir
+  transitionListi:
+  - inverter: 1
+    win: 0
+    lose: 0
+    openScreenCover: 1
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: -7368188840390185260, guid: 70ff3f85775b293429b7416edf4edf26, type: 3}
+        - {fileID: -7368188840390185260, guid: d6acba6aea2408e46aacc0241317357b, type: 3}
+    nextStep: {fileID: -6496516567940072292, guid: 4d21436000d15ad4d96f505b1b18baab, type: 3}
+  - inverter: 0
+    win: 0
+    lose: 0
+    openScreenCover: 0
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: -1852274724525675509, guid: 8e929138a28c0ad449b4ed9424827ea9, type: 3}
+        - {fileID: -1852274724525675509, guid: a5da725b7b6ce0a4f8fdd9cf7f0b3418, type: 3}
+    nextStep: {fileID: -6496516567940072292, guid: 48e33b6aa60ff024a9e817fe536a1018, type: 3}
+  - inverter: 0
+    win: 0
+    lose: 0
+    openScreenCover: 0
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: -1071940839344899079, guid: e98f19c25b09d6e4c8c02f69ad34e0e2, type: 3}
+        - {fileID: -1071940839344899079, guid: fa36327c005a9784993d3aadb67b313c, type: 3}
+        - {fileID: -1071940839344899079, guid: b610221f4e3d1ff4d9f1a045273792ed, type: 3}
+      - OrCondi:
+        - {fileID: -1071940839344899079, guid: afb99261edc61d945b48e4804c3db2c7, type: 3}
+    nextStep: {fileID: -6496516567940072292}
+  - inverter: 0
+    win: 0
+    lose: 0
+    openScreenCover: 0
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: -1071940839344899079, guid: b5c471402d9ae5b4cb63fd1bd4d6ed79, type: 3}
+        - {fileID: -1071940839344899079, guid: fa36327c005a9784993d3aadb67b313c, type: 3}
+      - OrCondi:
+        - {fileID: -1071940839344899079, guid: 771a86b6f6a2dfc489d38d8c640e67c6, type: 3}
+    nextStep: {fileID: -6496516567940072292, guid: 19b97c9dd0201d540b3087e8fee83b40, type: 3}
+  - inverter: 0
+    win: 0
+    lose: 0
+    openScreenCover: 0
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: -1071940839344899079, guid: aa9da928966bba542b93d643e7ad111d, type: 3}
+        - {fileID: -1071940839344899079, guid: fa36327c005a9784993d3aadb67b313c, type: 3}
+        - {fileID: -1071940839344899079, guid: 5e61e8ca7c39ada45a626ba4e01606e4, type: 3}
+      - OrCondi:
+        - {fileID: -1071940839344899079, guid: 461eb34295984ea48bcb4dfb34f5297c, type: 3}
+    nextStep: {fileID: -6496516567940072292, guid: 089ad9e496a022e4493e33a53983b7f0, type: 3}
+  - inverter: 0
+    win: 0
+    lose: 0
+    openScreenCover: 0
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: -1071940839344899079, guid: 300796d059e859949b01fb88c0468b64, type: 3}
+        - {fileID: -1071940839344899079, guid: 23679473c569eb9438f27c42bc8e4b59, type: 3}
+        - {fileID: -1071940839344899079, guid: 3436f491c8f378b4db53f932c4855015, type: 3}
+        - {fileID: -1071940839344899079, guid: e4a7100bfe6ad9b41ac4fae5f22fc8de, type: 3}
+      - OrCondi:
+        - {fileID: -1071940839344899079, guid: 167e4ab98d18597419f1b385909eb5d0, type: 3}
+    nextStep: {fileID: -6496516567940072292, guid: 4a3c0b806080fe8469fa6eca48e8e17f, type: 3}
+  - inverter: 0
+    win: 0
+    lose: 0
+    openScreenCover: 0
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: -1071940839344899079, guid: 3436f491c8f378b4db53f932c4855015, type: 3}
+        - {fileID: -1071940839344899079, guid: 089b7e5ae9c68e840a0e2102b5239b67, type: 3}
+        - {fileID: -1071940839344899079, guid: fe63ded7481098244957627f0b90b4e1, type: 3}
+      - OrCondi:
+        - {fileID: -1071940839344899079, guid: 33383d3131c3a1e4d93918c68b12b0fe, type: 3}
+    nextStep: {fileID: -6496516567940072292, guid: d0151cecc80bd2f4fa25bd72358ad06a, type: 3}
+  - inverter: 0
+    win: 0
+    lose: 0
+    openScreenCover: 0
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: -1071940839344899079, guid: fea660ec27ee82a42bce6f4fc53b7902, type: 3}
+        - {fileID: -1071940839344899079, guid: 75378e7fafcf8ab42b4ebc99b18a6c21, type: 3}
+        - {fileID: -1071940839344899079, guid: e5de513195e00ae46b46791d7dea9c5d, type: 3}
+      - OrCondi:
+        - {fileID: -1071940839344899079, guid: c60712ec9fdc7fa448e43fbe3a010e92, type: 3}
+    nextStep: {fileID: -6496516567940072292, guid: 60b084255dddcbf4db6a285d8f8036d5, type: 3}
+  - inverter: 0
+    win: 0
+    lose: 0
+    openScreenCover: 0
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: -1071940839344899079, guid: fe63ded7481098244957627f0b90b4e1, type: 3}
+        - {fileID: -1071940839344899079, guid: fea660ec27ee82a42bce6f4fc53b7902, type: 3}
+        - {fileID: -1071940839344899079, guid: bf2711b8d14dcfc49bf6c3ba6d0fa499, type: 3}
+      - OrCondi:
+        - {fileID: -1071940839344899079, guid: f19cc67a04217ff498579bc673ceac71, type: 3}
+    nextStep: {fileID: -6496516567940072292, guid: 1b52767548ac6ac44be63c283f44037f, type: 3}
+  - inverter: 0
+    win: 0
+    lose: 0
+    openScreenCover: 0
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: -1071940839344899079, guid: 5869379c1e31e474ebd2fbe5f0c57b10, type: 3}
+        - {fileID: -1071940839344899079, guid: 16c0393d999907446b38f426c456ccb3, type: 3}
+        - {fileID: -1071940839344899079, guid: 5fbc6aae7c135274e9cbf23799196d92, type: 3}
+      - OrCondi:
+        - {fileID: -1071940839344899079, guid: 1edea2ae5edfb7b438194ebca34acf7e, type: 3}
+    nextStep: {fileID: -6496516567940072292, guid: 47df054bd2ab2c7499239b6ffbd02aaf, type: 3}
+  - inverter: 0
+    win: 0
+    lose: 0
+    openScreenCover: 0
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: -1071940839344899079, guid: deba5c54d5098da42921ef0890221cca, type: 3}
+      - OrCondi:
+        - {fileID: -1071940839344899079, guid: b85e95e2025c02e478f411bb506a691c, type: 3}
+      - OrCondi:
+        - {fileID: 2702378375136224261, guid: 18bd69aee7cf062418f123a60accf487, type: 3}
+    nextStep: {fileID: -6496516567940072292, guid: 4e831d4fc7b02ae47a6301ee9cca113a, type: 3}
+  - inverter: 0
+    win: 0
+    lose: 0
+    openScreenCover: 0
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: -1071940839344899079, guid: deba5c54d5098da42921ef0890221cca, type: 3}
+      - OrCondi:
+        - {fileID: -1071940839344899079, guid: b85e95e2025c02e478f411bb506a691c, type: 3}
+    nextStep: {fileID: -6496516567940072292, guid: e359b90523ed14d4d9253f327c4638e7, type: 3}
+  - inverter: 0
+    win: 0
+    lose: 0
+    openScreenCover: 0
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: -1071940839344899079, guid: 26bc7b1537b28704bb3782f85f4bee38, type: 3}
+      - OrCondi:
+        - {fileID: -1071940839344899079, guid: 4236e7e8e606c8747a84abaeceba9a21, type: 3}
+    nextStep: {fileID: -6496516567940072292, guid: 50ac2fbe703760c4a8c1b941fda1cdb9, type: 3}
+  - inverter: 0
+    win: 0
+    lose: 0
+    openScreenCover: 0
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: -1071940839344899079, guid: 850c533e481ede54d84771bc2dacd9f0, type: 3}
+      - OrCondi:
+        - {fileID: -1071940839344899079, guid: d60c2074d63b2e24d9d47595083a8cc2, type: 3}
+    nextStep: {fileID: -6496516567940072292, guid: b2a20e6aee7704648b345616f91f5c04, type: 3}
+  - inverter: 0
+    win: 0
+    lose: 0
+    openScreenCover: 0
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: -1071940839344899079, guid: 05dde71e780b7a2459e8da49ddd78da7, type: 3}
+      - OrCondi:
+        - {fileID: -1071940839344899079, guid: e36f93f78f452194db119e60b2bfddaa, type: 3}
+    nextStep: {fileID: -6496516567940072292, guid: 19fbaca73d1d1914184c8710b08a9d2c, type: 3}
+  - inverter: 0
+    win: 0
+    lose: 0
+    openScreenCover: 0
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: -1071940839344899079, guid: 9c4419780b2ca164d850d7ca5fe0f27e, type: 3}
+      - OrCondi:
+        - {fileID: -1071940839344899079, guid: 0f8a3402c873354479bf2ba012f5db36, type: 3}
+    nextStep: {fileID: -6496516567940072292, guid: caebbaaa063f7c24292b188e9aadcddb, type: 3}
+  - inverter: 0
+    win: 0
+    lose: 0
+    openScreenCover: 0
+    Conditions:
+    - AndCondi:
+      - OrCondi:
+        - {fileID: -601065579746123995, guid: 4d21436000d15ad4d96f505b1b18baab, type: 3}
+    nextStep: {fileID: -6496516567940072292, guid: b51e774323fd425478e7765d7aa434b3, type: 3}
+--- !u!114 &133996170267996210
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 639917259ded6bf449ab9375ac08d270, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  invert: 0
+  chechLevel: 0
+  targetLevel: 0
+  checkRace: 0
+  unitRace: {fileID: 0}
+  chekunitName: 1
+  unitName: Colita de Algodon
+  TargetTeam: 1
+--- !u!114 &7209054476032876687
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 639917259ded6bf449ab9375ac08d270, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  invert: 0
+  chechLevel: 0
+  targetLevel: 0
+  checkRace: 0
+  unitRace: {fileID: 0}
+  chekunitName: 1
+  unitName: Rosa
+  TargetTeam: 1
+--- !u!114 &8314172835905412662
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef942cb66e2586f40a6ee961a5a0ea6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  invert: 0
+  targets:
+  - {x: 15, y: 12}
+--- !u!114 &-6758023730738380497
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef942cb66e2586f40a6ee961a5a0ea6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  invert: 0
+  targets:
+  - {x: 12, y: 14}
+--- !u!114 &946107499142418536
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef942cb66e2586f40a6ee961a5a0ea6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  invert: 0
+  targets:
+  - {x: 12, y: 16}
+--- !u!114 &4196630466992919255
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d00dbb320ec11e41b6c87a987389be0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  invert: 0
+  targets:
+  - {x: 0, y: 0}
+  chechLevel: 0
+  targetLevel: 0
+  checkRace: 0
+  unitRace: {fileID: 0}
+  chekunitName: 0
+  unitName: 
+  checkTeam: 1
+  TargetTeam: 1
+--- !u!114 &-8899506677411819665
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8497304251412007981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 215dc54e74f5db24aa72a6f1a98d9f62, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  invert: 0

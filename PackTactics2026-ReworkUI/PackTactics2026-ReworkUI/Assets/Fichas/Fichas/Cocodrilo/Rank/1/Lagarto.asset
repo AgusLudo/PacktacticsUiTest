@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d60d1f1269d013946b050abcf6b6df48, type: 3}
+  m_Name: Lagarto
+  m_EditorClassIdentifier: 
+  estadisticaslvl0:
+    myFactions:
+    - {fileID: 11400000, guid: 8bc55b9ff68d8ff4fabc132c928d7672, type: 2}
+    - {fileID: 11400000, guid: bd7f8596cca087244a94bb0b3cf6403f, type: 2}
+    - {fileID: 11400000, guid: 5f56efc6c6a17e34b9c531e1e2af9e88, type: 2}
+    MyEvo:
+      evolution: {fileID: 11400000, guid: 70b2bdd60754a06478ff856c21991fec, type: 2}
+      lvlNeeded: 5
+    preEvolution: {fileID: 0}
+    razaCriatura: Lagarto
+    translatedRace:
+    - lenguage: 0
+      description: Lagarto
+    - lenguage: 1
+      description: Lizard
+    posiblesNombresCriatura:
+    - Gator
+    - Bither
+    - Greks
+    movimientosGenerales:
+    - {fileID: 4911666892351635637, guid: cbac0ab0733d36440be124a151dcc70b, type: 3}
+    - {fileID: 8479273985392095181, guid: c74d377ab99213f4ca335adede0e5646, type: 3}
+    - {fileID: 5368941978306332136, guid: 4ea1dd6c9a6cb6f4487c4ed84a2cde35, type: 3}
+    myPasiva: []
+    modelo:
+    - model: {fileID: 6455001120895989880, guid: 135f38fad0cabbd40ad71069105560e4, type: 3}
+      rate: 100
+    factionModels: []
+    modeloBase: {fileID: 7815895941418553716, guid: 3dc17daba4a1f1f498d1a14a8cac7a2f, type: 3}
+    icono: {fileID: 21300000, guid: a155b0526cd2f8a4da72384277cb4d95, type: 3}
+    fuerzaBasica: 10
+    magiaBasica: 10
+    destrezaBasica: 0
+    puntosDeAccion: 10
+    HPbase: 30
+    fuerzaPorNivel: 4.5
+    magiaPorNivel: 1
+    destrezaPorNivel: 0
+    puntosDeAccionPorNivel: 1
+    HPPorNivel: 11.5
+    experienciaPorNivel: 50
+    experienciaBase: 50
+    fichaPropia: {fileID: 0}
+    myOwnSounds:
+    - kind: 0
+      sound: SFX_SharkHurt
+    - kind: 2
+      sound: SFX_SharkDeath
+    evolutionStage: 1

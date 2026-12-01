@@ -1,0 +1,194 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5d7ae3068d9b7d44b746f493d54d597, type: 3}
+  m_Name: Dex
+  m_EditorClassIdentifier: 
+  unitDex:
+  - unit: {fileID: 11400000, guid: 8180371e3592e07418cc3ca80bb84027, type: 2}
+    mySkins:
+    - AnimationManageSistem:
+      - {fileID: -7979351857852296566, guid: 2f4d789022653bb4c8cd3f072c172693, type: 3}
+      - {fileID: -7979351857852296566, guid: f6f89c9234840904ebcc4142e4c4f727, type: 3}
+      - {fileID: -7979351857852296566, guid: 36ff7801f3326e848a16a5915445f865, type: 3}
+      - {fileID: -7979351857852296566, guid: c01fb41aa5226294d9c43ef071f1af76, type: 3}
+      - {fileID: -7979351857852296566, guid: f6a17c83d08d0e34d8b678e9e24f5825, type: 3}
+    - AnimationManageSistem:
+      - {fileID: -7979351857852296566, guid: 7a8c753f9868beb468547e9166d6cefa, type: 3}
+      - {fileID: -7979351857852296566, guid: 1f7674c78acf4f842a3232c3de09ad43, type: 3}
+      - {fileID: -7979351857852296566, guid: 7b48ba2a4e252ef41803bc73686b1663, type: 3}
+    - AnimationManageSistem:
+      - {fileID: -7979351857852296566, guid: 44f7bf272286e3046aa1d2766f3a8227, type: 3}
+  - unit: {fileID: 11400000, guid: 43621c2a6d9f6014490b05d23b217aaa, type: 2}
+    mySkins: []
+  - unit: {fileID: 11400000, guid: 57fe7bcb74766e640a3f30761a0cce73, type: 2}
+    mySkins:
+    - AnimationManageSistem:
+      - {fileID: 139772827329666399, guid: 960786e95a7a4d441bd446d7e3780a56, type: 3}
+      - {fileID: 139772827329666399, guid: dafbd597d66b71f4ebc3c405ab134969, type: 3}
+      - {fileID: 139772827329666399, guid: effa46e1780a1a94d8a9d434089d487c, type: 3}
+      - {fileID: 139772827329666399, guid: 078d686e8fd8e894a969b7c07fa4a3e9, type: 3}
+      - {fileID: 139772827329666399, guid: 33a3672c62646ca4bab1624c58011e04, type: 3}
+    - AnimationManageSistem:
+      - {fileID: 139772827329666399, guid: 4789985cdf548964094a232010de2a09, type: 3}
+      - {fileID: 139772827329666399, guid: cbfc2e14f40152d49bc3def7341d1ef2, type: 3}
+      - {fileID: 139772827329666399, guid: a2fb9bf70bddd6c4486946660c635ddd, type: 3}
+      - {fileID: 139772827329666399, guid: 18b3574d328d7ad4c91afecee66bbed4, type: 3}
+      - {fileID: 139772827329666399, guid: 4d19c51d115aa6a46b9f1d157d7ff90b, type: 3}
+  - unit: {fileID: 11400000, guid: 998edba9d5e099d4d97cf435f0536e2d, type: 2}
+    mySkins: []
+  - unit: {fileID: 11400000, guid: dc782f7835321344c88ae7a608fbea19, type: 2}
+    mySkins: []
+  - unit: {fileID: 11400000, guid: d407f7da4fb793f4ab85f48b74c41174, type: 2}
+    mySkins:
+    - AnimationManageSistem:
+      - {fileID: 2489620626479139671, guid: f703978f68c487f4e80f47a69f9e4b16, type: 3}
+      - {fileID: 2489620626479139671, guid: 8215435c29caf6a4d870c1e43680c7ec, type: 3}
+      - {fileID: 2489620626479139671, guid: 5cb91975a451bb740b880fb268c3b9c7, type: 3}
+      - {fileID: 2489620626479139671, guid: 98e6f86001816bf4a9ed0e7747154d5c, type: 3}
+      - {fileID: 2489620626479139671, guid: a72dbd8461107ef418f1da149e9fc4fe, type: 3}
+      - {fileID: 2489620626479139671, guid: 3019ec9477f5b174cad62b8d14340258, type: 3}
+      - {fileID: 2489620626479139671, guid: bdd3322415a24e54caa450917ddd5cc3, type: 3}
+      - {fileID: 2489620626479139671, guid: 21eafb982c5ea99469a5aa372395ad86, type: 3}
+  colorsDex:
+  - myterial: {fileID: 2100000, guid: 0ee484798affd2942a19ce45901df261, type: 2}
+    bandera: {fileID: 21300000, guid: 193b0e4ec8d42d9438c6592a9cd337e6, type: 3}
+    factionIcon: {fileID: 0}
+    icono: {fileID: 21300000, guid: e42e96cc325fd1b4f83cbc08d9afc1a5, type: 3}
+    myColor: {r: 0, g: 0, b: 1, a: 1}
+    myShinyColor: {r: 0.504717, g: 0.51578116, b: 1, a: 1}
+    modifiedUnitColor: {r: 0.759434, g: 0.7663073, b: 1, a: 1}
+  - myterial: {fileID: 2100000, guid: d9fd7bd4613a33443b1fde7a7ed3215e, type: 2}
+    bandera: {fileID: 21300000, guid: 86bd33d5d6cdd79478a55e27a31d5804, type: 3}
+    factionIcon: {fileID: 0}
+    icono: {fileID: 21300000, guid: a8e5239e9a1c21b4db6417e7fa65652d, type: 3}
+    myColor: {r: 1, g: 0, b: 0, a: 1}
+    myShinyColor: {r: 1, g: 0.504717, b: 0.504717, a: 1}
+    modifiedUnitColor: {r: 1, g: 0.75, b: 0.75, a: 1}
+  - myterial: {fileID: 2100000, guid: 97f091488357e354fa99fcb7bda88131, type: 2}
+    bandera: {fileID: 21300000, guid: c5d6b614e4ca36744b792e31c6830b93, type: 3}
+    factionIcon: {fileID: 0}
+    icono: {fileID: 21300000, guid: efe2cbc5228fdc949b562663494cec0a, type: 3}
+    myColor: {r: 0.10627338, g: 0.3679245, b: 0.08156817, a: 1}
+    myShinyColor: {r: 0.20971331, g: 0.3962264, b: 0.1999822, a: 1}
+    modifiedUnitColor: {r: 0.60306555, g: 0.9528302, b: 0.5977661, a: 1}
+  - myterial: {fileID: 2100000, guid: 6cfa7460f4c48fd49bdce1a1a0d0b704, type: 2}
+    bandera: {fileID: 21300000, guid: a5989d5c9b5a4f14c8355f7e655f4692, type: 3}
+    factionIcon: {fileID: 0}
+    icono: {fileID: 21300000, guid: 902f703bc273bea40a6f85b237e1dda3, type: 3}
+    myColor: {r: 1, g: 0.9696857, b: 0, a: 1}
+    myShinyColor: {r: 1, g: 0.9496731, b: 0.6039216, a: 1}
+    modifiedUnitColor: {r: 1, g: 0.95363307, b: 0.6367924, a: 1}
+  - myterial: {fileID: 2100000, guid: 2049d297bd5a501439ce4c72ebe77980, type: 2}
+    bandera: {fileID: 21300000, guid: 2b34d6bb08b064a428c3450647482c9d, type: 3}
+    factionIcon: {fileID: 0}
+    icono: {fileID: 21300000, guid: e42e96cc325fd1b4f83cbc08d9afc1a5, type: 3}
+    myColor: {r: 0.11792451, g: 0.7113526, b: 1, a: 1}
+    myShinyColor: {r: 0.34420612, g: 0.560712, b: 0.6132076, a: 1}
+    modifiedUnitColor: {r: 0.6933962, g: 0.89976424, b: 1, a: 1}
+  - myterial: {fileID: 2100000, guid: 5ad7b9baf43da7e4fb9dbad7d4a6cf7c, type: 2}
+    bandera: {fileID: 21300000, guid: b7cb3db06af09d14cb5c718b1b6db81c, type: 3}
+    factionIcon: {fileID: 0}
+    icono: {fileID: 21300000, guid: efe2cbc5228fdc949b562663494cec0a, type: 3}
+    myColor: {r: 0.6019248, g: 1, b: 0, a: 1}
+    myShinyColor: {r: 0.80395496, g: 0.9245283, b: 0.4753471, a: 1}
+    modifiedUnitColor: {r: 0.8692549, g: 0.9622642, b: 0.6309185, a: 1}
+  - myterial: {fileID: 2100000, guid: aaaab01863b8bbd4ebeac9c137db79fa, type: 2}
+    bandera: {fileID: 21300000, guid: 6d475748dd44b0749a219e1844cc6c31, type: 3}
+    factionIcon: {fileID: 0}
+    icono: {fileID: 21300000, guid: e42e96cc325fd1b4f83cbc08d9afc1a5, type: 3}
+    myColor: {r: 0.3208625, g: 0, b: 0.6886792, a: 1}
+    myShinyColor: {r: 0.81666225, g: 0.6039216, b: 1, a: 1}
+    modifiedUnitColor: {r: 0.8785628, g: 0.740566, b: 1, a: 1}
+  - myterial: {fileID: 2100000, guid: b854b3b48f2bbf348ae6ff4dee27f5d4, type: 2}
+    bandera: {fileID: 21300000, guid: 673caf03d5b7e5140ab54816968a12f1, type: 3}
+    factionIcon: {fileID: 0}
+    icono: {fileID: 21300000, guid: 902f703bc273bea40a6f85b237e1dda3, type: 3}
+    myColor: {r: 1, g: 0.4448825, b: 0, a: 1}
+    myShinyColor: {r: 1, g: 0.6363418, b: 0.504717, a: 1}
+    modifiedUnitColor: {r: 1, g: 0.765898, b: 0.6839622, a: 1}
+  - myterial: {fileID: 2100000, guid: 16ad504e687c58846b2657e3084ad2be, type: 2}
+    bandera: {fileID: 21300000, guid: 1ce4b0cb21c0c634ca91be3c236b1dea, type: 3}
+    factionIcon: {fileID: 0}
+    icono: {fileID: 21300000, guid: 52683b62805425940938585a69e36188, type: 3}
+    myColor: {r: 0.13207549, g: 0.13207549, b: 0.13207549, a: 1}
+    myShinyColor: {r: 0.5849056, g: 0.5849056, b: 0.5849056, a: 1}
+    modifiedUnitColor: {r: 0.6132076, g: 0.6132076, b: 0.6132076, a: 1}
+  - myterial: {fileID: 2100000, guid: 6f4bfb5daacddc3459ddc2aec3164fe4, type: 2}
+    bandera: {fileID: 21300000, guid: 189d6fdd8614a854b9519f67874d1d71, type: 3}
+    factionIcon: {fileID: 0}
+    icono: {fileID: 21300000, guid: a8e5239e9a1c21b4db6417e7fa65652d, type: 3}
+    myColor: {r: 1, g: 0.21226418, b: 0.76952416, a: 1}
+    myShinyColor: {r: 1, g: 0.7216981, b: 0.895264, a: 1}
+    modifiedUnitColor: {r: 0.9622642, g: 0.7126202, b: 0.8698034, a: 1}
+  flagsDex:
+  - {fileID: 0}
+  - {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+  - {fileID: 21300000, guid: 48ae695f70673644c8342713dc436ce2, type: 3}
+  - {fileID: 21300000, guid: fff2728b3a7e910458816da1dbe70a67, type: 3}
+  - {fileID: 21300000, guid: 2eb259ed5eb537c4f9a757c2918d1bc7, type: 3}
+  - {fileID: 21300000, guid: a155b0526cd2f8a4da72384277cb4d95, type: 3}
+  - {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+  - {fileID: 21300000, guid: c9a60c4ca016c90449bdea8fc158ca3f, type: 3}
+  - {fileID: 21300000, guid: 218fda926ce645a4385347e0e59f9a2e, type: 3}
+  - {fileID: 21300000, guid: 8c09e1a7fdf43e44f9ee953ef3f81c67, type: 3}
+  - {fileID: 21300000, guid: 5f89cf40b6e5cbe45a889801a50d7f0b, type: 3}
+  - {fileID: 21300000, guid: d517ce41fe3c97f45b5c398b275571e1, type: 3}
+  - {fileID: 21300000, guid: 37d12f07e61f7a2439d156639c95ea89, type: 3}
+  - {fileID: 21300000, guid: efc25faeab57e6c4982a23fe0ce6a40a, type: 3}
+  - {fileID: 21300000, guid: 1257e79c4ea74e84e9b4badeb26a6b82, type: 3}
+  - {fileID: 21300000, guid: e5c2a91b43946504790fa89f41156068, type: 3}
+  - {fileID: 21300000, guid: 445165ce02fe57c40b69079cce254669, type: 3}
+  - {fileID: 21300000, guid: f7671d157ebb71c459e592790d7266ff, type: 3}
+  - {fileID: 21300000, guid: 266c458bd13d95a44ae079d28329c533, type: 3}
+  - {fileID: 21300000, guid: d1ca2756228a1aa40b887e92942afb8d, type: 3}
+  - {fileID: 21300000, guid: 0ff0d212af5f01f43bdcd2258c935a4e, type: 3}
+  factionsDex:
+  - {fileID: 11400000, guid: 7b826ee99d51374489f1153372666ab9, type: 2}
+  - {fileID: 11400000, guid: 903bd5ce470a86e43b7078c42c6fb976, type: 2}
+  eventsDex:
+  - {fileID: -5819791835465868532, guid: acbac0e85c9277c4a83ea4f874b5f38c, type: 3}
+  - {fileID: -5819791835465868532, guid: 88d72990211a1804a864f50dc79e11f0, type: 3}
+  - {fileID: -5819791835465868532, guid: a41333d143032cd45ac598a7c827b7c7, type: 3}
+  - {fileID: -5819791835465868532, guid: 8ff22f89e22479d40984e62286de1b9a, type: 3}
+  - {fileID: -5819791835465868532, guid: b1ab58292ac339441b313252f5f010ad, type: 3}
+  - {fileID: -5819791835465868532, guid: 87c21db620d6150459b170c89d96c1dc, type: 3}
+  - {fileID: -5819791835465868532, guid: b7ba3a34a72c5db42b55faf9a7bfca7c, type: 3}
+  decorationsDex:
+  - posibleSpawn:
+    - {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    - {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    token: {fileID: 11400000, guid: 643d7db7052afd947a4bb7aee73e5d33, type: 2}
+    maxObstacles: 0
+  - posibleSpawn:
+    - {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    - {fileID: 6962069941255468770, guid: 3fcf1f3733c9c5b45b19128e3caea140, type: 3}
+    - {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    token: {fileID: 11400000, guid: cd69240d2e935da47878bcf97451058e, type: 2}
+    maxObstacles: 0
+  - posibleSpawn:
+    - {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+    - {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+    - {fileID: 6962069941255468770, guid: 3fcf1f3733c9c5b45b19128e3caea140, type: 3}
+    - {fileID: 6962069941255468770, guid: b459a5cad2971684fb6d5293f36fef51, type: 3}
+    - {fileID: 6962069941255468770, guid: 3bf5ce23f9ffe6a49a62aaa087d61838, type: 3}
+    - {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+    - {fileID: 6962069941255468770, guid: a51d174c45a750d43a101a85ac1360f4, type: 3}
+    token: {fileID: 11400000, guid: 34ff1da9b81f1034687d4960e69d3348, type: 2}
+    maxObstacles: 0
+  tileDex:
+  - {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+  - {fileID: 6962069941255468770, guid: 16420878251036946a041f14b4d0667c, type: 3}
+  - {fileID: 6962069941255468770, guid: 429707264363c7741a61b0aedb777671, type: 3}
+  - {fileID: 6962069941255468770, guid: 3fcf1f3733c9c5b45b19128e3caea140, type: 3}
+  - {fileID: 6962069941255468770, guid: 3bf5ce23f9ffe6a49a62aaa087d61838, type: 3}
+  - {fileID: 6962069941255468770, guid: b459a5cad2971684fb6d5293f36fef51, type: 3}
+  - {fileID: 6962069941255468770, guid: a51d174c45a750d43a101a85ac1360f4, type: 3}

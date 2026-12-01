@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &218068800849083344
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7464591222774293644}
+  - component: {fileID: 3757943130241692402}
+  m_Layer: 0
+  m_Name: Summon Howl
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7464591222774293644
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 218068800849083344}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 542.46204, y: 277.04095, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3757943130241692402
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 218068800849083344}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52d258e7b850fea439c27c6269ccae0d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Cost: 3
+  Descripcion: 
+  skillName: Invocar
+  particles: {fileID: 8857473098337335992, guid: a7c6d8253af4dd943b8e78258c438b91, type: 3}
+  myIcon: {fileID: 21300000, guid: 77500462f393add4b845e9011f064763, type: 3}
+  iconoBoton: {fileID: 21300000, guid: 507b831d62ab83441baa7564c37a5033, type: 3}
+  soundName: Aullido
+  defaulTSprite: {fileID: 21300000, guid: 289703fa9977c11448729ed710f29ae6, type: 3}
+  IAValue: 2
+  BasicExp: 0
+  LowExpFactions:
+  - {fileID: 11400000, guid: e2dca1ffb3ec37b4a8dca067e549d0b9, type: 2}
+  LowExp: 0
+  HighExpFactions: []
+  HighExp: 0
+  tilesIcanSpawn:
+  - {fileID: 6962069941255468770, guid: e3478a56f3e3ab444b6c10230fad769b, type: 3}
+  baseParaFicha: {fileID: -72521375809396905, guid: b718d98e654646f45a6e39d8520a8ef9, type: 3}
+  unidadASpawnear: {fileID: 11400000, guid: 8180371e3592e07418cc3ca80bb84027, type: 2}
