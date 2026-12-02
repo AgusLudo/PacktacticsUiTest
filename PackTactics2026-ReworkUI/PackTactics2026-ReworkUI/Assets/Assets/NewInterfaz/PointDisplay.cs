@@ -7,6 +7,14 @@ using TMPro;
 public class PointDisplay : MonoBehaviour
 {
 
+    [SerializeField] private GameObject[] currencyGraphics;
+
+    public void HideTeamCurrency()
+    {
+        foreach (var graphic in currencyGraphics)
+            if (graphic) graphic.SetActive(false);
+    }
+
     public Image medidorProgreso;
     public TextMeshProUGUI puntos;
 

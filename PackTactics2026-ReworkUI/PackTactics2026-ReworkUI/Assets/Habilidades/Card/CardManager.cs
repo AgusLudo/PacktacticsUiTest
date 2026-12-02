@@ -15,6 +15,28 @@ public class CardManager : MonoBehaviour
     public CheckSkillSistem check;
     public TextMeshProUGUI limit;
 
+    [SerializeField] private TextMeshProUGUI activeTeamCoins;
+    private int displayedCoins = int.MinValue;
+
+    private void Awake()
+    {
+        if (!activeTeamCoins) return;
+        var canvas = activeTeamCoins.GetComponentInParent<Canvas>();
+        if (!canvas) return;
+        foreach (var counter in canvas.rootCanvas.GetComponentsInChildren<PointDisplay>(true))
+            counter.HideTeamCurrency();
+    }
+
+    private void LateUpdate()
+    {
+        if (!activeTeamCoins || !TileManager.instance || !RecursosPersistentes.instancia) return;
+        var teams = RecursosPersistentes.instancia.diccionarioEquipos;
+        if (teams == null || !teams.TryGetValue(TileManager.instance.currentTurn, out var team)) return;
+        if (displayedCoins == team.points) return;
+        displayedCoins = team.points;
+        activeTeamCoins.text = displayedCoins.ToString();
+    }
+
     public bool isPlayingCard = false;
 
     public AudioManager audioManager;

@@ -170,6 +170,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e7d554d787951bd4084bdb55136ce2c9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  currencyGraphics:
+  - {fileID: 6128508891678215154}
+  - {fileID: 8995420639364882378}
   medidorProgreso: {fileID: 6128508892040551217}
   puntos: {fileID: 6128508890984655652}
   baseColor: {r: 1, g: 1, b: 1, a: 1}

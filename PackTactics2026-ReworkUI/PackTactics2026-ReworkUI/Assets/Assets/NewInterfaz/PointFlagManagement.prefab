@@ -54,10 +54,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c8fc41ce4195a8d45b3070bdd121c6db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  blueFlag: {fileID: 21300000, guid: 193b0e4ec8d42d9438c6592a9cd337e6, type: 3}
-  redFlag: {fileID: 21300000, guid: 86bd33d5d6cdd79478a55e27a31d5804, type: 3}
-  blueBanner: {fileID: 21300000, guid: 98b3bc9c6d74450ab579295ed9371102, type: 3}
-  redBanner: {fileID: 21300000, guid: 98b3bc9c6d74450ab579295ed9371103, type: 3}
+  banner: {fileID: 21300000, guid: 98b3bc9c6d74450ab579295ed9371102, type: 3}
+  cloth: {fileID: 21300000, guid: b42ba1441a52431bb25112f019ee5001, type: 3}
   teamFlags:
   - {fileID: 5717749469530825659}
   - {fileID: 1897511348399256379}

@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class FlagManager : MonoBehaviour
 {
-    [SerializeField] private Sprite blueFlag, redFlag, blueBanner, redBanner;
+    [SerializeField] private Sprite banner, cloth;
     public FlagSistem[] teamFlags;
     
     public FlagSistem littleFlag;
@@ -16,10 +16,28 @@ public class FlagManager : MonoBehaviour
             if (teamFlags[ID - 1])
             {
                 teamFlags[ID - 1].gameObject.SetActive(true);
-                Sprite fabric = generalFlag;
-                if (blueBanner && generalFlag == blueFlag) fabric = blueBanner;
-                if (redBanner && generalFlag == redFlag) fabric = redBanner;
-                teamFlags[ID - 1].UpdateFlag(fabric, iconFlag);
+                FlagSistem display = teamFlags[ID - 1];
+                display.UpdateFlag(banner ? banner : generalFlag, iconFlag);
+                if (banner && cloth && display.flag && RecursosPersistentes.instancia)
+                {
+                    var layer = display.flag.transform.Find("Tela");
+                    if (!layer)
+                    {
+                        var fabric = new GameObject("Tela", typeof(RectTransform), typeof(UnityEngine.UI.Image));
+                        layer = fabric.transform;
+                        layer.SetParent(display.flag.transform, false);
+                        layer.SetAsFirstSibling();
+                        var rect = (RectTransform)layer;
+                        rect.anchorMin = Vector2.zero;
+                        rect.anchorMax = Vector2.one;
+                        rect.offsetMin = rect.offsetMax = Vector2.zero;
+                        var graphic = fabric.GetComponent<UnityEngine.UI.Image>();
+                        graphic.raycastTarget = false;
+                        graphic.sprite = cloth;
+                        graphic.preserveAspect = display.flag.preserveAspect;
+                    }
+                    layer.GetComponent<UnityEngine.UI.Image>().color = RecursosPersistentes.instancia.coloresEquipos[ID].myColor;
+                }
             }
 
         }
