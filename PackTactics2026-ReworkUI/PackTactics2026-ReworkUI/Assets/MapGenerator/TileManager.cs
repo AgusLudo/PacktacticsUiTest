@@ -566,9 +566,55 @@ public class TileManager : MonoBehaviour
                 i.tile.CanMove(true, cont*.05f);
                 cont += 1;
             }
-            skillsDescription.LoadOptions(chosenOne.myStats.misHabilidades[tested].DevolverTexto(chosenOne), "");
-            bloqueExplicacion.SetActive(true);
+            ShowSkillDescription(tested);
         } 
+    }
+
+    private void ShowSkillDescription(int slot)
+    {
+        var buttons = manageInterfaz.botonses.skills;
+        if (slot < 0 || slot >= buttons.Length || !buttons[slot] || !buttons[slot].thisButton)
+        {
+            bloqueExplicacion.SetActive(false);
+            return;
+        }
+
+        var skill = chosenOne.myStats.misHabilidades[slot];
+        var names = skill.DevolverNombre(chosenOne);
+        var descriptions = skill.DevolverTexto(chosenOne);
+        var localized = new LenguageTexts[descriptions.Length];
+        for (int i = 0; i < descriptions.Length; i++)
+        {
+            var entry = descriptions[i];
+            string title = names.Where(name => name.lenguage == entry.lenguage)
+                .Select(name => name.description).FirstOrDefault();
+            string body = (entry.description ?? "").Replace("<color=blue>", "<color=#39DBEC>");
+            localized[i] = new LenguageTexts {
+                lenguage = entry.lenguage,
+                description = $"<b>{title}</b>\n{body}"
+            };
+        }
+
+        skillsDescription.LoadOptions(localized, "");
+        bloqueExplicacion.SetActive(true);
+        var label = skillsDescription.targetText;
+        label.enableAutoSizing = false;
+        label.fontSize = 22f;
+        label.color = new Color32(250, 235, 202, 255);
+        label.alignment = TextAlignmentOptions.TopLeft;
+        label.enableWordWrapping = true;
+        const float width = 360f;
+        float height = label.GetPreferredValues(label.text, width - 40f, Mathf.Infinity).y + 38f;
+        var panel = (RectTransform)bloqueExplicacion.transform;
+        var button = (RectTransform)buttons[slot].thisButton.transform;
+        panel.pivot = new Vector2(0, 0);
+        panel.sizeDelta = new Vector2(width, height);
+        panel.position = button.TransformPoint(new Vector3(button.rect.center.x - 68f, button.rect.yMax + 5f, 0));
+        var textRect = label.rectTransform;
+        textRect.anchorMin = Vector2.zero;
+        textRect.anchorMax = Vector2.one;
+        textRect.offsetMin = new Vector2(20, 21);
+        textRect.offsetMax = new Vector2(-20, -12);
     }
 
     public virtual void Evolve()
@@ -980,6 +1026,7 @@ public class TileManager : MonoBehaviour
 
     public virtual void UnSelectUnit(FichaEnMapa chesen)
     {
+        bloqueExplicacion.SetActive(false);
         manageInterfaz.LvlPreviever.Activate(false);
         clearWay();
         manageInterfaz.ActiveSkillWindow(chesen, false);
@@ -1027,8 +1074,7 @@ public class TileManager : MonoBehaviour
                         i.tile.CanMove(true, cont * .03f);
                         cont += 1;
                     }
-                    skillsDescription.LoadOptions(chosenOne.chosenSkill.DevolverTexto(chosenOne), "");
-                    bloqueExplicacion.SetActive(true);
+                    ShowSkillDescription(Array.IndexOf(chosenOne.myStats.misHabilidades, chosenOne.chosenSkill));
                 }//if (chosenOne.myStats.puntosDeAccionActual <= 0) chosenOne.particulaEnergia.SetActive(false);
             }
             manageInterfaz.ActiveSkillWindow(chosenOne, chosenOne.CanActNow());
