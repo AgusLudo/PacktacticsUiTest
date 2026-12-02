@@ -144,7 +144,7 @@ public class InfoDisplayer : MonoBehaviour
             var especie = ficha.myStats.miOrigen.estadisticaslvl0;
             bool usarRetrato = retratoCachorroAlfa && string.Equals(especie.ReturnRace(Lenguage.Espaniol), "Cachorro alfa", StringComparison.OrdinalIgnoreCase);
             var portrait = icono.GetComponent<Image>();
-            portrait.sprite = usarRetrato ? retratoCachorroAlfa : especie.icono;
+            portrait.sprite = especie.retratoTarjeta ? especie.retratoTarjeta : (usarRetrato ? retratoCachorroAlfa : especie.icono);
             portrait.preserveAspect = true;
             nombre.text = $"{ficha.myStats.name}";
             raza.LoadOptions(ficha.myStats.miOrigen.estadisticaslvl0.ReturnRace(), ficha.myStats.miOrigen.estadisticaslvl0.ReturnRace(Lenguage.Espaniol));

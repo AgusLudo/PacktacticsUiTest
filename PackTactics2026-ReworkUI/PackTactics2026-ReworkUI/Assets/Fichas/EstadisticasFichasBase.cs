@@ -76,6 +76,7 @@ public struct EstadisticasFichasBase
     public FactionSkinSlot[] factionModels;
     public BaseFichas modeloBase;
     public Sprite icono;
+    public Sprite retratoTarjeta;
     public int fuerzaBasica;
     public int magiaBasica;
     public int destrezaBasica;

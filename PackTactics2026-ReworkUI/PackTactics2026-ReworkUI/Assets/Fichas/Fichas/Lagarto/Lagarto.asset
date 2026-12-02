@@ -19,6 +19,7 @@ MonoBehaviour:
     modelo: {fileID: 0}
     modeloBase: {fileID: 0}
     icono: {fileID: 0}
+    retratoTarjeta: {fileID: 21300000, guid: cd14ee4c767043e9a3900dce625a0688, type: 3}
     fuerzaBasica: 0
     magiaBasica: 0
     destrezaBasica: 0

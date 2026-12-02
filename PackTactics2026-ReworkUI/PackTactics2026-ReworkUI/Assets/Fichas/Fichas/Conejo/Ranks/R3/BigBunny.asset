@@ -60,6 +60,7 @@ MonoBehaviour:
         rate: 100
     modeloBase: {fileID: 7815895941418553716, guid: 3dc17daba4a1f1f498d1a14a8cac7a2f, type: 3}
     icono: {fileID: 21300000, guid: 4ea04101aa04c774881ae1dba52f27eb, type: 3}
+    retratoTarjeta: {fileID: 21300000, guid: df989663b3074941a7eb50bcc090dbbb, type: 3}
     fuerzaBasica: 10
     magiaBasica: 30
     destrezaBasica: 0
