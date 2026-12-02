@@ -41,6 +41,7 @@ MonoBehaviour:
     factionModels: []
     modeloBase: {fileID: 7815895941418553716, guid: c4804e3a8a4cfa643af9ca2f4b2be20e, type: 3}
     icono: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
+    retratoTarjeta: {fileID: 21300000, guid: c07fe51512f74774b4f6a7a67196ea16, type: 3}
     fuerzaBasica: 20
     magiaBasica: 10
     destrezaBasica: 0

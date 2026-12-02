@@ -135,7 +135,10 @@ public class InfoDisplayer : MonoBehaviour
         {
             
             bandera.GetComponent<Image>().color = RecursosPersistentes.instancia.coloresEquipos[ficha.team].myColor ;
-            icono.GetComponent<Image>().sprite = ficha.myStats.miOrigen.estadisticaslvl0.icono;
+            var stats = ficha.myStats.miOrigen.estadisticaslvl0;
+            var imagen = icono.GetComponent<Image>();
+            imagen.sprite = stats.retratoTarjeta ? stats.retratoTarjeta : stats.icono;
+            imagen.preserveAspect = true;
             nombre.text = $"{ficha.myStats.name}";
             raza.LoadOptions(ficha.myStats.miOrigen.estadisticaslvl0.ReturnRace(), ficha.myStats.miOrigen.estadisticaslvl0.ReturnRace(Lenguage.Espaniol));
             nameTag.SetActive(nombre.text != ficha.myStats.miOrigen.estadisticaslvl0.ReturnRace(Lenguage.Espaniol));
