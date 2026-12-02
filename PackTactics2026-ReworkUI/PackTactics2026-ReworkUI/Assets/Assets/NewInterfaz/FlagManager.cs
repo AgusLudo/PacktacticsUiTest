@@ -20,6 +20,7 @@ public class FlagManager : MonoBehaviour
                 display.UpdateFlag(banner ? banner : generalFlag, iconFlag);
                 if (banner && cloth && display.flag && RecursosPersistentes.instancia)
                 {
+                    display.flag.preserveAspect = true;
                     var layer = display.flag.transform.Find("Tela");
                     if (!layer)
                     {
