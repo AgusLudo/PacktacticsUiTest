@@ -369,6 +369,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   cover: {fileID: 7255371123489027326}
+  rowFrame: {fileID: 1419096677107846120}
   leftFirst: 1
   myUnits: []
   slots:

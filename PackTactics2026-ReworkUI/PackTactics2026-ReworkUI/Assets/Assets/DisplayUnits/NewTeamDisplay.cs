@@ -7,6 +7,7 @@ using System.Linq;
 public class NewTeamDisplay : MonoBehaviour
 {
     public Image cover;
+    [SerializeField] private RectTransform rowFrame;
     public bool leftFirst = true;
     public FichaEnMapa[] myUnits;
     public DisplayerUnit[] slots;
@@ -48,72 +49,48 @@ public class NewTeamDisplay : MonoBehaviour
 
     public void UpdateDisplay()
     {
-        int asister = slots.Length;
-        int secondAsister = myUnits.Length;
-        if (secondAsister <= 0)
+        int capacity = slots.Length;
+        if (capacity == 0) return;
+        int lastPage = Mathf.Max(0, (myUnits.Length - 1) / capacity);
+        slot = Mathf.Clamp(slot, 0, lastPage);
+        int count = Mathf.Min(capacity, myUnits.Length - slot * capacity);
+        bool paged = lastPage > 0;
+        const float frameLeft = -254f;
+        const float bannerSpace = 100f;
+        const float spacing = 60f;
+        float navigationSpace = paged ? 36f : 0f;
+        float first = frameLeft + bannerSpace + navigationSpace + spacing / 2f;
+        for (int i = 0; i < capacity; i++)
         {
-            foreach (DisplayerUnit i in slots)
+            var control = slots[leftFirst ? i : capacity - 1 - i];
+            if (!control) continue;
+            var unit = i < count ? myUnits[slot * capacity + i] : null;
+            if (!unit)
             {
-                i.gameObject.SetActive(false);
+                control.gameObject.SetActive(false);
+                continue;
             }
+            control.UpdateCharacter(unit);
+            if (rowFrame) SetX((RectTransform)control.transform, first + i * spacing);
         }
-        else
-        {
-            if (slot * asister >= secondAsister)
-            {
-                slot = secondAsister / asister-1;
-                
-            }
-            for (int i = 0; i < asister; i++)
-            {
-                if (i + (slot * asister) < secondAsister)
-                {
-                    if (leftFirst)
-                    {
-                        if (slots[i] != null)
-                        {
-                            if (myUnits[i + slot * asister] != null)
-                            {
-                                slots[i].UpdateCharacter(myUnits[i + (slot * asister)]);
-                            }
-                            else
-                            {
-                                slots[i].gameObject.SetActive(false);
-                            }
-                        }
-                    }
-                    else
-                    {
-                        if (slots[asister- 1 - i] != null)
-                        {
-                            if (myUnits[i + slot * asister] != null)
-                            {
-                                slots[asister -1 - i].UpdateCharacter(myUnits[i + slot * asister]);
-                            }
-                            else
-                            {
-                                slots[asister -1 - i].gameObject.SetActive(false);
-                            }
-                        }
-                    }
-                        
-                }
-                else
-                {
-                    if (leftFirst)
-                    {
-                        slots[i].gameObject.SetActive(false);
-                    }
-                    else
-                    {
-                        slots[asister - 1 - i].gameObject.SetActive(false);
-                    }
 
-                }
-            }
+        if (rowFrame)
+        {
+            float width = bannerSpace + count * spacing + navigationSpace * 2f + 24f;
+            rowFrame.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, width);
+            SetX(rowFrame, frameLeft + width / 2f);
+            SetX((RectTransform)(leftFirst ? left : rigth).transform, first - spacing / 2f - 18f);
+            SetX((RectTransform)(leftFirst ? rigth : left).transform, first + count * spacing - spacing / 2f + 18f);
+            left.gameObject.SetActive(paged);
+            rigth.gameObject.SetActive(paged);
         }
         CheckBotons();
         
+    }
+
+    private static void SetX(RectTransform rect, float x)
+    {
+        rect.anchoredPosition = new Vector2(x, rect.anchoredPosition.y);
     }
 
     public void CheckBotons()

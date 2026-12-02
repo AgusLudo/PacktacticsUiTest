@@ -70,8 +70,13 @@ public class InfoDisplayer : MonoBehaviour
         if (previever){
             previever.Activate(active);
             if(active){
-                previever.Place(posit);
-                previever.SetSize(counter);
+                var highlight = previever.imageBar;
+                var rect = highlight.rectTransform;
+                float current = APBar.fillAmount;
+                rect.anchorMin = new Vector2(Mathf.Clamp(current - counter, 0f, current), 0f);
+                rect.anchorMax = new Vector2(current, 1f);
+                rect.offsetMin = rect.offsetMax = Vector2.zero;
+                highlight.fillAmount = 1f;
             }
         }
     }

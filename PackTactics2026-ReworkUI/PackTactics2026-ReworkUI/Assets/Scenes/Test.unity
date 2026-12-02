@@ -458,7 +458,7 @@ RectTransform:
   - {fileID: 41473543}
   - {fileID: 959098975}
   - {fileID: 1735581949}
-  - {fileID: 509203918}
+  - {fileID: 1426178465}
   - {fileID: 1584191086}
   - {fileID: 405004083}
   - {fileID: 1682878516}
@@ -471,7 +471,7 @@ RectTransform:
   - {fileID: 37300149}
   - {fileID: 415984035}
   - {fileID: 1072094109}
-  - {fileID: 1426178465}
+  - {fileID: 509203918}
   - {fileID: 1417190610}
   - {fileID: 1501538382}
   - {fileID: 118234838}
@@ -1633,7 +1633,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6856546794845903599, guid: c6ad8be3464635d44b0abb94fb6e7e31, type: 3}
       propertyPath: m_RootOrder
-      value: 4
+      value: 17
       objectReference: {fileID: 0}
     - target: {fileID: 6856546794845903599, guid: c6ad8be3464635d44b0abb94fb6e7e31, type: 3}
       propertyPath: m_AnchorMax.x
@@ -6656,7 +6656,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5413162772685882085, guid: 7b48647c4433a9d4ea623675a51414f4, type: 3}
       propertyPath: m_RootOrder
-      value: 17
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 5413162772685882085, guid: 7b48647c4433a9d4ea623675a51414f4, type: 3}
       propertyPath: m_AnchorMax.x
