@@ -48,7 +48,7 @@ MonoBehaviour:
   Descripcion: 
   skillName: Toque suave
   particles: {fileID: 5969342519948097031, guid: 13e3f1a01e32ffa439ba2f6b1cde3fd6, type: 3}
-  myIcon: {fileID: 21300000, guid: 251c7ef47a293994c8e8cd54e1a4e94a, type: 3}
+  myIcon: {fileID: 21300000, guid: fd59c6d77f76411d9b028b02bdef0aca, type: 3}
   iconoBoton: {fileID: 21300000, guid: 507b831d62ab83441baa7564c37a5033, type: 3}
   soundName: heal
   defaulTSprite: {fileID: 21300000, guid: 289703fa9977c11448729ed710f29ae6, type: 3}

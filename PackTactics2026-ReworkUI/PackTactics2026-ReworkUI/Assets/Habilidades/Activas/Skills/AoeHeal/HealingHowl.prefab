@@ -48,7 +48,7 @@ MonoBehaviour:
   Descripcion: 
   skillName: Aullido curativo
   particles: {fileID: 3154544566339878599, guid: e69f3e0871e0553448ae27cfb0738e20, type: 3}
-  myIcon: {fileID: 21300000, guid: 251c7ef47a293994c8e8cd54e1a4e94a, type: 3}
+  myIcon: {fileID: 21300000, guid: e58bdfb40a6148e4b54d1bf8f0621b55, type: 3}
   iconoBoton: {fileID: 21300000, guid: 507b831d62ab83441baa7564c37a5033, type: 3}
   soundName: Aullido
   defaulTSprite: {fileID: 21300000, guid: 289703fa9977c11448729ed710f29ae6, type: 3}

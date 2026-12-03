@@ -48,7 +48,7 @@ MonoBehaviour:
   Descripcion: 
   skillName: Hiperactivo
   particles: {fileID: 3154544566339878599, guid: e69f3e0871e0553448ae27cfb0738e20, type: 3}
-  myIcon: {fileID: 21300000, guid: 77500462f393add4b845e9011f064763, type: 3}
+  myIcon: {fileID: 21300000, guid: a5f5a8e302d24fa5ad1d5117d5a8d1b2, type: 3}
   iconoBoton: {fileID: 21300000, guid: 507b831d62ab83441baa7564c37a5033, type: 3}
   soundName: 
   defaulTSprite: {fileID: 21300000, guid: 289703fa9977c11448729ed710f29ae6, type: 3}

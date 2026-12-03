@@ -89,7 +89,7 @@ public class BuffAllySkill : Tecnica
         }
         if (actionPoints.x > 0)
         {
-            asist = $"{asist} (<b>Puntos de acci�n m�ximos en +{actionPoints.x} m�ximo +{actionPoints.y}</b>, por <b>{actionPoints.z} turnos<b>)";
+            asist = $"{asist} (<b><color=#39DBEC><u>+{actionPoints.x} AP</u></color> (máximo <color=#39DBEC><u>+{actionPoints.y} AP</u></color>)</b>, por <b>{actionPoints.z} turnos<b>)";
         }
 
         asist = $"{asist} de los aliados.";
@@ -111,7 +111,7 @@ public class BuffAllySkill : Tecnica
         }
         if (actionPoints.x > 0)
         {
-            asist = $"{asist} (<b>Max Action Points in +{actionPoints.x} max +{actionPoints.y}</b>, for <b>{actionPoints.z} turns<b>)";
+            asist = $"{asist} (<b><color=#39DBEC><u>+{actionPoints.x} AP</u></color> (max <color=#39DBEC><u>+{actionPoints.y} AP</u></color>)</b>, for <b>{actionPoints.z} turns<b>)";
         }
 
         asist = $"{asist} allys arround.";
@@ -158,7 +158,7 @@ public class BuffAllySkill : Tecnica
         //    }
         //    if (actionPoints.x > 0)
         //    {
-        //        asist = $"{asist} (<b>Max Action Points in +{actionPoints.x} max +{actionPoints.y}</b>, for <b>{actionPoints.z} turns<b>)";
+        //        asist = $"{asist} (<b><color=#39DBEC><u>+{actionPoints.x} AP</u></color> (max <color=#39DBEC><u>+{actionPoints.y} AP</u></color>)</b>, for <b>{actionPoints.z} turns<b>)";
         //    }
 
         //    asist = $"{asist} allys arround.";

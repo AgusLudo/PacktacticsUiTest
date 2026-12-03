@@ -58,9 +58,9 @@ MonoBehaviour:
   efectcMultiplier: 0
   descriptionGame:
   - lenguage: 0
-    description: "Mueve la unidad a una casilla libre.\n<color=#39DBEC><b>-cost- AP</b></color> por casilla de distancia."
+    description: "Mueve la unidad a una casilla libre.\n<color=#39DBEC><u>-cost- AP</u></color> por casilla de distancia."
   - lenguage: 1
-    description: "Move the unit to an empty tile.\n<color=#39DBEC><b>-cost- AP</b></color> per tile of distance."
+    description: "Move the unit to an empty tile.\n<color=#39DBEC><u>-cost- AP</u></color> per tile of distance."
   descriptionSelector:
   - lenguage: 0
     description: "Mueve a la unidad a una casilla libre consumiendo <color=blue><b>-cost-

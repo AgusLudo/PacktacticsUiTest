@@ -73,7 +73,7 @@ public class Sprint : Tecnica
         }
 
         asisterForm[0].lenguage = Lenguage.Espaniol;
-        asisterForm[0].description = $"Consume <b>{Cost} puntos de acci�n</b> para moverse a un casillero. los casilleros que se encuentren en <b>la siguiente lista extienden el alcance ({asistente})</b>.";
+        asisterForm[0].description = $"Consume <b><color=#39DBEC><u>{Cost} AP</u></color></b> para moverse a un casillero. los casilleros que se encuentren en <b>la siguiente lista extienden el alcance ({asistente})</b>.";
 
         asistente = "";
         foreach (Tile i in freeTiles)
@@ -82,7 +82,7 @@ public class Sprint : Tecnica
             asistente += $"{i.ReturnName(Lenguage.inglish)}";
         }
         asisterForm[1].lenguage = Lenguage.inglish;
-        asisterForm[1].description = $"consume <b>{Cost} Action points</b> and move to a tile. the tiles ({asistente}) extende the range</b>.";
+        asisterForm[1].description = $"consume <b><color=#39DBEC><u>{Cost} AP</u></color></b> and move to a tile. the tiles ({asistente}) extende the range</b>.";
 
         //if ((int)RecursosPersistentes.instancia.myLenguage == 0)
         //{

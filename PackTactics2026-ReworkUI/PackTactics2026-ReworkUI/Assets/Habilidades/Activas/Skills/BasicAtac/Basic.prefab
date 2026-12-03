@@ -61,9 +61,9 @@ MonoBehaviour:
   efectcMultiplier: 75
   descriptionGame:
   - lenguage: 0
-    description: "Causa <b>-unitDamage- puntos de da\uFFFDo</b>."
+    description: "Causa <color=#FF6666>-unitDamage- DP</color> a un enemigo."
   - lenguage: 1
-    description: make <b>-unitDamage- damage points to a enemy
+    description: "Deal <color=#FF6666>-unitDamage- DP</color> to an enemy."
   descriptionSelector:
   - lenguage: 0
     description: gasta <b><color=blue> -cost- puntos de accion</color></b> y causando

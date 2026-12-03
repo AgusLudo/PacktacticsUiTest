@@ -48,7 +48,7 @@ MonoBehaviour:
   Descripcion: 
   skillName: Aplastar
   particles: {fileID: 8430919059254772647, guid: 70be893217017e04ca7dffbd12a4eae2, type: 3}
-  myIcon: {fileID: 21300000, guid: e5c2a91b43946504790fa89f41156068, type: 3}
+  myIcon: {fileID: 21300000, guid: a27c4dc30bef40cfa3b464f6d8e62a8a, type: 3}
   iconoBoton: {fileID: 21300000, guid: 507b831d62ab83441baa7564c37a5033, type: 3}
   soundName: Hit
   defaulTSprite: {fileID: 21300000, guid: 289703fa9977c11448729ed710f29ae6, type: 3}
@@ -61,13 +61,9 @@ MonoBehaviour:
   efectcMultiplier: 150
   descriptionGame:
   - lenguage: 0
-    description: "Mueve a la unidad a una casilla libre consumiendo <b>-cost- puntos
-      + -acost- puntos de acci\uFFFDn</b> por cada casillero de distancia y da\uFFFDando
-      las unidades en el camino por <b>-unitDamage-</b>."
+    description: "Mueve la unidad a una casilla libre por <color=#39DBEC><u>-cost- AP</u></color> más <color=#39DBEC><u>-acost- AP</u></color> por casilla de distancia. Causa <color=#FF6666>-unitDamage- DP</color> a los enemigos en el camino."
   - lenguage: 1
-    description: move the unit to a empty space for <b>-cost- AP + -acost- AP</b>
-      for each tile and make <b>-unitDamage-</b> damage to all enemy units in the
-      path.
+    description: "Move to a free tile for <color=#39DBEC><u>-cost- AP</u></color> plus <color=#39DBEC><u>-acost- AP</u></color> per tile of distance. Deal <color=#FF6666>-unitDamage- DP</color> to enemies in the path."
   descriptionSelector:
   - lenguage: 0
     description: Se mueve a una casilla libre consumiendo <b><color=blue> -cost-

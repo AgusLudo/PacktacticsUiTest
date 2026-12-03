@@ -77,7 +77,7 @@ public abstract class Tecnica : MonoBehaviour
     public abstract void Habilidad(FichaEnMapa user, HexTyle objetivos);
 
     public virtual LenguageTexts[] DevolverTexto(FichaEnMapa user) {
-        LenguageTexts[] asister = descriptionGame;
+        LenguageTexts[] asister = (LenguageTexts[])descriptionGame.Clone();
         for (int i = 0; i < asister.Length; i++)
         {
             asister[i].description = ReplaceFuntion(asister[i].description);

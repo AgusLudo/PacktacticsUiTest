@@ -61,12 +61,9 @@ MonoBehaviour:
   efectcMultiplier: 50
   descriptionGame:
   - lenguage: 0
-    description: "Consume <b>-cost- puntos de acci\uFFFDn</b> para saltar a <b>un
-      objetivo, causando -unitDamage- puntos de da\xF1o</b> y quedar en una <b>casilla
-      libre junto a este</b>."
+    description: "Consume <color=#39DBEC><u>-cost- AP</u></color> para saltar sobre un enemigo, causarle <color=#FF6666>-unitDamage- DP</color> y aterrizar en una casilla libre junto a él."
   - lenguage: 1
-    description: use <b>-cost- action points</b> jump to <b>enemy target, making
-      -unitDamage- points of damage</b> and resting in a tile arround the target.
+    description: "Spend <color=#39DBEC><u>-cost- AP</u></color> to leap at an enemy, deal <color=#FF6666>-unitDamage- DP</color> and land on a free adjacent tile."
   descriptionSelector:
   - lenguage: 0
     description: gasta <b><color=blue> -cost- puntos de accion</color></b> y causando
