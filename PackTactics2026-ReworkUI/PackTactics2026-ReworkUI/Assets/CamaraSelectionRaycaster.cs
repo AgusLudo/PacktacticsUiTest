@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.UI;
+using UnityEngine.EventSystems;
 using System.Linq;
 
 public class CamaraSelectionRaycaster : MonoBehaviour
@@ -72,6 +73,19 @@ public class CamaraSelectionRaycaster : MonoBehaviour
         mouseZone = new Rect(rectX, rectY, rectWidth, rectHeight);
     }
 
+    private readonly List<RaycastResult> pointerHits = new List<RaycastResult>();
+
+    private bool PressedHudControl()
+    {
+        var events = EventSystem.current;
+        if (!events) return false;
+        var pointer = new PointerEventData(events) { position = Input.mousePosition };
+        events.RaycastAll(pointer, pointerHits);
+        if (pointerHits.Count == 0) return false;
+        var hit = pointerHits[0];
+        return hit.module is GraphicRaycaster && hit.gameObject.GetComponentInParent<Selectable>() != null;
+    }
+
     public bool ChecKexceptions()
     {
         foreach (Exceptions asister in areaExceptions)
@@ -102,7 +116,7 @@ public class CamaraSelectionRaycaster : MonoBehaviour
             if (TileManager.instance != null)
                 {
                     Vector3 mousePosition = Input.mousePosition;
-                    if (ChecKexceptions())
+                    if (!PressedHudControl() && ChecKexceptions())
                     {
                         //Debug.Log("click");
                         // Crear un rayo desde la cámara hacia la posición del ratón

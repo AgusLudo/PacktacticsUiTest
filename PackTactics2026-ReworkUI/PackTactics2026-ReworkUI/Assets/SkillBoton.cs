@@ -27,6 +27,13 @@ public class SkillBoton : MonoBehaviour
     public Color[] colors;
     public GameObject chosenFeedBack;
 
+    private void Awake()
+    {
+        if (!thisButton) return;
+        foreach (var graphic in GetComponentsInChildren<Graphic>(true))
+            graphic.raycastTarget = graphic == thisButton.targetGraphic;
+    }
+
     public void UpdateColor(bool canUse)
     {
         if (canUse)
