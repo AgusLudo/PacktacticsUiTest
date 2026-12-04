@@ -32,7 +32,12 @@ public static class PackTypography
 
     private static void ApplyChanged(Object obj)
     {
-        if (obj is TMP_Text label && label.font != atlas)
+        if (obj is TMP_Text label) ApplyFont(label);
+    }
+
+    public static void ApplyFont(TMP_Text label)
+    {
+        if (atlas && label.font != atlas)
             label.font = atlas;
     }
 }

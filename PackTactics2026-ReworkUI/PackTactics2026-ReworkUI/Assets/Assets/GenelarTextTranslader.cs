@@ -23,6 +23,7 @@ public class GenelarTextTranslader : MonoBehaviour
     {
         if (!RecursosPersistentes.instancia) return;
         if (!targetText) return;
+        PackTypography.ApplyFont(targetText);
         if(options != null)foreach (LenguageTexts l in options)
         {
             if (l.lenguage == RecursosPersistentes.instancia.myLenguage)
