@@ -87,12 +87,12 @@ public class CardManager : MonoBehaviour
 
     public void NewTurnUpdate()
     {
-        if (!camaraCaster) FindObjectOfType<CamaraSelectionRaycaster>();
+        if (!camaraCaster) camaraCaster = FindObjectOfType<CamaraSelectionRaycaster>();
         foreach (Card c in myCards)
         {
             c.DisableAction();
             c.gameObject.SetActive(false);
-            if (camaraCaster) camaraCaster.RemoveException(c.myExceptions);
+            if (camaraCaster && c.myExceptions) camaraCaster.RemoveException(c.myExceptions);
         }
         
         myCards = RecursosPersistentes.instancia.diccionarioEquipos[TileManager.instance.currentTurn].myCards;
@@ -100,7 +100,7 @@ public class CardManager : MonoBehaviour
         {
             c.DisableAction();
             c.gameObject.SetActive(true);
-            if (camaraCaster) camaraCaster.AddExceotion(c.myExceptions);
+            if (camaraCaster && c.myExceptions) camaraCaster.AddExceotion(c.myExceptions);
         }
         UpdateCards();
     }
@@ -169,14 +169,15 @@ public class CardManager : MonoBehaviour
     {
         if (RecursosPersistentes.instancia) if(RecursosPersistentes.instancia.diccionarioEquipos.ContainsKey(i))if (RecursosPersistentes.instancia.diccionarioEquipos[i].myCards.Where(slot => slot).Count() < RecursosPersistentes.instancia.mercados)
         {
-            Card asister = Instantiate(added);
-            asister.gameObject.transform.SetParent(this.transform);
+            Card asister = Instantiate(added, transform, false);
+            asister.myManager = this;
             asister.transform.localScale = new Vector3(1, 1, 1);
             RecursosPersistentes.instancia.diccionarioEquipos[i].myCards.Add(asister);
             PlaySound("SFX_Card");
 
-            if (camaraCaster) camaraCaster.AddExceotion(asister.myExceptions);
-            if (TileManager.instance.currentTurn != i) asister.gameObject.SetActive(false);
+            bool visible = TileManager.instance.currentTurn == i;
+            asister.gameObject.SetActive(visible);
+            if (visible && camaraCaster && asister.myExceptions) camaraCaster.AddExceotion(asister.myExceptions);
         }
         else
         {
@@ -201,20 +202,23 @@ public class CardManager : MonoBehaviour
 
     public void RemoveNull()
     {
-        myCards = myCards.Where(card => card != null).ToList();
+        myCards.RemoveAll(card => !card);
     }
 
     public void UpdateCards()
     {
+        if (TileManager.instance && RecursosPersistentes.instancia &&
+            RecursosPersistentes.instancia.diccionarioEquipos.TryGetValue(TileManager.instance.currentTurn, out var team))
+            myCards = team.myCards;
         if (CheckCards()) RemoveNull();
         for (int i = 0; i < myCards.Count ; i++)
         {
             if (myCards[i] != null)
             {
-                AnimateCard(i);
+                float slot = (float)i / Mathf.Max(1, RecursosPersistentes.instancia.mercados);
+                myCards[i].transform.position = Vector3.Lerp(top.position, down.position, slot);
             }
                 
-                //myCards[i].gameObject.transform.position = Vector3.Lerp(top.position, down.position, (float)((float)i / (float)RecursosPersistentes.instancia.mercados));
         }
         limit.text = $"{myCards.Count}/{RecursosPersistentes.instancia.mercados}";
         if (TileManager.instance != null)

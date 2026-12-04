@@ -18,6 +18,37 @@ public class CheckSkillSistem : MonoBehaviour
     public Button aceptButton;
     public Button dischardButon;
 
+    private Image backdrop;
+
+    private void OnEnable()
+    {
+        if (!backdrop)
+        {
+            var layer = new GameObject("Fondo de carta", typeof(RectTransform), typeof(Image));
+            layer.layer = gameObject.layer;
+            backdrop = layer.GetComponent<Image>();
+            backdrop.color = new Color(0f, 0f, 0f, 0.65f);
+            var rect = backdrop.rectTransform;
+            rect.SetParent(transform.parent, false);
+            rect.anchorMin = Vector2.zero;
+            rect.anchorMax = Vector2.one;
+            rect.offsetMin = rect.offsetMax = Vector2.zero;
+        }
+        backdrop.gameObject.SetActive(true);
+        backdrop.transform.SetAsLastSibling();
+        transform.SetAsLastSibling();
+    }
+
+    private void OnDisable()
+    {
+        if (backdrop) backdrop.gameObject.SetActive(false);
+    }
+
+    private void OnDestroy()
+    {
+        if (backdrop) Destroy(backdrop.gameObject);
+    }
+
     public void LoadData(Card card)
     {
         if (card != null)

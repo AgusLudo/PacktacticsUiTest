@@ -40,25 +40,10 @@ public class Card : MonoBehaviour
 
     public void Action()
     {
-        if (myManager == null) myManager = FindObjectOfType<CardManager>().GetComponent<CardManager>();
-        if (myManager != null) if(RecursosPersistentes.instancia.diccionarioEquipos.ContainsKey(TileManager.instance.currentTurn)) if(RecursosPersistentes.instancia.diccionarioEquipos[TileManager.instance.currentTurn].isPlayer) if(!myManager.isPlayingCard)
-        {
-                if (myImage.gameObject.activeSelf)
-                {
-                    ActivateCheck();
-                    /*if (myManager == null) myManager = FindObjectOfType<CardManager>().GetComponent<CardManager>();
-                    if (myManager != null) myManager.RemoveCard(this);*/
-                    TileManager.instance.canInteract = false;
-                }
-                else
-                {
-                    if (myManager == null) myManager = FindObjectOfType<CardManager>().GetComponent<CardManager>();
-                    if (myManager != null) myManager.ResetAnoters();
-                    //TileManager.instance.canInteract = false;
-                    ActiveAction();
-                }
-        }
-        
+        if (!myManager) myManager = GetComponentInParent<CardManager>();
+        if (!myManager || myManager.isPlayingCard || !TileManager.instance || !RecursosPersistentes.instancia) return;
+        if (!RecursosPersistentes.instancia.diccionarioEquipos.TryGetValue(TileManager.instance.currentTurn, out var team)) return;
+        if (team.isPlayer && team.myCards.Contains(this)) ActivateCheck();
     }
 
     public virtual void PlayAction(HexTyle hex)
