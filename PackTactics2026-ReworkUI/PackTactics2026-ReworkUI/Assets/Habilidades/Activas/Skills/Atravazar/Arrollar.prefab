@@ -61,9 +61,9 @@ MonoBehaviour:
   efectcMultiplier: 100
   descriptionGame:
   - lenguage: 0
-    description: "Mueve la unidad a una casilla libre por <color=#39DBEC><u>-cost- AP</u></color> más <color=#39DBEC><u>-acost- AP</u></color> por casilla de distancia. Causa <color=#FF6666>-unitDamage- DP</color> a los enemigos en el camino."
+    description: "Mueve la unidad a una casilla libre por <color=#39DBEC><b>-cost- AP</b></color> más <color=#39DBEC><b>-acost- AP</b></color> por casilla de distancia. Causa <color=#FF6666><b>-unitDamage- DP</b></color> a los enemigos en el camino."
   - lenguage: 1
-    description: "Move to a free tile for <color=#39DBEC><u>-cost- AP</u></color> plus <color=#39DBEC><u>-acost- AP</u></color> per tile of distance. Deal <color=#FF6666>-unitDamage- DP</color> to enemies in the path."
+    description: "Move to a free tile for <color=#39DBEC><b>-cost- AP</b></color> plus <color=#39DBEC><b>-acost- AP</b></color> per tile of distance. Deal <color=#FF6666><b>-unitDamage- DP</b></color> to enemies in the path."
   descriptionSelector:
   - lenguage: 0
     description: Se mueve a una casilla libre consumiendo <b><color=blue> -cost-
