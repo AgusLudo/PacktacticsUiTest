@@ -47,7 +47,7 @@ public class TileInfoDisplayer : MonoBehaviour
 
     public void ToggleEffects()
     {
-        if (!effectsPanel || visibleEffects == 0) return;
+        if (!effectsPanel) return;
         expanded = !expanded;
         RefreshPanel();
     }
@@ -55,8 +55,8 @@ public class TileInfoDisplayer : MonoBehaviour
     private void RefreshPanel()
     {
         if (!effectsPanel) return;
-        bool open = expanded && visibleEffects > 0;
-        arrow.gameObject.SetActive(visibleEffects > 0);
+        bool open = expanded;
+        if (description) description.gameObject.SetActive(visibleEffects == 0);
         arrow.sprite = open ? closeArrow : openArrow;
         int rows = Mathf.Clamp(visibleEffects, 1, 3);
         float height = 130 + (rows - 1) * 104;
