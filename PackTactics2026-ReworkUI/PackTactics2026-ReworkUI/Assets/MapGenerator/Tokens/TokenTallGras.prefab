@@ -171,7 +171,7 @@ MonoBehaviour:
   myHex: {fileID: 0}
   canMove: {fileID: 4679716273688778831}
   tileName: Pastos Altos
-  myIcon: {fileID: 21300000, guid: faca24a214349f9478795598faccc368, type: 3}
+  myIcon: {fileID: 21300000, guid: 4c91352004f8e0628466f016c9e63ac4, type: 3}
   myParticles: {fileID: 8009180577216999107}
   mySound: 
   particulaTriel: {fileID: 5881333280159469259, guid: c0a73e211c266904987521f258d7dec7, type: 3}

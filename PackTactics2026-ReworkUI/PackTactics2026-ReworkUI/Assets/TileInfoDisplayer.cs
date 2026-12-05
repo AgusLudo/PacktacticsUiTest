@@ -20,15 +20,67 @@ public class TileInfoDisplayer : MonoBehaviour
 
     public FillDescriptionsPull descriptions;
 
-    // Start is called before the first frame update
+    [SerializeField] private RectTransform effectsPanel;
+    [SerializeField] private Image arrow;
+    [SerializeField] private Sprite openArrow;
+    [SerializeField] private Sprite closeArrow;
+    [SerializeField] private Sprite blueBanner;
+    private bool expanded;
+    private int visibleEffects;
+
+    private void Awake()
+    {
+        if (!effectsPanel) return;
+        var root = (RectTransform)transform;
+        root.anchorMin = root.anchorMax = new Vector2(1, 0);
+        root.pivot = new Vector2(.5f, .5f);
+        root.sizeDelta = new Vector2(315, 130);
+        root.anchoredPosition = new Vector2(-168, 76);
+        var flagRect = (RectTransform)team.transform;
+        flagRect.anchorMin = flagRect.anchorMax = new Vector2(.5f, .5f);
+        flagRect.anchoredPosition = new Vector2(121, 41);
+        flagRect.sizeDelta = new Vector2(42, 60);
+        foreach (var graphic in team.GetComponentsInChildren<Graphic>(true))
+            graphic.raycastTarget = false;
+        RefreshPanel();
+    }
+
+    public void ToggleEffects()
+    {
+        if (!effectsPanel || visibleEffects == 0) return;
+        expanded = !expanded;
+        RefreshPanel();
+    }
+
+    private void RefreshPanel()
+    {
+        if (!effectsPanel) return;
+        bool open = expanded && visibleEffects > 0;
+        arrow.gameObject.SetActive(visibleEffects > 0);
+        arrow.sprite = open ? closeArrow : openArrow;
+        int rows = Mathf.Clamp(visibleEffects, 1, 3);
+        float height = 130 + (rows - 1) * 104;
+        effectsPanel.sizeDelta = new Vector2(389, height);
+        effectsPanel.anchoredPosition = new Vector2(-349, (height - 130) / 2);
+        var scroll = effectsPanel.GetComponentInChildren<ScrollRect>(true);
+        if (scroll) {
+            ((RectTransform)scroll.transform).sizeDelta = new Vector2(352, height - 26);
+            scroll.verticalNormalizedPosition = 1;
+        }
+        effectsPanel.gameObject.SetActive(open);
+    }
+
     public void GetCalled(HexTyle myHex)
     {
         if (myHex)
         {
             this.gameObject.SetActive(true);
             //description.LoadOptions(myHex.tile.GetMyDescription(), "") = myHex.tile.GetMyDescription();
-            descriptions.LoadPull(myHex.tile.GetMyDescription());
-            nombre.LoadOptions(myHex.tile.ReturnName(), "");
+            var effects = myHex.tile.GetMyDescription() ?? new Efects[0];
+            descriptions.LoadPull(effects);
+            visibleEffects = effects.Count(effect => effect.myEfects != null && effect.myEfects.Length > 0);
+            RefreshPanel();
+            nombre.LoadOptions(myHex.tile.ReturnName(), myHex.tile.tileName);
             //Debug.Log("Alert");
             imagen.sprite = myHex.tile.myIcon;
             if (myHex.ownewr == 0)
@@ -38,7 +90,9 @@ public class TileInfoDisplayer : MonoBehaviour
             else
             {
                 team.gameObject.SetActive(true);
-                team.UpdateFlag(RecursosPersistentes.instancia.coloresEquipos[myHex.ownewr].bandera, RecursosPersistentes.instancia.coloresEquipos[myHex.ownewr].factionIcon);
+                var owner = RecursosPersistentes.instancia.coloresEquipos[myHex.ownewr];
+                bool isBlue = owner.myColor.b > owner.myColor.r && owner.myColor.b > owner.myColor.g;
+                team.UpdateFlag(isBlue && blueBanner && owner.bandera ? blueBanner : owner.bandera, owner.factionIcon);
             }
 
             if (catchedAction) if(cardIcon)
@@ -80,6 +134,7 @@ public class TileInfoDisplayer : MonoBehaviour
         }
         else
         {
+            expanded = false;
             this.gameObject.SetActive(false);
         }
     }

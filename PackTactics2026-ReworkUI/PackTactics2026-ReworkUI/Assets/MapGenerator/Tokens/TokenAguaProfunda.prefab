@@ -176,7 +176,7 @@ MonoBehaviour:
   myHex: {fileID: 0}
   canMove: {fileID: 4679716273688778831}
   tileName: Profundidades
-  myIcon: {fileID: 21300000, guid: d1ca2756228a1aa40b887e92942afb8d, type: 3}
+  myIcon: {fileID: 21300000, guid: d671fdfbf0ccee95db0d3b89b463c7ef, type: 3}
   myParticles: {fileID: 3132610496620524272}
   mySound: 
   particulaTriel: {fileID: 5881333280159469259, guid: c0a73e211c266904987521f258d7dec7, type: 3}

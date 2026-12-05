@@ -203,7 +203,7 @@ MonoBehaviour:
   myHex: {fileID: 0}
   canMove: {fileID: 4679716273688778831}
   tileName: Hierba
-  myIcon: {fileID: 21300000, guid: b2cd4d309458e154a82d929c389ba4bc, type: 3}
+  myIcon: {fileID: 21300000, guid: faf23d9c8716236b32949309e0c8af7a, type: 3}
   myParticles: {fileID: 8063949119592216930}
   mySound: 
   particulaTriel: {fileID: 5881333280159469259, guid: c0a73e211c266904987521f258d7dec7, type: 3}
