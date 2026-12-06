@@ -25,45 +25,82 @@ public class DisplayTeamFeedBack : MonoBehaviour
     public LenguageTexts[] newTurnText;
 
 
-    public void UpdateTeam(int currentTeam)
+    [SerializeField] private Image frame;
+    [SerializeField] private Sprite plate;
+    [SerializeField] private Sprite inset;
+
+    private Image teamFill;
+    private GenelarTextTranslader heading;
+
+    private static void Center(RectTransform rect, float width, float height, float y)
     {
-        
-        
-        if (banderaEquipoActivo != null)
-        {
-            if (teamName)
-            {
-                Debug.Log("Changing Turn Name");
-                Debug.Log(RecursosPersistentes.instancia.equiposTraspaso[currentTeam - 1].nombreEquipo);
-                //Debug.Log("runing");
-                teamName.LoadOptions(ReplaceText(currentTeam), "turno nuevo equipo");
-                banderaEquipoActivo.UpdateFlag(cover, RecursosPersistentes.instancia.coloresEquipos[currentTeam].factionIcon);
-                    
-                this.gameObject.SetActive(true);
-                //PlaySound("SFX_SwapTurn");
-                StopAllCoroutines();
-                transform.position = beginingPosition.position;
-                if (this.gameObject.activeInHierarchy) myCoroutine =  StartCoroutine(AnimationCoorrutine(myAnimationSteps()));
-            }
-            
-        }
-        
-        
+        rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(.5f, .5f);
+        rect.sizeDelta = new Vector2(width, height);
+        rect.anchoredPosition = new Vector2(0, y);
     }
 
-    //Turno del equipo -team-
-
-    //-team- turn
-
-    public LenguageTexts[] ReplaceText(int currentTeam)
+    private Image AddLayer(string layerName, Transform parent, Sprite sprite, float width, float height, float y)
     {
-        LenguageTexts[] asister = new LenguageTexts[newTurnText.Length];
-        for (int i = 0; i < asister.Length; i++)
-        {
-            asister[i].lenguage = newTurnText[i].lenguage;
-            asister[i].description = newTurnText[i].description.Replace("-team-", $"{RecursosPersistentes.instancia.equiposTraspaso[currentTeam - 1].nombreEquipo}");
-        }
-        return asister;
+        var layer = new GameObject(layerName, typeof(RectTransform), typeof(Image)).GetComponent<Image>();
+        layer.transform.SetParent(parent, false);
+        layer.sprite = sprite;
+        layer.raycastTarget = false;
+        Center(layer.rectTransform, width, height, y);
+        return layer;
+    }
+
+    private void BuildPanel()
+    {
+        if (banderaEquipoActivo) banderaEquipoActivo.gameObject.SetActive(false);
+        frame.sprite = plate;
+        frame.type = Image.Type.Simple;
+        frame.preserveAspect = false;
+        frame.color = Color.white;
+        frame.raycastTarget = false;
+        Center(frame.rectTransform, 900, 166, -14);
+        teamFill = AddLayer("Team color", frame.transform, inset, 850, 136, 0);
+
+        var label = teamName.targetText;
+        Center(label.rectTransform, 720, 100, -20);
+        label.margin = Vector4.zero;
+        label.alignment = TextAlignmentOptions.Center;
+        label.enableAutoSizing = true;
+        label.fontSizeMin = 18;
+        label.fontSizeMax = 60;
+        label.enableWordWrapping = false;
+        label.overflowMode = TextOverflowModes.Ellipsis;
+        label.richText = false;
+        label.color = new Color32(255, 245, 214, 255);
+        label.raycastTarget = false;
+
+        var tab = AddLayer("Turn heading", transform, plate, 355, 62, 68);
+        var ivory = AddLayer("Ivory", tab.transform, inset, 335, 51, 0);
+        ivory.color = new Color32(255, 232, 177, 255);
+        var title = new GameObject("Title", typeof(RectTransform), typeof(TextMeshProUGUI)).GetComponent<TextMeshProUGUI>();
+        title.transform.SetParent(tab.transform, false);
+        Center(title.rectTransform, 280, 46, 0);
+        title.font = label.font;
+        title.fontSize = 27;
+        title.fontStyle = FontStyles.Bold;
+        title.alignment = TextAlignmentOptions.Center;
+        title.color = new Color32(60, 34, 14, 255);
+        title.raycastTarget = false;
+        heading = title.gameObject.AddComponent<GenelarTextTranslader>();
+        heading.targetText = title;
+    }
+
+    public void UpdateTeam(int currentTeam)
+    {
+        var data = RecursosPersistentes.instancia;
+        if (!teamFill) BuildPanel();
+        teamFill.color = data.coloresEquipos[currentTeam].myColor;
+        teamName.LoadOptions(null, data.equiposTraspaso[currentTeam - 1].nombreEquipo);
+        heading.LoadOptions(newTurnText, "NUEVO TURNO");
+        gameObject.SetActive(true);
+        StopAllCoroutines();
+        transform.position = beginingPosition.position;
+        if (gameObject.activeInHierarchy)
+            myCoroutine = StartCoroutine(AnimationCoorrutine(myAnimationSteps()));
     }
 
     public void PlaySound( string soundName)

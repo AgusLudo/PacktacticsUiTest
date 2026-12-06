@@ -281,6 +281,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   time: 0.5
+  frame: {fileID: 6961390062616096790}
+  plate: {fileID: 21300000, guid: ab03d898e0be4def81887393edaa64d0, type: 3}
+  inset: {fileID: 21300000, guid: ab03d898e0be4def81887393edaa64d1, type: 3}
   banderaEquipoActivo: {fileID: 3606871107237189099}
   teamName: {fileID: 3576117527697990963}
   steps: []
@@ -290,9 +293,9 @@ MonoBehaviour:
   cover: {fileID: 21300000, guid: f60898e17c1b1ba4da01eb8282ccd39d, type: 3}
   newTurnText:
   - lenguage: 0
-    description: Turno del equipo -team-
+    description: NUEVO TURNO
   - lenguage: 1
-    description: -team- turn
+    description: NEW TURN
 --- !u!1001 &2436573142024286176
 PrefabInstance:
   m_ObjectHideFlags: 0
