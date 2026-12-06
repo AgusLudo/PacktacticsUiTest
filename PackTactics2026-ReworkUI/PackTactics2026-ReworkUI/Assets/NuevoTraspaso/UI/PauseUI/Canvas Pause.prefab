@@ -2111,6 +2111,6 @@ MonoBehaviour:
   resume: {fileID: 8961386304014772097}
   menu: {fileID: 8961386303431043576}
   backdrop: {fileID: 8961386304250553936}
-  panelSprite: {fileID: 21300000, guid: 47cb73a97bd0fc6f3b034ac75b172647, type: 3}
+  panelSprite: {fileID: 21300000, guid: fe61c154c47243ed9e4d3cd583b57fc4, type: 3}
   primary: {fileID: 21300000, guid: ab03d898e0be4def81887393edaa64d2, type: 3}
   secondary: {fileID: 21300000, guid: 184312c4166d79a51f3162c8e3be2a1d, type: 3}
