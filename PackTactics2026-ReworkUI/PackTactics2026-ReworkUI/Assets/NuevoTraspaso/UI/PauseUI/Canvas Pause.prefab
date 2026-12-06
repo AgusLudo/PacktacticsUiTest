@@ -610,6 +610,7 @@ GameObject:
   - component: {fileID: 8961386303448155953}
   - component: {fileID: 8961386303448155955}
   - component: {fileID: 8961386303448155952}
+  - component: {fileID: 4123815540019823172}
   m_Layer: 5
   m_Name: Image
   m_TagString: Untagged
@@ -1375,7 +1376,7 @@ MonoBehaviour:
   defaultText: 
   options:
   - lenguage: 0
-    description: Menu
+    description: "Men\xFA"
   - lenguage: 1
     description: Menu
   targetText: {fileID: 8961386304389225496}
@@ -2092,3 +2093,24 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 6663139695656991804, guid: 2cd81af20a6e92b4484f593f44cc9ce3, type: 3}
   m_PrefabInstance: {fileID: 8961386304964710814}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &4123815540019823172
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8961386303448155966}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c8fb049ae2e44e086554510efcc45fd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  options: {fileID: 2316265406400605602}
+  panel: {fileID: 8526382796863854467}
+  title: {fileID: 3660570234915084652}
+  resume: {fileID: 8961386304014772097}
+  menu: {fileID: 8961386303431043576}
+  backdrop: {fileID: 8961386304250553936}
+  panelSprite: {fileID: 21300000, guid: 47cb73a97bd0fc6f3b034ac75b172647, type: 3}
+  primary: {fileID: 21300000, guid: ab03d898e0be4def81887393edaa64d2, type: 3}
+  secondary: {fileID: 21300000, guid: 184312c4166d79a51f3162c8e3be2a1d, type: 3}
