@@ -49,6 +49,7 @@ public class EventMesage : MonoBehaviour
     {
         Place((RectTransform)transform, 0, 0, 720, 900);
         GetComponent<Image>().enabled = false;
+        transform.localScale *= 0.9f;
         var shade = Layer("Shade", null, new Color(0, 0, 0, .62f));
         shade.raycastTarget = true;
         Place(shade.rectTransform, 0, 0, 8000, 8000);
