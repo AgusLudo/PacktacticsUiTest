@@ -46,7 +46,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   eventName: Crecimiento
   eventDescription: la vegetacion esta creciendo
-  eventIcon: {fileID: 21300000, guid: d517ce41fe3c97f45b5c398b275571e1, type: 3}
+  eventIcon: {fileID: 21300000, guid: ac3520f0821d4b74824e6caa541a3a01, type: 3}
   particle: {fileID: 0}
   eventNames:
   - lenguage: 0
@@ -55,7 +55,7 @@ MonoBehaviour:
     description: Growing
   eventDescritopns:
   - lenguage: 0
-    description: la vegetacion esta creciendo
+    description: La vegetación está creciendo.
   - lenguage: 1
     description: the plants grow stronger
   options:

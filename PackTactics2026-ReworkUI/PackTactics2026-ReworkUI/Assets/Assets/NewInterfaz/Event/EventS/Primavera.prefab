@@ -46,7 +46,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   eventName: Primavera
   eventDescription: el calor de la primavera apasigua esta tierra
-  eventIcon: {fileID: 21300000, guid: 84f9b570436d887478599a80e333ac67, type: 3}
+  eventIcon: {fileID: 21300000, guid: ac3520f0821d4b74824e6caa541a3a05, type: 3}
   particle: {fileID: 0}
   eventNames:
   - lenguage: 0
@@ -55,7 +55,7 @@ MonoBehaviour:
     description: Spring
   eventDescritopns:
   - lenguage: 0
-    description: el calor de la primavera apasigua esta tierra
+    description: El calor de la primavera apacigua esta tierra.
   - lenguage: 1
     description: ' the heat of spring calms this land'
   options:

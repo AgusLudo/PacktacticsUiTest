@@ -46,7 +46,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   eventName: Ragnarok
   eventDescription: Las tierras se congelan
-  eventIcon: {fileID: 21300000, guid: cb9804c01180e2b42a797e3550c0740a, type: 3}
+  eventIcon: {fileID: 21300000, guid: ac3520f0821d4b74824e6caa541a3a06, type: 3}
   particle: {fileID: -7551378297590401473, guid: a9d96dcfd6fde884b908ce1fa7f0859f, type: 3}
   eventNames:
   - lenguage: 0
@@ -55,7 +55,7 @@ MonoBehaviour:
     description: Ragnarok
   eventDescritopns:
   - lenguage: 0
-    description: Las tierras se congelan
+    description: Las tierras se congelan.
   - lenguage: 1
     description: ' The lands freeze'
   options:

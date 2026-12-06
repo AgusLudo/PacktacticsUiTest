@@ -46,7 +46,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   eventName: Lluvias
   eventDescription: una ligera lluvia se hace presente
-  eventIcon: {fileID: 21300000, guid: fbecc2b1ccbb8c74fac80e631ac25269, type: 3}
+  eventIcon: {fileID: 21300000, guid: ac3520f0821d4b74824e6caa541a3a03, type: 3}
   particle: {fileID: -7551378297590401473, guid: ee4df2d5d382da44cbcc27149655ca93, type: 3}
   eventNames:
   - lenguage: 0
@@ -55,7 +55,7 @@ MonoBehaviour:
     description: Rain
   eventDescritopns:
   - lenguage: 0
-    description: una ligera lluvia se hace presente
+    description: Una ligera lluvia se hace presente.
   - lenguage: 1
     description: a light rain is present
   options:

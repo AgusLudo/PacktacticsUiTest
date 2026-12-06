@@ -817,8 +817,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5bd6373c3cf9e5c4ab176eb893644cce, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  eventName: {fileID: 4509868412303346845}
-  eventDescription: {fileID: 1978711383069766498}
+  eventName: {fileID: 1978711383069766498}
+  eventDescription: {fileID: 4509868412303346845}
+  panel: {fileID: 21300000, guid: fe61c154c47243ed9e4d3cd583b57fc4, type: 3}
+  closeSprite: {fileID: 21300000, guid: 184312c4166d79a51f3162c8e3be2a1d, type: 3}
   eventImage:
   - {fileID: 4952129121723644924}
   - {fileID: 3594801250998594002}

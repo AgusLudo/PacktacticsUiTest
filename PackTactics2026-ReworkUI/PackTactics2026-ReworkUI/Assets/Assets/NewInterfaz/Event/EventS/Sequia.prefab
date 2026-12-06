@@ -46,16 +46,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   eventName: Sequia
   eventDescription: las sequias arrazan la tierra
-  eventIcon: {fileID: 21300000, guid: 01539b5206f7eb743b6cccb2c8d352aa, type: 3}
+  eventIcon: {fileID: 21300000, guid: ac3520f0821d4b74824e6caa541a3a07, type: 3}
   particle: {fileID: 0}
   eventNames:
   - lenguage: 0
-    description: Sequia
+    description: Sequía
   - lenguage: 1
     description: Drought
   eventDescritopns:
   - lenguage: 0
-    description: las sequias arrazan la tierra
+    description: Las sequías arrasan la tierra.
   - lenguage: 1
     description: droughts ravage the land
   options:

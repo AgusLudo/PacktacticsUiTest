@@ -46,16 +46,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   eventName: Inundacion
   eventDescription: Las mareas suben
-  eventIcon: {fileID: 21300000, guid: b69706477f78e57458801a9d09d917ef, type: 3}
+  eventIcon: {fileID: 21300000, guid: ac3520f0821d4b74824e6caa541a3a02, type: 3}
   particle: {fileID: -7551378297590401473, guid: ee4df2d5d382da44cbcc27149655ca93, type: 3}
   eventNames:
   - lenguage: 0
-    description: Inundacion
+    description: Inundación
   - lenguage: 1
     description: high tides
   eventDescritopns:
   - lenguage: 0
-    description: Las mareas suben
+    description: Las mareas suben.
   - lenguage: 1
     description: The tides rise
   options:

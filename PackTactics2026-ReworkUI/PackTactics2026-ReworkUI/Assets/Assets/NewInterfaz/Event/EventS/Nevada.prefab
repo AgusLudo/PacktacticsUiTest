@@ -46,16 +46,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   eventName: Nevada
   eventDescription: la temperatura esta bajando
-  eventIcon: {fileID: 21300000, guid: 4630e6d727a49c947aa24e789d7c911a, type: 3}
+  eventIcon: {fileID: 21300000, guid: ac3520f0821d4b74824e6caa541a3a04, type: 3}
   particle: {fileID: -7551378297590401473, guid: a9d96dcfd6fde884b908ce1fa7f0859f, type: 3}
   eventNames:
   - lenguage: 0
     description: Nevada
-  - lenguage: 0
+  - lenguage: 1
     description: white night
   eventDescritopns:
   - lenguage: 0
-    description: una ligera nevada enfria la zona
+    description: Una ligera nevada enfría la zona.
   - lenguage: 1
     description: a light snowfall cools the area
   options:
