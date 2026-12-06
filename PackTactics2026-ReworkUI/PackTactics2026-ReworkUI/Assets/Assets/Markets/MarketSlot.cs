@@ -7,6 +7,7 @@ using System.Linq;
 
 public class MarketSlot : MonoBehaviour
 {
+    public System.Action RefreshOffer;
     public CurrentCard card;
     public TextMeshProUGUI cardNameSlot;
     public Button button;
@@ -31,11 +32,11 @@ public class MarketSlot : MonoBehaviour
         enable = true;
         card = newCard;
         cardNameSlot.text = newCard.card.cardName;
-        UpdateButtons();
         buttonText.text = $"{newCard.price}";
         icon.sprite = newCard.cardSprite;
         soldMesage.SetActive(!enable);
         background.color = rarity;
+        UpdateButtons();
     }
 
 
@@ -107,6 +108,7 @@ public class MarketSlot : MonoBehaviour
                 }
             }
         button.interactable = BuyedCard();
+        RefreshOffer?.Invoke();
     }
 
     public void CoinDanger(){

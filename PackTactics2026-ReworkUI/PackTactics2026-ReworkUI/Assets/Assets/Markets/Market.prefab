@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6114583842511359683}
   - component: {fileID: 5298145475157307620}
   - component: {fileID: 2999826272219711608}
+  - component: {fileID: 7012234055612301089}
   m_Layer: 5
   m_Name: Market
   m_TagString: Untagged
@@ -814,3 +815,21 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 323513110060798654, guid: d6a9cb2f721e14b419f5e53bd3c2c85d, type: 3}
   m_PrefabInstance: {fileID: 8672628238972192862}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &7012234055612301089
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2753063889300518676}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a4015abdf11a41959f04bc54a0162e89, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  panel: {fileID: 21300000, guid: fab396db0c8144c7832912c5418ac000, type: 3}
+  coins: {fileID: 21300000, guid: fab396db0c8144c7832912c5418ac002, type: 3}
+  die: {fileID: 21300000, guid: fab396db0c8144c7832912c5418ac004, type: 3}
+  primary: {fileID: 21300000, guid: ab03d898e0be4def81887393edaa64d2, type: 3}
+  secondary: {fileID: 21300000, guid: 184312c4166d79a51f3162c8e3be2a1d, type: 3}
+  close: {fileID: 306911040289774956}
