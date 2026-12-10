@@ -79,6 +79,10 @@ public class FillSlidersBeginingTeam : MonoBehaviour
 
     void Start()
     {
+        for (int i = 0; i < SeeUnits.Length; i++)
+        {
+            if (SeeUnits[i]) SeeUnits[i].ArrangeTeamSlot(i, SeeUnits.Length);
+        }
         data.Call();
 
         //LoadUnitsMenueBegine(0);
