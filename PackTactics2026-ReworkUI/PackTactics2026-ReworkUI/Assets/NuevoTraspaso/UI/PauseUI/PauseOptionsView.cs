@@ -53,7 +53,7 @@ public class PauseOptionsView : MonoBehaviour
         text.raycastTarget = false;
     }
 
-    TextMeshProUGUI Label(string name, float x, float y, float width, TextAlignmentOptions alignment)
+    static TextMeshProUGUI Label(RectTransform options, string name, float x, float y, float width, TextAlignmentOptions alignment)
     {
         var label = new GameObject(name, typeof(RectTransform), typeof(TextMeshProUGUI))
             .GetComponent<TextMeshProUGUI>();
@@ -63,14 +63,15 @@ public class PauseOptionsView : MonoBehaviour
         return label;
     }
 
-    void AudioRow(string sliderName, string labelName, float y)
+    static void AudioRow(RectTransform options, string sliderName, string labelName, float y)
     {
         var label = options.Find(labelName).GetComponent<TextMeshProUGUI>();
         Place(label.rectTransform, -65, y, 450, 52);
         Style(label, 34, TextAlignmentOptions.MidlineLeft);
         var slider = options.Find(sliderName).GetComponent<Slider>();
         Place((RectTransform)slider.transform, 0, y - 43, 580, 42);
-        slider.gameObject.AddComponent<Image>().color = Color.clear;
+        if (!slider.GetComponent<Image>())
+            slider.gameObject.AddComponent<Image>().color = Color.clear;
         var track = slider.transform.Find("Background").GetComponent<Image>();
         Place(track.rectTransform, 0, 0, 580, 6);
         Paint(track, null, new Color32(48, 83, 70, 255));
@@ -85,7 +86,7 @@ public class PauseOptionsView : MonoBehaviour
         handle.anchoredPosition = Vector2.zero;
         Paint(handle.GetComponent<Image>(), Resources.GetBuiltinResource<Sprite>("UI/Skin/Knob.psd"), Ivory);
 
-        var value = Label(sliderName + " percentage", 230, y, 120, TextAlignmentOptions.MidlineRight);
+        var value = Label(options, sliderName + " percentage", 230, y, 120, TextAlignmentOptions.MidlineRight);
         void Refresh(float volume) => value.text = Mathf.RoundToInt(volume * 100) + "%";
         slider.onValueChanged.AddListener(Refresh);
         Refresh(slider.value);
@@ -114,12 +115,42 @@ public class PauseOptionsView : MonoBehaviour
         Place(options, 0, 0, 580, 500);
         options.GetComponent<Image>().enabled = false;
         options.Find("Image (1)").gameObject.SetActive(false);
-        AudioRow("Slider (Master)", "Text (TMP)", 210);
-        AudioRow("Slider (SFX)", "Text (TMP) (1)", 93);
-        AudioRow("Slider (Music)", "Text (TMP) (2)", -24);
+        StyleControls(options, title);
+    }
+
+    public static void StyleMainMenu(RectTransform options)
+    {
+        // The menu scene adds its localized heading to the shared audio prefab.
+        var heading = System.Array.Find(options.GetComponentsInChildren<GenelarTextTranslader>(true),
+            label => label.targetText && label.defaultText == "Opciones");
+        if (!heading) return;
+
+        Place(options, 170, 40, 760, 660);
+        var border = options.GetComponent<Image>();
+        border.enabled = true;
+        Paint(border, null, new Color32(218, 165, 71, 255));
+        var background = options.Find("Image (1)").GetComponent<Image>();
+        background.gameObject.SetActive(true);
+        background.enabled = true;
+        Place(background.rectTransform, 0, 0, 756, 656);
+        background.transform.SetAsFirstSibling();
+        Paint(background, null, Forest);
+
+        var headingText = heading.targetText;
+        Place(headingText.rectTransform, 0, 255, 640, 84);
+        Style(headingText, 62, TextAlignmentOptions.Center);
+        headingText.fontStyle = FontStyles.Bold;
+        StyleControls(options, headingText.rectTransform, -65);
+    }
+
+    static void StyleControls(RectTransform options, RectTransform title, float offset = 0)
+    {
+        AudioRow(options, "Slider (Master)", "Text (TMP)", 210 + offset);
+        AudioRow(options, "Slider (SFX)", "Text (TMP) (1)", 93 + offset);
+        AudioRow(options, "Slider (Music)", "Text (TMP) (2)", -24 + offset);
 
         var dropdown = options.GetComponentInChildren<TMP_Dropdown>(true);
-        Place((RectTransform)dropdown.transform, 164, -163, 252, 60);
+        Place((RectTransform)dropdown.transform, 164, -163 + offset, 252, 60);
         Paint(dropdown.GetComponent<Image>(), null, Color.clear);
         Style(dropdown.captionText, 34, TextAlignmentOptions.MidlineRight);
         Place(dropdown.captionText.rectTransform, -20, 0, 212, 54);
@@ -129,7 +160,7 @@ public class PauseOptionsView : MonoBehaviour
         Paint(dropdown.template.GetComponent<Image>(), null, Forest);
         Style(dropdown.itemText, 22, TextAlignmentOptions.MidlineLeft);
         dropdown.template.GetComponentInChildren<Toggle>(true).targetGraphic.color = Forest;
-        var language = Label("Language", -170, -163, 240, TextAlignmentOptions.MidlineLeft);
+        var language = Label(options, "Language", -170, -163 + offset, 240, TextAlignmentOptions.MidlineLeft);
         var translator = language.gameObject.AddComponent<GenelarTextTranslader>();
         translator.targetText = language;
         var translations = (LenguageTexts[])title.GetComponent<GenelarTextTranslader>().options.Clone();

@@ -24,7 +24,7 @@ public class TileInfoDisplayer : MonoBehaviour
     [SerializeField] private Image arrow;
     [SerializeField] private Sprite openArrow;
     [SerializeField] private Sprite closeArrow;
-    [SerializeField] private Sprite blueBanner;
+    [SerializeField] private Sprite banner, cloth;
     private bool expanded;
     private int visibleEffects;
 
@@ -91,8 +91,7 @@ public class TileInfoDisplayer : MonoBehaviour
             {
                 team.gameObject.SetActive(true);
                 var owner = RecursosPersistentes.instancia.coloresEquipos[myHex.ownewr];
-                bool isBlue = owner.myColor.b > owner.myColor.r && owner.myColor.b > owner.myColor.g;
-                team.UpdateFlag(isBlue && blueBanner && owner.bandera ? blueBanner : owner.bandera, owner.factionIcon);
+                FlagManager.DrawBanner(team, banner, cloth, owner.myColor, null);
             }
 
             if (catchedAction) if(cardIcon)

@@ -1467,7 +1467,8 @@ MonoBehaviour:
   arrow: {fileID: 2036157033980930675}
   openArrow: {fileID: 21300000, guid: e08859b0b2c95af0ed0a681b06865f10, type: 3}
   closeArrow: {fileID: 21300000, guid: 87d762de1eee86ea43dc7507e594f1ab, type: 3}
-  blueBanner: {fileID: 21300000, guid: 415d45da9fe98e2ce4edc07c2f1c7761, type: 3}
+  banner: {fileID: 21300000, guid: ab03d898e0be4def81887393edaa64d3, type: 3}
+  cloth: {fileID: 21300000, guid: ab03d898e0be4def81887393edaa64d4, type: 3}
 --- !u!1 &6466387608547368770
 GameObject:
   m_ObjectHideFlags: 0

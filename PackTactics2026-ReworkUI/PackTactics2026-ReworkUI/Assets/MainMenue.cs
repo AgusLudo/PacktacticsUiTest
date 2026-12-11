@@ -80,6 +80,8 @@ public class MainMenue : MonoBehaviour
 
         foreach (GameObject i in listaCambastica)
         {
+            if (i.transform.Find("Slider (Master)"))
+                PauseOptionsView.StyleMainMenu((RectTransform)i.transform);
             i.SetActive(false);
         }
 
