@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.EventSystems;
 using TMPro;
 
 public class FillSlidersBeginingTeam : MonoBehaviour
@@ -52,6 +53,7 @@ public class FillSlidersBeginingTeam : MonoBehaviour
     }
     public void FillUnitsMenue()
     {
+        unitChoseList.Clear();
         ClearWindows(containerUnits);
         if (containerUnits && sliderUnits && unitPrefab) foreach (TiposFichas f in begineUnits)
             {
@@ -66,7 +68,7 @@ public class FillSlidersBeginingTeam : MonoBehaviour
                                 if (RecursosPersistentes.instancia.playerGeneralResourses.GetUnitCheck(i))
                                 {
                                     ShowUnitDataMenue asist = Instantiate(unitPrefab, containerUnits);
-                                    asist.transform.SetParent(containerUnits);
+                                    asist.ArrangeTeamSlot(0, 1);
                                     asist.LoadUnit(-1, f, this);
                                     unitChoseList.Add(asist);
                                 }
@@ -87,6 +89,7 @@ public class FillSlidersBeginingTeam : MonoBehaviour
 
         //LoadUnitsMenueBegine(0);
         
+        ConfigureUnitPicker();
         FillUnitsMenue();
         if (spritePrefab && sliderIcons && containerIcons) foreach (Sprite f in begineSprites)
             {
@@ -172,21 +175,144 @@ public class FillSlidersBeginingTeam : MonoBehaviour
     }
 
 
-    // Update is called once per frame
+    private int editingSlot = -1;
+    private int editingTeam;
+    private RectTransform formation;
+    private Vector2 restingPosition;
+    private int restingOrder;
+    private TMP_Text pickerTitle;
+    private TMP_Text preview;
+    private ShowUnitDataMenue previewUnit;
+    private ScrollRect unitScroll;
+    private Outline selectionOutline;
+
+    private static void Position(RectTransform rect, float x, float y, float width, float height)
+    {
+        rect.anchorMin = rect.anchorMax = rect.pivot = Vector2.one * 0.5f;
+        rect.anchoredPosition = new Vector2(x, y);
+        rect.sizeDelta = new Vector2(width, height);
+    }
+
+    private TMP_Text PickerLabel(string label, float x, float y, float width, float size)
+    {
+        var obj = new GameObject(label, typeof(RectTransform), typeof(TextMeshProUGUI));
+        obj.transform.SetParent(sliderUnits.transform, false);
+        var text = obj.GetComponent<TextMeshProUGUI>();
+        Position(text.rectTransform, x, y, width, 52);
+        PackTypography.ApplyFont(text);
+        text.fontSize = size;
+        text.color = new Color32(255, 236, 201, 255);
+        text.alignment = TextAlignmentOptions.MidlineLeft;
+        text.raycastTarget = false;
+        text.text = "";
+        return text;
+    }
+
+    private void ConfigureUnitPicker()
+    {
+        unitScroll = sliderUnits.GetComponent<ScrollRect>();
+        var panel = (RectTransform)sliderUnits.transform;
+        Position(panel, 0, -90, 1094, 524);
+        var surface = sliderUnits.GetComponent<Image>();
+        surface.sprite = null;
+        surface.color = new Color32(3, 28, 23, 255);
+        surface.raycastTarget = true;
+        foreach (Transform child in panel)
+            if (child != unitScroll.viewport) child.gameObject.SetActive(false);
+
+        Position(unitScroll.viewport, 0, -75, 1020, 194);
+        unitScroll.horizontal = false;
+        unitScroll.vertical = true;
+        unitScroll.scrollSensitivity = 42;
+        unitScroll.movementType = ScrollRect.MovementType.Clamped;
+        var grid = containerUnits.GetComponent<GridLayoutGroup>();
+        grid.constraint = GridLayoutGroup.Constraint.FixedColumnCount;
+        grid.constraintCount = 5;
+        grid.cellSize = new Vector2(188, 180);
+        grid.spacing = new Vector2(14, 12);
+        grid.childAlignment = TextAnchor.UpperCenter;
+        grid.startAxis = GridLayoutGroup.Axis.Horizontal;
+        var content = (RectTransform)containerUnits;
+        content.anchorMin = new Vector2(0, 1);
+        content.anchorMax = Vector2.one;
+        content.pivot = new Vector2(0.5f, 1);
+        content.anchoredPosition = Vector2.zero;
+        content.sizeDelta = Vector2.zero;
+        containerUnits.GetComponent<ContentSizeFitter>().verticalFit = ContentSizeFitter.FitMode.PreferredSize;
+
+        pickerTitle = PickerLabel("Replacement", -35, 50, 930, 32);
+        preview = PickerLabel("Unit statistics", 0, -209, 1000, 24);
+        var close = PickerLabel("Close picker", 480, 50, 58, 36);
+        close.text = "×";
+        close.alignment = TextAlignmentOptions.Center;
+        close.raycastTarget = true;
+        var closeButton = close.gameObject.AddComponent<Button>();
+        closeButton.targetGraphic = close;
+        closeButton.onClick.AddListener(CloseAll);
+    }
+
     public void ChosedSlotUnit(int i)
     {
-        if (sliderUnits)
+        if (i < 0 || i >= SeeUnits.Length || !SeeUnits[i] || !SeeUnits[i].SavedUnit) return;
+        CloseAll();
+        editingSlot = i;
+        editingTeam = data.IntChosen;
+        formation = (RectTransform)SeeUnits[i].transform.parent;
+        restingPosition = formation.anchoredPosition;
+        restingOrder = formation.GetSiblingIndex();
+        sliderUnits.SetActive(true);
+        sliderUnits.transform.SetAsLastSibling();
+        formation.SetAsLastSibling();
+        formation.anchoredPosition = new Vector2(restingPosition.x, 76);
+        selectionOutline = SeeUnits[i].icon.GetComponent<Outline>();
+        if (!selectionOutline) selectionOutline = SeeUnits[i].icon.gameObject.AddComponent<Outline>();
+        selectionOutline.effectColor = new Color32(255, 199, 80, 255);
+        selectionOutline.effectDistance = new Vector2(2, -2);
+        selectionOutline.enabled = true;
+        string prefix = (int)RecursosPersistentes.instancia.myLenguage == 0 ? "Reemplazar a " : "Replace ";
+        pickerTitle.text = prefix + SeeUnits[i].race.targetText.text;
+        foreach (var unit in unitChoseList) if (unit) unit.UpdateID(i);
+        Canvas.ForceUpdateCanvases();
+        unitScroll.verticalNormalizedPosition = 1;
+        SetPreview(SeeUnits[i]);
+    }
+
+    private void SetPreview(ShowUnitDataMenue unit)
+    {
+        if (previewUnit == unit) return;
+        if (previewUnit) previewUnit.icon.color = Color.white;
+        previewUnit = unit;
+        if (unit != SeeUnits[editingSlot]) unit.icon.color = new Color32(206, 255, 224, 255);
+        var stats = unit.SavedUnit.estadisticaslvl0;
+        string healing = (int)RecursosPersistentes.instancia.myLenguage == 0 ? "Curación" : "Healing";
+        preview.text = $"{unit.race.targetText.text}     HP {stats.HPbase}     <color=#48D7EF>AP {stats.puntosDeAccion}</color>     <color=#F47871>DP {stats.fuerzaBasica}</color>     {healing} {stats.magiaBasica}";
+    }
+
+    private void Update()
+    {
+        if (editingSlot < 0) return;
+        if (Input.GetKeyDown(KeyCode.Escape)) { CloseAll(); return; }
+        var camera = unitScroll.GetComponentInParent<Canvas>().worldCamera;
+        var pointer = Input.mousePosition;
+        var candidate = SeeUnits[editingSlot];
+        var selected = EventSystem.current ? EventSystem.current.currentSelectedGameObject : null;
+        bool inside = RectTransformUtility.RectangleContainsScreenPoint(unitScroll.viewport, pointer, camera);
+        foreach (var unit in unitChoseList)
         {
-            CloseAll();
-            sliderUnits.SetActive(true);
-            if (SeeUnits[i]) if (SeeUnits[i].show) SeeUnits[i].show.gameObject.SetActive(true);
-            
-            foreach (ShowUnitDataMenue unit in unitChoseList)
+            if (!unit || !unit.SavedUnit) continue;
+            if (inside && RectTransformUtility.RectangleContainsScreenPoint((RectTransform)unit.transform, pointer, camera))
             {
-                if (unit) unit.UpdateID(i);
+                candidate = unit;
+                break;
             }
+            if (selected && selected.transform.IsChildOf(unit.transform)) candidate = unit;
         }
-        
+        SetPreview(candidate);
+    }
+
+    private void OnDisable()
+    {
+        if (editingSlot >= 0) CloseAll();
     }
 
     public void ChosedSlotColor()
@@ -221,10 +347,10 @@ public class FillSlidersBeginingTeam : MonoBehaviour
 
     public void ChoseUnitForSlot(int slotm, TiposFichas newUnit)
     {
-        if (slotm >= 0 && slotm < SeeUnits.Length)if(SeeUnits[slotm])
+        if (editingSlot < 0 || slotm != editingSlot || editingTeam != data.IntChosen || !newUnit) return;
         SeeUnits[slotm].LoadUnit(slotm, newUnit, this);
         data.UpdateUnit(slotm, data.IntChosen, newUnit);
-        //data.teams[data.IntChosen].currentUnits[slotm] = newUnit;
+        CloseAll();
     }
 
     public void ChoseColorForSlot(Colorin newColor)
@@ -249,6 +375,15 @@ public class FillSlidersBeginingTeam : MonoBehaviour
     }
     public void CloseAll()
     {
+        if (editingSlot >= 0)
+        {
+            formation.anchoredPosition = restingPosition;
+            formation.SetSiblingIndex(restingOrder);
+            selectionOutline.enabled = false;
+            if (previewUnit) previewUnit.icon.color = Color.white;
+            previewUnit = null;
+            editingSlot = -1;
+        }
         if (sliderUnits) sliderUnits.SetActive(false);
         if (sliderIcons) sliderIcons.SetActive(false);
         if (sliderColors) sliderColors.SetActive(false);
