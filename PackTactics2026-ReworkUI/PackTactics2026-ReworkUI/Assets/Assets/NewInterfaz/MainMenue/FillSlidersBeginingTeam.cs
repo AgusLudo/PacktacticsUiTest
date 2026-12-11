@@ -13,6 +13,7 @@ public class FillSlidersBeginingTeam : MonoBehaviour
     public GameObject sliderUnits;
     public ShowUnitDataMenue unitPrefab;
 
+    [SerializeField] private Sprite energyGlyph;
     public Sprite[] begineSprites;
     public List<ShowSpritesMenue> spritetChoseList = new List<ShowSpritesMenue>();
     public Transform containerIcons;
@@ -89,6 +90,13 @@ public class FillSlidersBeginingTeam : MonoBehaviour
 
         //LoadUnitsMenueBegine(0);
         
+        names.textComponent.color = new Color32(255, 239, 209, 255);
+        names.customCaretColor = true;
+        names.caretColor = names.textComponent.color;
+        names.selectionColor = new Color(0.2f, 0.75f, 0.65f, 0.48f);
+        ConfigureChoicePanel(sliderColors, "Color", "Color");
+        ConfigureChoicePanel(sliderIcons, "Emblema", "Emblem");
+        ConfigureChoicePanel(sliderFaction, "Facción", "Faction");
         ConfigureUnitPicker();
         FillUnitsMenue();
         if (spritePrefab && sliderIcons && containerIcons) foreach (Sprite f in begineSprites)
@@ -193,10 +201,10 @@ public class FillSlidersBeginingTeam : MonoBehaviour
         rect.sizeDelta = new Vector2(width, height);
     }
 
-    private TMP_Text PickerLabel(string label, float x, float y, float width, float size)
+    private TMP_Text PickerLabel(string label, float x, float y, float width, float size, Transform parent = null)
     {
         var obj = new GameObject(label, typeof(RectTransform), typeof(TextMeshProUGUI));
-        obj.transform.SetParent(sliderUnits.transform, false);
+        obj.transform.SetParent(parent ? parent : sliderUnits.transform, false);
         var text = obj.GetComponent<TextMeshProUGUI>();
         Position(text.rectTransform, x, y, width, 52);
         PackTypography.ApplyFont(text);
@@ -217,17 +225,62 @@ public class FillSlidersBeginingTeam : MonoBehaviour
         {
             var original = sibling.GetComponent<Image>();
             if (!original || !original.sprite) continue;
-            var obj = new GameObject(source.name + " icon", typeof(RectTransform), typeof(Image));
-            obj.transform.SetParent(sliderUnits.transform, false);
-            var icon = obj.GetComponent<Image>();
-            icon.sprite = original.sprite;
-            icon.color = original.color;
-            icon.preserveAspect = true;
-            icon.raycastTarget = false;
-            Position(icon.rectTransform, x, -215, 27, 27);
+            PlaceStatIcon(original.sprite, original.color, x);
             break;
         }
         return PickerLabel("Stat value", x + 63, -215, 88, 23);
+    }
+
+    private void PlaceStatIcon(Sprite sprite, Color tint, float x)
+    {
+        var obj = new GameObject(sprite.name, typeof(RectTransform), typeof(Image));
+        obj.transform.SetParent(sliderUnits.transform, false);
+        var icon = obj.GetComponent<Image>();
+        icon.sprite = sprite;
+        icon.color = tint;
+        icon.preserveAspect = true;
+        icon.raycastTarget = false;
+        Position(icon.rectTransform, x, -215, 27, 27);
+    }
+
+    private void ConfigureChoicePanel(GameObject picker, string spanish, string english)
+    {
+        var scroll = picker.GetComponent<ScrollRect>();
+        var panel = (RectTransform)picker.transform;
+        Position(panel, 0, -230, 1040, 222);
+        foreach (Transform child in panel)
+            if (child != scroll.viewport) child.gameObject.SetActive(false);
+
+        var border = picker.GetComponent<Image>();
+        border.enabled = true;
+        border.sprite = null;
+        border.color = new Color32(177, 139, 70, 255);
+        var fill = new GameObject("Panel", typeof(RectTransform), typeof(Image)).GetComponent<Image>();
+        fill.transform.SetParent(panel, false);
+        fill.transform.SetAsFirstSibling();
+        Position(fill.rectTransform, 0, 0, 1036, 218);
+        fill.color = new Color32(4, 36, 31, 255);
+        fill.raycastTarget = false;
+
+        Position(scroll.viewport, 0, -20, 980, 145);
+        var grid = scroll.content.GetComponent<GridLayoutGroup>();
+        grid.constraint = GridLayoutGroup.Constraint.FixedColumnCount;
+        grid.constraintCount = 12;
+        grid.cellSize = new Vector2(64, 64);
+        grid.spacing = new Vector2(14, 10);
+        grid.childAlignment = TextAnchor.UpperLeft;
+        scroll.horizontal = false;
+        scroll.vertical = true;
+        scroll.scrollSensitivity = 42;
+        var title = PickerLabel("Choices", -40, 77, 900, 28, panel);
+        title.text = (int)RecursosPersistentes.instancia.myLenguage == 0 ? spanish : english;
+        var close = PickerLabel("Close", 478, 77, 52, 32, panel);
+        close.text = "×";
+        close.alignment = TextAlignmentOptions.Center;
+        close.raycastTarget = true;
+        var button = close.gameObject.AddComponent<Button>();
+        button.targetGraphic = close;
+        button.onClick.AddListener(CloseAll);
     }
 
     private void UpdateScrollHint(Vector2 position)
@@ -272,7 +325,8 @@ public class FillSlidersBeginingTeam : MonoBehaviour
         pickerTitle = PickerLabel("Replacement", -35, 50, 930, 32);
         preview = PickerLabel("Unit name", -407, -215, 186, 24);
         healthValue = StatValue(unitPrefab.life, -290);
-        actionValue = PickerLabel("Action points", -133, -215, 110, 23);
+        PlaceStatIcon(energyGlyph, Color.white, -168);
+        actionValue = PickerLabel("Action points", -105, -215, 88, 23);
         damageValue = StatValue(unitPrefab.damage, -40);
         healingValue = StatValue(unitPrefab.heal, 95);
         moreUnits = PickerLabel("More units", 364, -215, 258, 21);
@@ -324,7 +378,7 @@ public class FillSlidersBeginingTeam : MonoBehaviour
         var stats = unit.SavedUnit.estadisticaslvl0;
         preview.text = unit.race.targetText.text;
         healthValue.text = stats.HPbase.ToString();
-        actionValue.text = $"<color=#48D7EF>AP {stats.puntosDeAccion}</color>";
+        actionValue.text = $"<color=#48D7EF>{stats.puntosDeAccion}</color>";
         damageValue.text = $"<color=#F47871>{stats.fuerzaBasica}</color>";
         healingValue.text = stats.magiaBasica.ToString();
     }
@@ -361,6 +415,7 @@ public class FillSlidersBeginingTeam : MonoBehaviour
         if (sliderColors)
         {
             CloseAll();
+            sliderColors.transform.SetAsLastSibling();
             sliderColors.SetActive(true);
         }
 
@@ -371,6 +426,7 @@ public class FillSlidersBeginingTeam : MonoBehaviour
         if (sliderIcons)
         {
             CloseAll();
+            sliderIcons.transform.SetAsLastSibling();
             sliderIcons.SetActive(true);
         }
 
@@ -378,9 +434,10 @@ public class FillSlidersBeginingTeam : MonoBehaviour
 
     public void ChosedSlotFaction()
     {
-        if (sliderIcons)
+        if (sliderFaction)
         {
             CloseAll();
+            sliderFaction.transform.SetAsLastSibling();
             sliderFaction.SetActive(true);
         }
 
@@ -396,6 +453,7 @@ public class FillSlidersBeginingTeam : MonoBehaviour
 
     public void ChoseColorForSlot(Colorin newColor)
     {
+        if (sliderColors.activeSelf) sliderColors.SetActive(false);
         flagSpectacle.UpdateColor(newColor);
         data.CheckAnothersColors(data.IntChosen, newColor);
         
@@ -403,6 +461,7 @@ public class FillSlidersBeginingTeam : MonoBehaviour
 
     public void ChoseSpriteForSlot(Sprite newSprite)
     {
+        if (sliderIcons.activeSelf) sliderIcons.SetActive(false);
         flagSpectacle.UpdateIcon(newSprite);
         data.teams[data.IntChosen].myColor.factionIcon = newSprite;
     }
@@ -410,6 +469,7 @@ public class FillSlidersBeginingTeam : MonoBehaviour
 
     public void ChoseFactionForSlot(Kingdoms newKingdom)
     {
+        if (sliderFaction.activeSelf) sliderFaction.SetActive(false);
         data.teams[data.IntChosen].myKingdom = newKingdom;
 
         if(newKingdom) butonFaction.sprite = newKingdom.factionIcon;
