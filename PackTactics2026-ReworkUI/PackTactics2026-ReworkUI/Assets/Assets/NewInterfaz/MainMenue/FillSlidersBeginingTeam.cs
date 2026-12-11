@@ -208,12 +208,41 @@ public class FillSlidersBeginingTeam : MonoBehaviour
         return text;
     }
 
+    private TMP_Text healthValue, damageValue, healingValue, actionValue, moreUnits;
+
+    private TMP_Text StatValue(TextMeshProUGUI source, float x)
+    {
+        // The icon and number are siblings in the existing UnitDataDisplay prefab.
+        foreach (Transform sibling in source.transform.parent)
+        {
+            var original = sibling.GetComponent<Image>();
+            if (!original || !original.sprite) continue;
+            var obj = new GameObject(source.name + " icon", typeof(RectTransform), typeof(Image));
+            obj.transform.SetParent(sliderUnits.transform, false);
+            var icon = obj.GetComponent<Image>();
+            icon.sprite = original.sprite;
+            icon.color = original.color;
+            icon.preserveAspect = true;
+            icon.raycastTarget = false;
+            Position(icon.rectTransform, x, -215, 27, 27);
+            break;
+        }
+        return PickerLabel("Stat value", x + 63, -215, 88, 23);
+    }
+
+    private void UpdateScrollHint(Vector2 position)
+    {
+        moreUnits.enabled = unitScroll.content.rect.height > unitScroll.viewport.rect.height + 1
+            && position.y > 0.005f;
+    }
+
     private void ConfigureUnitPicker()
     {
         unitScroll = sliderUnits.GetComponent<ScrollRect>();
         var panel = (RectTransform)sliderUnits.transform;
         Position(panel, 0, -90, 1094, 524);
         var surface = sliderUnits.GetComponent<Image>();
+        surface.enabled = true;
         surface.sprite = null;
         surface.color = new Color32(3, 28, 23, 255);
         surface.raycastTarget = true;
@@ -241,7 +270,14 @@ public class FillSlidersBeginingTeam : MonoBehaviour
         containerUnits.GetComponent<ContentSizeFitter>().verticalFit = ContentSizeFitter.FitMode.PreferredSize;
 
         pickerTitle = PickerLabel("Replacement", -35, 50, 930, 32);
-        preview = PickerLabel("Unit statistics", 0, -209, 1000, 24);
+        preview = PickerLabel("Unit name", -407, -215, 186, 24);
+        healthValue = StatValue(unitPrefab.life, -290);
+        actionValue = PickerLabel("Action points", -133, -215, 110, 23);
+        damageValue = StatValue(unitPrefab.damage, -40);
+        healingValue = StatValue(unitPrefab.heal, 95);
+        moreUnits = PickerLabel("More units", 364, -215, 258, 21);
+        moreUnits.alignment = TextAlignmentOptions.MidlineRight;
+        unitScroll.onValueChanged.AddListener(UpdateScrollHint);
         var close = PickerLabel("Close picker", 480, 50, 58, 36);
         close.text = "×";
         close.alignment = TextAlignmentOptions.Center;
@@ -274,6 +310,8 @@ public class FillSlidersBeginingTeam : MonoBehaviour
         foreach (var unit in unitChoseList) if (unit) unit.UpdateID(i);
         Canvas.ForceUpdateCanvases();
         unitScroll.verticalNormalizedPosition = 1;
+        moreUnits.text = (int)RecursosPersistentes.instancia.myLenguage == 0 ? "Más unidades abajo ↓" : "More units below ↓";
+        UpdateScrollHint(unitScroll.normalizedPosition);
         SetPreview(SeeUnits[i]);
     }
 
@@ -284,8 +322,11 @@ public class FillSlidersBeginingTeam : MonoBehaviour
         previewUnit = unit;
         if (unit != SeeUnits[editingSlot]) unit.icon.color = new Color32(206, 255, 224, 255);
         var stats = unit.SavedUnit.estadisticaslvl0;
-        string healing = (int)RecursosPersistentes.instancia.myLenguage == 0 ? "Curación" : "Healing";
-        preview.text = $"{unit.race.targetText.text}     HP {stats.HPbase}     <color=#48D7EF>AP {stats.puntosDeAccion}</color>     <color=#F47871>DP {stats.fuerzaBasica}</color>     {healing} {stats.magiaBasica}";
+        preview.text = unit.race.targetText.text;
+        healthValue.text = stats.HPbase.ToString();
+        actionValue.text = $"<color=#48D7EF>AP {stats.puntosDeAccion}</color>";
+        damageValue.text = $"<color=#F47871>{stats.fuerzaBasica}</color>";
+        healingValue.text = stats.magiaBasica.ToString();
     }
 
     private void Update()
