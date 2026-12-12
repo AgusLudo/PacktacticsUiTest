@@ -80,8 +80,13 @@ public class MainMenue : MonoBehaviour
 
         foreach (GameObject i in listaCambastica)
         {
-            if (i.transform.Find("Slider (Master)"))
-                PauseOptionsView.StyleMainMenu((RectTransform)i.transform);
+            var section = (RectTransform)i.transform;
+            MenuSectionFrame.Apply(section);
+            if (section.Find("Slider (Master)"))
+                PauseOptionsView.StyleMainMenu(section);
+
+            var animals = section.Find("SeeAnimals") as RectTransform;
+            if (animals) animals.anchoredPosition = new Vector2(470, 267);
             i.SetActive(false);
         }
 

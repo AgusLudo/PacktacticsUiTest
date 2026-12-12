@@ -125,17 +125,6 @@ public class PauseOptionsView : MonoBehaviour
             label => label.targetText && label.defaultText == "Opciones");
         if (!heading) return;
 
-        Place(options, 170, 40, 760, 660);
-        var border = options.GetComponent<Image>();
-        border.enabled = true;
-        Paint(border, null, new Color32(218, 165, 71, 255));
-        var background = options.Find("Image (1)").GetComponent<Image>();
-        background.gameObject.SetActive(true);
-        background.enabled = true;
-        Place(background.rectTransform, 0, 0, 756, 656);
-        background.transform.SetAsFirstSibling();
-        Paint(background, null, Forest);
-
         var headingText = heading.targetText;
         Place(headingText.rectTransform, 0, 255, 640, 84);
         Style(headingText, 62, TextAlignmentOptions.Center);
