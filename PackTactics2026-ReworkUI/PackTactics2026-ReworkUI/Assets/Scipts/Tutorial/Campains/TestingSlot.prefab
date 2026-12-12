@@ -744,6 +744,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 422c0b95f8cd1154ea695587b901f990, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  wolfPortrait: {fileID: 21300000, guid: c07fe51512f74774b4f6a7a67196ea16, type: 3}
+  paw: {fileID: 21300000, guid: db4380efee1648e89990380aec6e51ad, type: 3}
+  star: {fileID: 21300000, guid: 6470c2eaaa057dc4bbe41c3644a8035c, type: 3}
+  secondary: {fileID: 21300000, guid: 184312c4166d79a51f3162c8e3be2a1d, type: 3}
   Campain: {fileID: 7479487352159777076, guid: c137e2ec363355046b40190a474e68c8, type: 3}
   mainMenue: {fileID: 0}
   Stars:

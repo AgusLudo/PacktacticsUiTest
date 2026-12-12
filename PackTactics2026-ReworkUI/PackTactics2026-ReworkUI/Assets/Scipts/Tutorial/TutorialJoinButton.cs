@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class TutorialJoinButton : MonoBehaviour
 {
+    public Sprite wolfPortrait, paw, star, secondary;
     public TutorialStep Campain;
     public MainMenue mainMenue;
     public GameObject[] Stars;
