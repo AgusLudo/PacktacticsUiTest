@@ -85,6 +85,9 @@ public class MainMenue : MonoBehaviour
             if (section.Find("Slider (Master)"))
                 PauseOptionsView.StyleMainMenu(section);
 
+            if (section.GetComponentInChildren<PrevievFiller>(true))
+                i.AddComponent<BestiaryView>().Initialize(teamManagement.newManager);
+
             if (section.name == "Market")
                 i.AddComponent<UnitMarketView>();
 

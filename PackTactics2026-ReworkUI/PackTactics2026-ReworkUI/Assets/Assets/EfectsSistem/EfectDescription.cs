@@ -76,7 +76,7 @@ public class EfectDescription : MonoBehaviour
             efects[page].factions == null || efects[page].factions.Length == 0;
     }
 
-    private static string FormatPoints(string text)
+    internal static string FormatPoints(string text)
     {
         if (string.IsNullOrEmpty(text)) return text;
         const string amount = @"[+-]?\d+(?:[.,]\d+)?";

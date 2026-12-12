@@ -1,3 +1,4 @@
+using static UnitMenuUI;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
@@ -5,8 +6,6 @@ using UnityEngine.UI;
 
 public sealed class UnitMarketView : MonoBehaviour
 {
-    static readonly Color Ivory = new Color32(255, 239, 202, 255);
-    static readonly Color Gold = new Color32(244, 187, 74, 255);
     static readonly Color Red = new Color32(255, 110, 105, 255);
 
     sealed class Offer
@@ -25,41 +24,6 @@ public sealed class UnitMarketView : MonoBehaviour
     TMP_Text title, health, energy, damage, healing, action, cost;
     Button buy;
     Image buyCoin;
-
-    static void Place(RectTransform rect, Transform parent, float x, float y, float w, float h)
-    {
-        rect.SetParent(parent, false);
-        rect.localScale = Vector3.one;
-        rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(.5f, .5f);
-        rect.anchoredPosition = new Vector2(x, y);
-        rect.sizeDelta = new Vector2(w, h);
-    }
-
-    static Image Picture(Transform parent, string name, Sprite sprite, float x, float y, float w, float h)
-    {
-        var image = new GameObject(name, typeof(RectTransform), typeof(Image)).GetComponent<Image>();
-        Place(image.rectTransform, parent, x, y, w, h);
-        image.sprite = sprite;
-        image.preserveAspect = sprite != null;
-        image.raycastTarget = false;
-        return image;
-    }
-
-    static TMP_Text Label(Transform parent, string name, float x, float y, float width, int size)
-    {
-        var text = new GameObject(name, typeof(RectTransform), typeof(TextMeshProUGUI))
-            .GetComponent<TextMeshProUGUI>();
-        Place(text.rectTransform, parent, x, y, width, size * 1.5f);
-        PackTypography.ApplyFont(text);
-        text.color = Ivory;
-        text.fontSize = text.fontSizeMax = size;
-        text.fontSizeMin = size * .65f;
-        text.enableAutoSizing = true;
-        text.enableWordWrapping = false;
-        text.alignment = TextAlignmentOptions.Center;
-        text.raycastTarget = false;
-        return text;
-    }
 
     void Awake()
     {
