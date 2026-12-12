@@ -283,6 +283,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 291765e3402520e43ab8639dc5cb2b57, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  marketCoin: {fileID: 21300000, guid: b4402cfdd8d3e7e4d9dcc65bb9dc4977, type: 3}
+  marketButton: {fileID: 21300000, guid: ab03d898e0be4def81887393edaa64d2, type: 3}
   Prise: 100
   unit: {fileID: 11400000, guid: 8180371e3592e07418cc3ca80bb84027, type: 2}
   prisePlace: {fileID: 749166264523587702}

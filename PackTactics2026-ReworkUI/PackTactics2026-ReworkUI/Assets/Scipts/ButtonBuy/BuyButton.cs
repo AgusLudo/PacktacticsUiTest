@@ -5,6 +5,8 @@ using TMPro;
 
 public class BuyButton : MonoBehaviour
 {
+    public Sprite marketCoin;
+    public Sprite marketButton;
     public int Prise;
     public TiposFichas unit;
     public TextMeshProUGUI prisePlace;

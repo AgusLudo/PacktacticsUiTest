@@ -14,6 +14,7 @@ public class FillSlidersBeginingTeam : MonoBehaviour
     public ShowUnitDataMenue unitPrefab;
 
     [SerializeField] private Sprite energyGlyph;
+    public Sprite EnergyGlyph => energyGlyph;
     public Sprite[] begineSprites;
     public List<ShowSpritesMenue> spritetChoseList = new List<ShowSpritesMenue>();
     public Transform containerIcons;

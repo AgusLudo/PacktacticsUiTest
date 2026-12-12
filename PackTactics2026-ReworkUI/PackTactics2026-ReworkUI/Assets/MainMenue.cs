@@ -85,6 +85,9 @@ public class MainMenue : MonoBehaviour
             if (section.Find("Slider (Master)"))
                 PauseOptionsView.StyleMainMenu(section);
 
+            if (section.name == "Market")
+                i.AddComponent<UnitMarketView>();
+
             var animals = section.Find("SeeAnimals") as RectTransform;
             if (animals) animals.anchoredPosition = new Vector2(470, 267);
             i.SetActive(false);
