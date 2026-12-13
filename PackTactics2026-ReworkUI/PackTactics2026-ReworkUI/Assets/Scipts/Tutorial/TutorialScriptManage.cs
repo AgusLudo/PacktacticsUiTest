@@ -23,6 +23,7 @@ public class TutorialScriptManage : TileManager
     public ScreenCover coverObject;
 
     public TextMeshProUGUI turnCount;
+    private TMP_Text campaignCounter;
 
     public ShowImageScreen tutorialDisplay;
 
@@ -188,7 +189,59 @@ public class TutorialScriptManage : TileManager
 
     public void ShowTurn()
     {
-        if (turnCount) turnCount.text = $"{timer}";
+        ExecuteLifeCheker();
+        // The legacy counter was the button caption. Keep its localized action visible.
+        if (turnCount)
+        {
+            if (!campaignCounter)
+                campaignCounter = UnitMenuUI.Label(turnCount.transform.parent, "Campaign turn", 0, -51, 240, 23);
+            string label = (int)RecursosPersistentes.instancia.myLenguage == 0 ? "Turno" : "Turn";
+            campaignCounter.text = $"{label} {timer}";
+        }
+
+        var state = RecursosPersistentes.instancia;
+        if (!manageInterfaz || !state.diccionarioEquipos.TryGetValue(currentTurn, out var team)) return;
+        var color = state.coloresEquipos[currentTurn];
+        if (manageInterfaz.botonColor) manageInterfaz.botonColor.color = color.myColor;
+        if (manageInterfaz.banderaBajoBoton)
+        {
+            string fallback = (int)state.myLenguage == 0 ? "Equipo" : "Team";
+            string title = string.IsNullOrWhiteSpace(team.nombreEquipo) ? $"{fallback} {currentTurn}" : team.nombreEquipo;
+            manageInterfaz.banderaBajoBoton.UpdateFlag(color.bandera, color.factionIcon, title);
+        }
+    }
+
+    public override void ExecuteLifeCheker()
+    {
+        base.ExecuteLifeCheker();
+        HideUnusedRows();
+    }
+
+    public override void ShowPoints()
+    {
+        base.ShowPoints();
+        HideUnusedRows();
+    }
+
+    // Campaign steps register reserve teams even when they have no pieces on the board.
+    private void HideUnusedRows()
+    {
+        if (!displayLifeBarrs) return;
+        var teams = RecursosPersistentes.instancia.diccionarioEquipos;
+        for (int i = 0; i < displayLifeBarrs.teams.Length; i++)
+        {
+            bool occupied = teams.TryGetValue(i + 1, out var team) &&
+                team.unidades != null && team.unidades.Any(unit => unit != null);
+            var row = displayLifeBarrs.teams[i];
+            if (row && !occupied) row.gameObject.SetActive(false);
+            if (!teamShower || i >= teamShower.teamFlags.Length || !teamShower.teamFlags[i]) continue;
+            if (occupied)
+            {
+                var color = RecursosPersistentes.instancia.coloresEquipos[i + 1];
+                teamShower.UpdatePointsFlag(i + 1, color.bandera, color.factionIcon);
+            }
+            else teamShower.teamFlags[i].gameObject.SetActive(false);
+        }
     }
 
     public void CloseMesage()
