@@ -100,6 +100,7 @@ public class MainMenue : MonoBehaviour
         else { listaCambastica[0].SetActive(true); }
 
         MapMenue.Begine();
+        MapMenue.gameObject.AddComponent<MapRulesView>().Initialize(this);
         if (NewAudioManager.instance) NewAudioManager.PlaySound(this.gameObject, "MenuMusic");
     }
 
