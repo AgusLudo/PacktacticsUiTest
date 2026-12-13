@@ -102,7 +102,7 @@ public sealed class MapRulesView : MonoBehaviour
             float pos = x + 57 + delta * 69;
             var sign = TextAt(delta < 0 ? "−" : "+", pos, 112, 55, 38);
             float next = source.value + delta;
-            if (next < source.minValue || next > source.maxValue) sign.color = Track;
+            if (!CanEdit(source) || next < source.minValue || next > source.maxValue) sign.color = Track;
             else
             {
                 sign.color = Gold;
@@ -110,6 +110,9 @@ public sealed class MapRulesView : MonoBehaviour
             }
         }
     }
+
+    // The original panels are hidden, so activeInHierarchy would block every rule.
+    static bool CanEdit(Slider source) => source.enabled && source.interactable;
 
     void Rule(Slider source, string caption, float x, float y, string suffix = "", float width = 450, bool level = false)
     {
@@ -123,7 +126,14 @@ public sealed class MapRulesView : MonoBehaviour
             number.text = level && value >= 0 && value < levels.Length ? levels[(int)value] : value.ToString("0") + suffix;
         }
         Display(source.value);
-        Bar(source, source.value, x, y-43, width).onValueChanged.AddListener(v => { source.value = v; Display(source.value); });
+        var bar = Bar(source, source.value, x, y-43, width);
+        if (!CanEdit(source))
+        {
+            bar.gameObject.AddComponent<CanvasGroup>().alpha = .45f;
+            number.color = new Color32(153,168,158,255);
+            return;
+        }
+        bar.onValueChanged.AddListener(v => { source.value = v; Display(source.value); });
     }
 
     Slider Bar(Slider model, float value, float x, float y, float width)
@@ -132,6 +142,7 @@ public sealed class MapRulesView : MonoBehaviour
         area.color = Color.clear;
         area.raycastTarget = true;
         var bar = area.gameObject.AddComponent<Slider>();
+        bar.interactable = CanEdit(model);
         bar.minValue = model.minValue;
         bar.maxValue = model.maxValue;
         bar.wholeNumbers = model.wholeNumbers;
@@ -165,6 +176,7 @@ public sealed class MapRulesView : MonoBehaviour
         var cells = new List<Action<int>>();
         if (tab == 1)
         {
+            var options = manager.containerPosibleEvents.GetComponentsInChildren<EventSlot>(true);
             for (int i = 0; i < dex.eventsDex.Length; i++)
             {
                 int id = i;
@@ -173,11 +185,13 @@ public sealed class MapRulesView : MonoBehaviour
                 cells.Add(n => Cell<EventSlot>(n, Local(e.eventNames, e.eventName), e.eventIcon,
                     manager.prefabSelectedEvent.ingreso, data.ReturnEventCountain(id).amounts,
                     () => manager.currentListEvents.Find(s => s.myEvent == e),
-                    v => manager.AddEvent(e,v), s => s.ingreso, s => s.RemoveMe(), s => s.UpdateSlite()));
+                    () => Array.Find(options, option => option.myEvent == e)?.AddMe(),
+                    s => s.ingreso, s => s.RemoveMe()));
             }
         }
         else if (tab == 2)
         {
+            var options = manager.containerPosibleTiles.GetComponentsInChildren<CasillaDeOpciones>(true);
             for (int i = 0; i < dex.tileDex.Length; i++)
             {
                 int id = i;
@@ -186,11 +200,13 @@ public sealed class MapRulesView : MonoBehaviour
                 cells.Add(n => Cell<CasillaDeOpciones>(n, Local(tile.ReturnName(), tile.tileName), tile.myIcon,
                     manager.prefabSelectedTile.rate, data.ReturnTileCountain(id).amounts,
                     () => manager.currentList.Find(s => s.mytileTipe == tile),
-                    v => manager.AddTile(tile,v), s => s.rate, s => s.RemoveMe(), s => s.UpdateSlite()));
+                    () => Array.Find(options, option => option.mytileTipe == tile)?.AddMe(),
+                    s => s.rate, s => s.RemoveMe()));
             }
         }
         else
         {
+            var options = manager.containerPosibleSlots.GetComponentsInChildren<CasillaDecoraciones>(true);
             for (int i = 0; i < dex.decorationsDex.Length; i++)
             {
                 int id = i;
@@ -200,7 +216,8 @@ public sealed class MapRulesView : MonoBehaviour
                 cells.Add(n => Cell<CasillaDecoraciones>(n, Local(stats.ReturnRace(), stats.razaCriatura), stats.icono,
                     manager.prefabSelectedObstacles.ingreso, data.ReturnDecorationCountain(id).amounts,
                     () => manager.currentListObstacle.Find(s => s.myObstacle.token == deco.token),
-                    v => manager.AddObstacle(deco,v), s => s.ingreso, s => s.RemoveMe(), s => s.UpdateSlite()));
+                    () => Array.Find(options, option => option.myObstacle.token == deco.token)?.AddMe(),
+                    s => s.ingreso, s => s.RemoveMe()));
             }
         }
         itemCount = cells.Count;
@@ -226,7 +243,7 @@ public sealed class MapRulesView : MonoBehaviour
     }
 
     void Cell<S>(int index, string caption, Sprite sprite, Slider model, int saved,
-        Func<S> find, Action<int> add, Func<S,Slider> rate, Action<S> remove, Action<S> persist)
+        Func<S> find, Action add, Func<S,Slider> rate, Action<S> remove)
         where S : Component
     {
         float x = (index % 3 - 1) * 330;
@@ -243,7 +260,7 @@ public sealed class MapRulesView : MonoBehaviour
         void Refresh()
         {
             bool on = current != null;
-            slider.interactable = on;
+            slider.interactable = on && CanEdit(rate(current));
             background.color = on ? new Color32(0,147,120,255) : Track;
             knob.rectTransform.anchoredPosition = new Vector2(on ? 12 : -12, 0);
             icon.color = (tab == 2 ? Color.white : Ivory) * new Color(1,1,1,on ? 1 : .32f);
@@ -253,19 +270,14 @@ public sealed class MapRulesView : MonoBehaviour
         slider.onValueChanged.AddListener(v =>
         {
             if (!current) return;
-            rate(current).SetValueWithoutNotify(v);
-            persist(current);
+            rate(current).value = v;
         });
         Hit(x, y+24, 290, 132, () =>
         {
             if (current) remove(current);
-            else
-            {
-                add((int)slider.value);
-                var added = find();
-                if (added) persist(added);
-            }
+            else add(); // Original AddMe chooses the initial weight and updates the save.
             current = find();
+            if (current) slider.SetValueWithoutNotify(rate(current).value);
             Refresh();
         });
         Refresh();
