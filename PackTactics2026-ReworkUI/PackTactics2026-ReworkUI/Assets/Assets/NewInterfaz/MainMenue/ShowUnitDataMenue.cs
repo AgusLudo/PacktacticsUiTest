@@ -45,6 +45,15 @@ public class ShowUnitDataMenue : MonoBehaviour
         nameLabel.fontSizeMin = 16;
         nameLabel.fontSizeMax = 27;
         nameLabel.alignment = TextAlignmentOptions.Center;
+        // Single entries belong to the scrollable replacement list.
+        if (count > 1)
+        {
+            Place(slot, (index - (count - 1) * .5f) * 240, 0, 218, 200);
+            Place(icon.rectTransform, 0, 28, 154, 132);
+            Place(nameLabel.rectTransform, 0, -55, 215, 34);
+            Place((RectTransform)button.transform, 0, 0, 218, 200);
+            button.gameObject.AddComponent<TeamSlotHover>().Bind(this);
+        }
         teamPortrait = true;
         if (SavedUnit) RefreshPortrait(SavedUnit);
     }

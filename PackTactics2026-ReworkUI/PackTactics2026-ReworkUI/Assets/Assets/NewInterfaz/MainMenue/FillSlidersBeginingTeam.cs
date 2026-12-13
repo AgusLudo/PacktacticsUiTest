@@ -81,6 +81,14 @@ public class FillSlidersBeginingTeam : MonoBehaviour
             }
     }
 
+    private TeamSetupView setup;
+
+    private void SetPicking(bool open)
+    {
+        foreach (var slot in SeeUnits)
+            if (slot) slot.GetComponentInChildren<TeamSlotHover>(true)?.SetPicker(open);
+    }
+
     void Start()
     {
         for (int i = 0; i < SeeUnits.Length; i++)
@@ -100,6 +108,8 @@ public class FillSlidersBeginingTeam : MonoBehaviour
         ConfigureChoicePanel(sliderFaction, "Facción", "Faction");
         ConfigureUnitPicker();
         FillUnitsMenue();
+        setup = gameObject.AddComponent<TeamSetupView>();
+        setup.Build(this);
         if (spritePrefab && sliderIcons && containerIcons) foreach (Sprite f in begineSprites)
             {
                 ShowSpritesMenue asist = Instantiate(spritePrefab, containerUnits);
@@ -169,6 +179,7 @@ public class FillSlidersBeginingTeam : MonoBehaviour
         ChoseFactionForSlot(data.teams[number].myKingdom);
         names.text = data.teams[number].teamName;
         data.UpdatePlayerShow(number);
+        if (setup) setup.Refresh();
         
     }
 
@@ -346,6 +357,7 @@ public class FillSlidersBeginingTeam : MonoBehaviour
     {
         if (i < 0 || i >= SeeUnits.Length || !SeeUnits[i] || !SeeUnits[i].SavedUnit) return;
         CloseAll();
+        SetPicking(true);
         editingSlot = i;
         editingTeam = data.IntChosen;
         formation = (RectTransform)SeeUnits[i].transform.parent;
@@ -457,6 +469,7 @@ public class FillSlidersBeginingTeam : MonoBehaviour
         if (sliderColors.activeSelf) sliderColors.SetActive(false);
         flagSpectacle.UpdateColor(newColor);
         data.CheckAnothersColors(data.IntChosen, newColor);
+        if (setup) setup.Refresh();
         
     }
 
@@ -465,6 +478,7 @@ public class FillSlidersBeginingTeam : MonoBehaviour
         if (sliderIcons.activeSelf) sliderIcons.SetActive(false);
         flagSpectacle.UpdateIcon(newSprite);
         data.teams[data.IntChosen].myColor.factionIcon = newSprite;
+        if (setup) setup.Refresh();
     }
 
 
@@ -474,6 +488,7 @@ public class FillSlidersBeginingTeam : MonoBehaviour
         data.teams[data.IntChosen].myKingdom = newKingdom;
 
         if(newKingdom) butonFaction.sprite = newKingdom.factionIcon;
+        if (setup) setup.Refresh();
     }
     public void CloseAll()
     {
@@ -485,6 +500,7 @@ public class FillSlidersBeginingTeam : MonoBehaviour
             if (previewUnit) previewUnit.icon.color = Color.white;
             previewUnit = null;
             editingSlot = -1;
+            SetPicking(false);
         }
         if (sliderUnits) sliderUnits.SetActive(false);
         if (sliderIcons) sliderIcons.SetActive(false);
