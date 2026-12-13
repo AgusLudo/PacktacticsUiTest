@@ -35,13 +35,14 @@ public sealed class MenuSectionFrame : BaseMeshEffect
         if (!IsActive()) return;
         mesh.Clear();
         Rect rect = graphic.rectTransform.rect;
-        DrawPanel(mesh, rect, Corner, Gold);
+        float cut = Mathf.Min(Corner, Mathf.Min(rect.width, rect.height) * .22f);
+        DrawPanel(mesh, rect, cut, Gold);
         rect.xMin += Border;
         rect.xMax -= Border;
         rect.yMin += Border;
         rect.yMax -= Border;
         // Keep the diagonal border as wide as the horizontal edges.
-        DrawPanel(mesh, rect, Corner - Border * (2f - Mathf.Sqrt(2f)), Forest);
+        DrawPanel(mesh, rect, cut - Border * (2f - Mathf.Sqrt(2f)), Forest);
     }
 
     static void DrawPanel(VertexHelper mesh, Rect rect, float cut, Color32 tint)

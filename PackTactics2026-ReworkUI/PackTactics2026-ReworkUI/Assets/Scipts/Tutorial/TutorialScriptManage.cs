@@ -75,6 +75,7 @@ public class TutorialScriptManage : TileManager
             myCamera = FindObjectOfType<CamaraControlObject>().GetComponent<CamaraControlObject>();
         }
         if (myCamera) myCamera.Start();
+        CampaignUI.Apply(this);
         LoadMesage(currentStep.Begine(this), currentStep.PreopenTutorial);
         ShowPoints();
         ShowTurn();
@@ -194,7 +195,7 @@ public class TutorialScriptManage : TileManager
         if (turnCount)
         {
             if (!campaignCounter)
-                campaignCounter = UnitMenuUI.Label(turnCount.transform.parent, "Campaign turn", 0, -51, 240, 23);
+                campaignCounter = CampaignUI.Counter(turnCount.transform.parent);
             string label = (int)RecursosPersistentes.instancia.myLenguage == 0 ? "Turno" : "Turn";
             campaignCounter.text = $"{label} {timer}";
         }

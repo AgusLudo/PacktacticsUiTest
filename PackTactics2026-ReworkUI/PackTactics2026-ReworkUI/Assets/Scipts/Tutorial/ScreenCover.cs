@@ -31,6 +31,8 @@ public class ScreenCover : MonoBehaviour
         if(victory)victory.SetActive(winer);
         if (lose) lose.SetActive(!winer);
         ChangeStars(manag, winer, step);
+        if (_progressBar) _progressBar.color = UnitMenuUI.Gold;
+        if (manag) CampaignUI.Results(this, winer, haveNext, _progressBarContainer);
         if (haveNext)
         {
             if (nextButton)

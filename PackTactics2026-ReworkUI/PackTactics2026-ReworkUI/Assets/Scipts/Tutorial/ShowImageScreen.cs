@@ -12,6 +12,7 @@ public class ShowImageScreen : MonoBehaviour
     public Button next;
     public Button before;
     public int Page = 0;
+    internal TMP_Text pageIndicator;
     public GenelarTextTranslader texto;
     public GenelarTextTranslader title;
     public ShowerImage[] savedTutorial;
@@ -63,6 +64,7 @@ public class ShowImageScreen : MonoBehaviour
         LoadImage(chosed.image);
         LoadText(chosed.textTranslate, chosed.texto);
         LoadTitle(chosed.titleTranslate, chosed.title);
+        if (pageIndicator) CampaignUI.GuidePage(this);
         CheckNextBefore();
     }
 
