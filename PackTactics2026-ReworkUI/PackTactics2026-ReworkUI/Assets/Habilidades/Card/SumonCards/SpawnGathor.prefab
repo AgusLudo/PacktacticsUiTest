@@ -534,7 +534,7 @@ MonoBehaviour:
   defaultText: 
   options:
   - lenguage: 0
-    description: Fuerza acuática
+    description: "Fuerza acu\xE1tica"
   - lenguage: 1
     description: water force
   targetText: {fileID: 3504250361334367423}
@@ -752,11 +752,11 @@ MonoBehaviour:
     description: Consume <b><color=#77500D>-cost- monedas</color></b> para invocar
       <b>-amount- -race-</b>.
   - lenguage: 1
-    description: Spend <b><color= yellow > -cost - coins </ color ></ b > to sumon
-      <b>-amount- -race-</b>.
+    description: Spend <b><color=yellow> -cost- coins </color></b> to sumon <b>-amount-
+      -race-</b>.
   cardTranslatedNames:
   - lenguage: 0
-    description: Fuerza acuática
+    description: "Fuerza acu\xE1tica"
   - lenguage: 1
     description: water force
   warningMesage:

@@ -752,8 +752,8 @@ MonoBehaviour:
     description: Consume <b><color=#77500D>-cost- monedas</color></b> para invocar
       <b>-amount- -race-</b>.
   - lenguage: 1
-    description: Spend <b><color= yellow > -cost - coins </ color ></ b > to sumon
-      <b>-amount- -race-</b>.
+    description: Spend <b><color=yellow> -cost- coins </color></b> to sumon <b>-amount-
+      -race-</b>.
   cardTranslatedNames:
   - lenguage: 0
     description: Conejo solitario

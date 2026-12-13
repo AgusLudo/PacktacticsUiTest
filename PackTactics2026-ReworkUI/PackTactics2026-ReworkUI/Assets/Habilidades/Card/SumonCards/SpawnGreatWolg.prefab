@@ -752,8 +752,8 @@ MonoBehaviour:
     description: Consume<b><color= yellow > -cost - monedas </ color ></ b > para
       invocar a <b>-name- el -race-</b>.
   - lenguage: 1
-    description: Spend<b><color= yellow > -cost - coins </ color ></ b > to sumon
-      <b>-name- the -race-</b>.
+    description: Spend <b><color=yellow> -cost- coins </color></b> to sumon <b>-amount-
+      -race-</b>.
   cardTranslatedNames:
   - lenguage: 0
     description: El Gran Groug
