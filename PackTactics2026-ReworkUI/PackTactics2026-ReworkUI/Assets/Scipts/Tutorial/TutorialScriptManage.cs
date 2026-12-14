@@ -143,6 +143,28 @@ public class TutorialScriptManage : TileManager
             RecursosPersistentes.instancia.ResetCards(i);
         }
     }
+    private TutorialStep pendingStep;
+
+    private void BeginStep(TutorialStep step)
+    {
+        Destroy(currentStep.gameObject);
+        currentStep = Instantiate(step);
+        LoadMesage(currentStep.Begine(this), currentStep.PreopenTutorial);
+        currentStep.WinMesage(this);
+    }
+
+    internal void ContinueAfterResult()
+    {
+        if (!pendingStep) return;
+        var step = pendingStep;
+        pendingStep = null;
+        coverObject.gameObject.SetActive(false);
+        weFail = false;
+        BeginStep(step);
+        ShowTurn();
+        ShowPoints();
+    }
+
     public override void EndTurn()
     {
         if (canInteract && !weFail)
@@ -154,18 +176,20 @@ public class TutorialScriptManage : TileManager
             {
                 if (cover)
                 {
-                    if(!coverObject) RecursosPersistentes.instancia.scenManager.ChangeScene("ScenaMenuEntrada");
-                    /*bool asist = false;
-                    if (win) asist = win;
-                    if (fail) asist = fail;*/
+                    if (!coverObject)
+                    {
+                        RecursosPersistentes.instancia.scenManager.ChangeScene("ScenaMenuEntrada");
+                        return;
+                    }
                     weFail = true;
+                    pendingStep = newStep;
+                    if (tutorialMesageBox) tutorialMesageBox.gameObject.SetActive(false);
+                    if (tutorialDisplay) tutorialDisplay.gameObject.SetActive(false);
+                    if (ChalengeInformer) ChalengeInformer.gameObject.SetActive(false);
                     coverObject.LoadScreen(win, newStep, this, currentStep);
-                    if (currentStep) if(win) currentStep.ReturnStars(this);
+                    if (win) currentStep.ReturnStars(this);
                 }
-                Destroy(currentStep.gameObject);
-                currentStep = Instantiate(newStep);
-                LoadMesage(currentStep.Begine(this), currentStep.PreopenTutorial);
-                List<CampainMesage> asisted = currentStep.WinMesage(this);
+                else if (newStep) BeginStep(newStep);
             }
             else
             {
@@ -184,6 +208,7 @@ public class TutorialScriptManage : TileManager
             }
             
         }
+        if (weFail) return;
         ShowTurn();
         ShowPoints();
     }
