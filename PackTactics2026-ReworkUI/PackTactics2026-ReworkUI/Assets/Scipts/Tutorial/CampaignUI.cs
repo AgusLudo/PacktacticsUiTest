@@ -148,26 +148,37 @@ internal static class CampaignUI
         shade.color = new Color(0, 0, 0, .72f);
         shade.raycastTarget = true;
         var panel = won ? cover.victory : cover.lose;
-        var title = panel.GetComponentInChildren<TMP_Text>(true);
+        // The old title belongs to the full-screen artwork. Use a plain HUD label.
+        var heading = panel.transform.Find("ResultHeading");
+        if (!heading)
+        {
+            foreach (var old in panel.GetComponentsInChildren<TMP_Text>(true))
+                old.gameObject.SetActive(false);
+            heading = Label(panel.transform, "ResultHeading", 0, 0, 740, 68).transform;
+        }
+        var title = heading.GetComponent<TMP_Text>();
+        title.text = won ? Local("Victoria", "Victory") : Local("Derrota", "Defeat");
+        var pass = cover.manager.turnCount
+            ? cover.manager.turnCount.GetComponentInParent<Button>() : null;
         int rows = 0;
         foreach (var star in cover.Stars)
             if (won && star.descripcion && !string.IsNullOrWhiteSpace(star.descripcion.targetText.text))
                 rows++;
 
-        float half = (won ? 180 : 136) + rows * 30;
-        Box(panel.transform, 0, 0, 820, half * 2);
+        float half = (won ? 199 : 136) + rows * 30;
+        Box(panel.transform, 0, 0, 860, half * 2);
         Frame(panel.GetComponent<Image>());
-        Format(title, 0, half - 80, 740, 88, 60);
-        title.color = won ? Gold : Ivory;
+        Format(title, 0, half - 84, 740, 94, 68);
+        title.color = won ? Gold : new Color32(235, 141, 109, 255);
         title.fontStyle = FontStyles.Bold;
         if (won)
         {
-            float y = half - 150;
+            float y = half - 194;
             foreach (var star in cover.Stars)
             {
                 if (!star.descripcion)
                 {
-                    if (star.imagen) Box(star.imagen, 0, y, 68, 68);
+                    if (star.imagen) Box(star.imagen, 0, y, 82, 82);
                     continue;
                 }
                 var description = star.descripcion.targetText;
@@ -181,7 +192,18 @@ internal static class CampaignUI
         foreach (var button in cover.GetComponentsInChildren<Button>(true))
         {
             bool main = button == cover.nextButton || button == cover.resetButton;
-            Action(button, main ? 146 : hasNext ? -146 : 0, 72 - half);
+            string caption = !main ? Local("Cerrar", "Close") :
+                won ? Local("Siguiente", "Next") : Local("Reintentar", "Retry");
+            Action(button, main ? 142 : hasNext ? -142 : 0, 76 - half, caption);
+            var label = button.GetComponentInChildren<TMP_Text>(true);
+            label.fontStyle = FontStyles.Bold;
+            if (main && pass && pass.image && pass.image.sprite)
+            {
+                button.image.GetComponent<MenuSectionFrame>().enabled = false;
+                button.image.sprite = pass.image.sprite;
+                button.image.preserveAspect = true;
+                Box(button, 142, 76 - half, 236, 62);
+            }
         }
         if (progress)
         {

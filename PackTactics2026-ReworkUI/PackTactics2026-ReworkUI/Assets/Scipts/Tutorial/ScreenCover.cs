@@ -32,30 +32,9 @@ public class ScreenCover : MonoBehaviour
         if (lose) lose.SetActive(!winer);
         ChangeStars(manag, winer, step);
         if (_progressBar) _progressBar.color = UnitMenuUI.Gold;
+        if (nextButton) nextButton.gameObject.SetActive(haveNext && winer);
+        if (resetButton) resetButton.gameObject.SetActive(haveNext && !winer);
         if (manag) CampaignUI.Results(this, winer, haveNext, _progressBarContainer);
-        if (haveNext)
-        {
-            if (nextButton)
-            {
-                nextButton.gameObject.SetActive(winer);
-            }
-            if (resetButton)
-            {
-                resetButton.gameObject.SetActive(!winer);
-            }
-        }
-        else
-        {
-            if (nextButton)
-            {
-                nextButton.gameObject.SetActive(false);
-            }
-            if (resetButton)
-            {
-                resetButton.gameObject.SetActive(false);
-            }
-        }
-        
     }
 
     public void CloseButonAction()
@@ -119,8 +98,7 @@ public class ScreenCover : MonoBehaviour
         if (!manager) { RecursosPersistentes.instancia.scenManager.ChangeScene("ScenaMenuEntrada");
             return;
         }
-        manager.weFail = false;
-        this.gameObject.SetActive(false);
+        manager.ContinueAfterResult();
     }
 
 }
