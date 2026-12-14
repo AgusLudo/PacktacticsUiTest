@@ -67,7 +67,13 @@ MonoBehaviour:
   - image: {fileID: 21300000, guid: a47f9a2261f330f4cb4854636c6c682c, type: 3}
     texto: puedes desplegar los datos de la casilla tocando la flecha desplegable.
       esa informacion puede ser sumamente util
-    textTranslate: []
+    textTranslate:
+    - lenguage: 0
+      description: puedes desplegar los datos de la casilla tocando la flecha desplegable.
+        esa informacion puede ser sumamente util
+    - lenguage: 1
+      description: You can expand the data in the box by clicking the drop-down arrow.
+        That information can be extremely useful.
     title: Obten informacion
     titleTranslate: []
   PreopenTutorial: 1
@@ -168,9 +174,10 @@ MonoBehaviour:
   movingCheck: 0
   killCheck: 1
   newChalengeDescription:
-  - Obligatorio
-  - -------------------
-  - Gana el Duelo
+    Conditions: []
+    chapterName: {x: 0, y: 0}
+    prise: 
+    MaxStars: 0
   transitionListi:
   - inverter: 1
     win: 0
@@ -181,6 +188,7 @@ MonoBehaviour:
       - OrCondi:
         - {fileID: 4350098765488696145}
       ConditionDescription: 
+      translatedDescription: []
     nextStep: {fileID: 4789574291186338664, guid: 4f0e28853a8382f43a58c667daf34dab, type: 3}
   - inverter: 0
     win: 1
@@ -191,6 +199,7 @@ MonoBehaviour:
       - OrCondi:
         - {fileID: 21966866100130860}
       ConditionDescription: 
+      translatedDescription: []
     nextStep: {fileID: 4789574291186338664, guid: 08ce05d934331284eac6c8791c1970d4, type: 3}
   chalenge:
     Conditions: []

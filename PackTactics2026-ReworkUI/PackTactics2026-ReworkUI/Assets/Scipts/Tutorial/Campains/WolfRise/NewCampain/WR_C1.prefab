@@ -112,23 +112,39 @@ MonoBehaviour:
   failsText:
   - imageRigth: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
     imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
-    translatedMesage: []
+    translatedMesage:
+    - lenguage: 0
+      description: "Parese que aun estas muy peque\xF1o hermanito"
+    - lenguage: 1
+      description: "It seems you\u2019re still very little, little brother."
     mesage: "Parese que aun estas muy peque\xF1o hermanito"
     speaker: Huellitas
   winMesage:
   - imageRigth: {fileID: 0}
     imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
-    translatedMesage: []
+    translatedMesage:
+    - lenguage: 0
+      description: "\xA1LO LOGRE!"
+    - lenguage: 1
+      description: I DID IT!
     mesage: "\xA1LO LOGRE!"
     speaker: Mordiscos
   - imageRigth: {fileID: 0}
     imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
-    translatedMesage: []
+    translatedMesage:
+    - lenguage: 0
+      description: la roca malvada ya es historia...
+    - lenguage: 1
+      description: The evil rock is now history...
     mesage: la roca malvada ya es historia...
     speaker: Mordiscos
   - imageRigth: {fileID: 0}
     imageLeft: {fileID: 21300000, guid: 188fb0bebcfcc794b94d7e4a5a7da621, type: 3}
-    translatedMesage: []
+    translatedMesage:
+    - lenguage: 0
+      description: "no no. verdad... \xA1ACABE CON EL GRAN MOSNTRUO DE ROCA!"
+    - lenguage: 1
+      description: "No, no... that\u2019s right... FINISH OFF THE GREAT ROCK MONSTER!"
     mesage: "no no. verdad... \xA1ACABE CON EL GRAN MOSNTRUO DE ROCA!"
     speaker: Mordiscos
   begining:
@@ -348,9 +364,10 @@ MonoBehaviour:
   movingCheck: 0
   killCheck: 1
   newChalengeDescription:
-  - Obligatorio
-  - -------------------
-  - Gana el Duelo
+    Conditions: []
+    chapterName: {x: 0, y: 0}
+    prise: 
+    MaxStars: 0
   transitionListi:
   - inverter: 1
     win: 0
@@ -361,6 +378,7 @@ MonoBehaviour:
       - OrCondi:
         - {fileID: 4350098765488696145}
       ConditionDescription: 
+      translatedDescription: []
     nextStep: {fileID: 4789574291186338664, guid: 3c18162964c91524da4335ff7faef881, type: 3}
   - inverter: 0
     win: 1
@@ -371,6 +389,7 @@ MonoBehaviour:
       - OrCondi:
         - {fileID: 21966866100130860}
       ConditionDescription: 
+      translatedDescription: []
     nextStep: {fileID: 4789574291186338664, guid: af422eb362b16a44b9a6445371b41628, type: 3}
   chalenge:
     Conditions: []
