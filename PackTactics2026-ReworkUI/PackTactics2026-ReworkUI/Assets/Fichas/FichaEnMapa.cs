@@ -807,11 +807,20 @@ public class FichaEnMapa : MonoBehaviour
     public string SearchSound(Soundkind soundKind)
     {
         string currentSound = "";
+        List<string> Sounds = new List<string>();
         {
             foreach (SoundBlock s in myStats.miOrigen.estadisticaslvl0.myOwnSounds)
             {
-                if (s.kind == soundKind) if (s.sound != "") currentSound = s.sound;
+                if (s.kind == soundKind) if (s.sound != "")
+                    {
+                        Sounds.Add(s.sound);
+                        currentSound = s.sound;
+                    }
             }
+        }
+        if (currentSound.Length > 0)
+        {
+            currentSound = Sounds[UnityEngine.Random.Range(0, Sounds.Count)];
         }
         return currentSound;
     }
