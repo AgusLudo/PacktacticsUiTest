@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using System.Linq;
 using TMPro;
+using UnityEngine.UI;
 
 
 public class CardManager : MonoBehaviour
@@ -18,17 +19,73 @@ public class CardManager : MonoBehaviour
     [SerializeField] private TextMeshProUGUI activeTeamCoins;
     private int displayedCoins = int.MinValue;
 
+    private TextMeshProUGUI shopLabel;
+    private TextMeshProUGUI cardsLabel;
+    private int displayedLanguage = -1;
+
     private void Awake()
     {
         if (!activeTeamCoins) return;
+        var bar = activeTeamCoins.transform.parent.GetComponent<Image>();
+        if (bar && bar.sprite && limit && limit.transform.parent == bar.transform)
+        {
+            shopLabel = CreateBarLabel(bar, "Shop label", -4, 88);
+            cardsLabel = CreateBarLabel(bar, "Cards label", 159, 70);
+            RefreshBarLanguage();
+        }
+
         var canvas = activeTeamCoins.GetComponentInParent<Canvas>();
         if (!canvas) return;
         foreach (var counter in canvas.rootCanvas.GetComponentsInChildren<PointDisplay>(true))
             counter.HideTeamCurrency();
     }
 
+    private TextMeshProUGUI CreateBarLabel(Image bar, string labelName, float x, float width)
+    {
+        // El sprite de 537 x 60 incluye los rótulos en español. Reutilizar
+        // la franja vacía entre Tienda y el separador conserva el fondo de la barra.
+        var patch = new GameObject(labelName + " background", typeof(RectTransform), typeof(RawImage))
+            .GetComponent<RawImage>();
+        patch.transform.SetParent(bar.transform, false);
+        patch.rectTransform.anchoredPosition = new Vector2(x, 0);
+        patch.rectTransform.sizeDelta = new Vector2(width, 38);
+        patch.raycastTarget = false;
+        patch.texture = bar.sprite.texture;
+        var uv = UnityEngine.Sprites.DataUtility.GetOuterUV(bar.sprite);
+        patch.uvRect = Rect.MinMaxRect(
+            Mathf.Lerp(uv.x, uv.z, 0.568f), Mathf.Lerp(uv.y, uv.w, 11f / 60f),
+            Mathf.Lerp(uv.x, uv.z, 0.587f), Mathf.Lerp(uv.y, uv.w, 49f / 60f));
+
+        var label = new GameObject(labelName, typeof(RectTransform), typeof(TextMeshProUGUI))
+            .GetComponent<TextMeshProUGUI>();
+        label.transform.SetParent(patch.transform, false);
+        label.rectTransform.sizeDelta = new Vector2(width - 4, 38);
+        label.rectTransform.anchoredPosition = Vector2.zero;
+        label.raycastTarget = false;
+        label.font = limit.font;
+        PackTypography.ApplyFont(label);
+        label.color = limit.color;
+        label.alignment = TextAlignmentOptions.Center;
+        label.enableWordWrapping = false;
+        label.enableAutoSizing = true;
+        label.fontSizeMin = 14;
+        label.fontSizeMax = 24;
+        return label;
+    }
+
+    private void RefreshBarLanguage()
+    {
+        if (!shopLabel || !cardsLabel || !RecursosPersistentes.instancia) return;
+        int language = (int)RecursosPersistentes.instancia.myLenguage;
+        if (language == displayedLanguage) return;
+        displayedLanguage = language;
+        shopLabel.text = language == 0 ? "Tienda" : "Shop";
+        cardsLabel.text = language == 0 ? "Cartas" : "Cards";
+    }
+
     private void LateUpdate()
     {
+        RefreshBarLanguage();
         if (!activeTeamCoins || !TileManager.instance || !RecursosPersistentes.instancia) return;
         var teams = RecursosPersistentes.instancia.diccionarioEquipos;
         if (teams == null || !teams.TryGetValue(TileManager.instance.currentTurn, out var team)) return;
