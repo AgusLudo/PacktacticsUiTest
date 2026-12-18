@@ -12983,6 +12983,7 @@ MonoBehaviour:
   _progressBar: {fileID: 1110654050}
   activeSlot: 0
   MapMenue: {fileID: 1413377192}
+  myVolumeSeting: {fileID: 1124634663}
 --- !u!114 &724277160
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20260,6 +20261,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 6663139695656991804, guid: 2cd81af20a6e92b4484f593f44cc9ce3, type: 3}
   m_PrefabInstance: {fileID: 6663139696781618202}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1124634663 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7269170507987619207, guid: 2cd81af20a6e92b4484f593f44cc9ce3, type: 3}
+  m_PrefabInstance: {fileID: 6663139696781618202}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1124634661}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5a2baeff9f064c4f9563dab226cc6fe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1128805730
 GameObject:
   m_ObjectHideFlags: 0

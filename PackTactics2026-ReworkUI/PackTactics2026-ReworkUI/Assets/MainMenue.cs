@@ -53,6 +53,8 @@ public class MainMenue : MonoBehaviour
 
     public ScrollerManager MapMenue;
 
+    public VolumeSetting myVolumeSeting;
+
     public void Start()
     {
         LoadSize();
@@ -102,6 +104,15 @@ public class MainMenue : MonoBehaviour
         MapMenue.Begine();
         MapMenue.gameObject.AddComponent<MapRulesView>().Initialize(this);
         if (NewAudioManager.instance) NewAudioManager.PlaySound(this.gameObject, "MenuMusic");
+        SetStartVolume();
+    }
+    
+    public void SetStartVolume()
+    {
+        if (myVolumeSeting)
+        {
+            myVolumeSeting.Start();
+        }
     }
 
     public void LoadSize()

@@ -12,7 +12,7 @@ public class VolumeSetting : MonoBehaviour
     [SerializeField] Slider _MasterSlider;
     [SerializeField] Slider _MusicSlider;
     [SerializeField] Slider _SFXSlider;
-    void Start()
+    public void Start()
     {
         if(PlayerPrefs.HasKey("MusicValue"))
         {
