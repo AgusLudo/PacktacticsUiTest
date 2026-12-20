@@ -155,7 +155,7 @@ MonoBehaviour:
   - lenguage: 0
     description: "\xBFEstas seguro?"
   - lenguage: 1
-    description: "\xBFAre you sure?"
+    description: Are you sure?
   targetText: {fileID: 392437161741553430}
 --- !u!1 &2624443977768293290
 GameObject:
