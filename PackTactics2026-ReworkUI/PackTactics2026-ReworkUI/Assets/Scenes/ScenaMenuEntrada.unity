@@ -586,7 +586,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 5f89cf40b6e5cbe45a889801a50d7f0b, type: 3}
   - {fileID: 21300000, guid: d517ce41fe3c97f45b5c398b275571e1, type: 3}
   - {fileID: 21300000, guid: 37d12f07e61f7a2439d156639c95ea89, type: 3}
-  - {fileID: 21300000, guid: efc25faeab57e6c4982a23fe0ce6a40a, type: 3}
+  - {fileID: 21300000, guid: cd4fa0aa934842a5907e374b71148251, type: 3}
   - {fileID: 21300000, guid: 1257e79c4ea74e84e9b4badeb26a6b82, type: 3}
   - {fileID: 21300000, guid: e5c2a91b43946504790fa89f41156068, type: 3}
   - {fileID: 21300000, guid: 445165ce02fe57c40b69079cce254669, type: 3}
@@ -1783,7 +1783,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: b65ace840c9fa9546baf042efb763edd, type: 3}
+  m_Sprite: {fileID: 21300000, guid: cffbad406ad84641ace62ce7dd7e6480, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -9206,14 +9206,6 @@ PrefabInstance:
       value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 1122313615294299647, guid: afab8b686faab584eab5fff54221fb5e, type: 3}
-      propertyPath: m_SizeDelta.x
-      value: 450
-      objectReference: {fileID: 0}
-    - target: {fileID: 1122313615294299647, guid: afab8b686faab584eab5fff54221fb5e, type: 3}
-      propertyPath: m_SizeDelta.y
-      value: 100
-      objectReference: {fileID: 0}
-    - target: {fileID: 1122313615294299647, guid: afab8b686faab584eab5fff54221fb5e, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
       objectReference: {fileID: 0}
@@ -9244,10 +9236,6 @@ PrefabInstance:
     - target: {fileID: 1122313615294299647, guid: afab8b686faab584eab5fff54221fb5e, type: 3}
       propertyPath: m_AnchoredPosition.x
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1122313615294299647, guid: afab8b686faab584eab5fff54221fb5e, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: -100
       objectReference: {fileID: 0}
     - target: {fileID: 1122313615294299647, guid: afab8b686faab584eab5fff54221fb5e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -15107,7 +15095,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: efc25faeab57e6c4982a23fe0ce6a40a, type: 3}
+  m_Sprite: {fileID: 21300000, guid: cd4fa0aa934842a5907e374b71148251, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -34210,7 +34198,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 140dbdf4c31b88e4798da483a3e4d31f, type: 3}
+  m_Sprite: {fileID: 21300000, guid: db14b7511e574d29b281bed9f0c13576, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1

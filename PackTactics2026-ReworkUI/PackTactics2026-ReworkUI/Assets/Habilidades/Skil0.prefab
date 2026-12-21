@@ -997,6 +997,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   energyGlyph: {fileID: 21300000, guid: cd4fa0aa934842a5907e374b71148250, type: 3}
   damageGlyph: {fileID: 21300000, guid: cd4fa0aa934842a5907e374b71148251, type: 3}
+  healingGlyph: {fileID: 21300000, guid: cffbad406ad84641ace62ce7dd7e6480, type: 3}
   actionFrame: {fileID: 21300000, guid: fb51d52f00cc4294964a70578bfdcdd9, type: 3}
   thisImagen: {fileID: 5915610856342697788}
   thisButton: {fileID: 3312369945189346517}

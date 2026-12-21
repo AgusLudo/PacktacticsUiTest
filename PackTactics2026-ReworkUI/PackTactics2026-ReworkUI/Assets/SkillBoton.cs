@@ -17,6 +17,7 @@ public class SkillBoton : MonoBehaviour
     [SerializeField] private Sprite actionFrame;
     [SerializeField] private Sprite energyGlyph;
     [SerializeField] private Sprite damageGlyph;
+    [SerializeField] private Sprite healingGlyph;
     public Image thisImagen;
     public Button thisButton;
     public GenelarTextTranslader skillName;
@@ -163,7 +164,11 @@ public class SkillBoton : MonoBehaviour
         int count = Visible(showEfectValue) + Visible(showSpecialCost) + Visible(showBasicCost);
         float width = 120f / Mathf.Max(1, count);
         float x = -(count - 1) * width / 2f;
-        PlaceValue(showEfectValue, ref x, width, showEfectValue.displayBack && showEfectValue.displayBack.color == Color.red ? damageGlyph : null);
+        var effect = showEfectValue.displayBack;
+        Sprite effectGlyph = null;
+        if (effect && effect.color == Color.red) effectGlyph = damageGlyph;
+        else if (effect && effect.color == Color.green) effectGlyph = healingGlyph;
+        PlaceValue(showEfectValue, ref x, width, effectGlyph);
         PlaceValue(showSpecialCost, ref x, width);
         PlaceValue(showBasicCost, ref x, width, energyGlyph);
     }
@@ -191,7 +196,7 @@ public class SkillBoton : MonoBehaviour
         {
             value.displayBack.sprite = glyph;
             value.displayBack.color = Color.white;
-            Place(badge, x - 12, -56, 18, 24);
+            Place(badge, x - 12, -56, glyph == energyGlyph ? 18 : 22, 24);
             Place(label.rectTransform, 24, 0, 31, 29);
             label.color = new Color32(249, 232, 193, 255);
         }
