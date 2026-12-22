@@ -20,6 +20,8 @@ public class MarketView : MonoBehaviour
     TextMeshProUGUI closeLabel;
     int? lastBalance;
 
+    public string mySound = "OpenMarket";
+
     static void Place(RectTransform rect, float x, float y, float width, float height)
     {
         rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(.5f, .5f);
@@ -137,6 +139,7 @@ public class MarketView : MonoBehaviour
         transform.SetAsLastSibling();
         lastBalance = null;
         RefreshBalance();
+        FindObjectOfType<AudioManager>()?.Play(mySound);
     }
 
     void LateUpdate()

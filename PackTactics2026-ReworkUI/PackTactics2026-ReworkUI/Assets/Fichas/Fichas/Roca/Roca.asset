@@ -38,6 +38,7 @@ MonoBehaviour:
     factionModels: []
     modeloBase: {fileID: 7815895941418553716, guid: 3dc17daba4a1f1f498d1a14a8cac7a2f, type: 3}
     icono: {fileID: 21300000, guid: 5f89cf40b6e5cbe45a889801a50d7f0b, type: 3}
+    retratoTarjeta: {fileID: 0}
     fuerzaBasica: 0
     magiaBasica: 0
     destrezaBasica: 0
@@ -52,8 +53,14 @@ MonoBehaviour:
     experienciaBase: 50
     fichaPropia: {fileID: 0}
     myOwnSounds:
-    - kind: 0
-      sound: SFX_RockDamaged
     - kind: 2
       sound: SFX_RockDestroy
+    - kind: 0
+      sound: RocKDamage_1
+    - kind: 0
+      sound: RocKDamage_2
+    - kind: 0
+      sound: RocKDamage_3
+    - kind: 0
+      sound: SFX_RockDamaged
     evolutionStage: 0

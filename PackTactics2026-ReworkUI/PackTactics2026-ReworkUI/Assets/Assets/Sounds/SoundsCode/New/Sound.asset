@@ -433,4 +433,158 @@ MonoBehaviour:
     earlyDeat: 0
     maxDistance: 500
     minDistance: 1
+  - parent: {fileID: 0}
+    name: RocKDamage_1
+    clip: {fileID: 8300000, guid: df16014cc0f05104eaa0772667e33eae, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.437
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: RocKDamage_2
+    clip: {fileID: 8300000, guid: fd8723de71bae7145896727018883fe4, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.437
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: RocKDamage_3
+    clip: {fileID: 8300000, guid: 749b81e7c5e693f498c7bcaa4f814172, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.437
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: CortarMadera_1
+    clip: {fileID: 8300000, guid: 36d0346e853d07f44b4b4ffccb73b9e1, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.437
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: CortarMadera_2
+    clip: {fileID: 8300000, guid: 399de0ba498b9e54e81ed0edcd83e07a, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.437
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: CortarMadera_3
+    clip: {fileID: 8300000, guid: 68afb2a8e38d4374b97c0ad6b34a8621, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.437
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: RomperArbusto_1
+    clip: {fileID: 8300000, guid: 693afa263251d6b4f975c3ca7d86bd9a, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.437
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: RomperArbusto_2
+    clip: {fileID: 8300000, guid: 749782bff0d48b740812bd061bb074c8, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.437
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: RomperArbusto_3
+    clip: {fileID: 8300000, guid: 19c540f014b49ff44805a3a27be64c7c, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 0.437
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: BackgraundBirds
+    clip: {fileID: 8300000, guid: 7521c0c36416a5d47a1577dac93b6a43, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 1
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
+  - parent: {fileID: 0}
+    name: OpenMarket
+    clip: {fileID: 8300000, guid: 3b6e09fc98894a5438a0bd143bd06148, type: 3}
+    Mix: {fileID: 3118042201472214731, guid: eb52a15d7d5e62f41b6ce6884ebe14dd, type: 2}
+    volume: 1
+    pitch: 1
+    playOnAwake: 0
+    loop: 0
+    applyMix: 1
+    source: {fileID: 0}
+    soundSlots: []
+    earlyDeat: 0
+    maxDistance: 500
+    minDistance: 1
   defaultControler: {fileID: 3084546780369102694, guid: ab672e40974c7184e80302ac15e10ae8, type: 3}

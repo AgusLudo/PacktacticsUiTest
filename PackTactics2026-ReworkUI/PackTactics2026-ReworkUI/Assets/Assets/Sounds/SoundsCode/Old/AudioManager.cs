@@ -9,13 +9,14 @@ public class AudioManager : MonoBehaviour
     public static AudioManager instance;
     public AudioMixerGroup mixer;
 
-    public SoundEffect[] Sounds;
+    //public SoundEffect[] Sounds;
+    public SoundDex soundDex;
 
     private void Awake()
     {
         instance = this;
 
-        foreach (var s in Sounds)
+        foreach (var s in soundDex.Sounds)
         {
             s.source = gameObject.AddComponent<AudioSource>();
             s.source.clip = s.clip;
@@ -32,7 +33,7 @@ public class AudioManager : MonoBehaviour
 
     public void ChangeParameters(string nombre, float pitch)
     {
-        SoundEffect s = Array.Find(Sounds, sound => sound.name == nombre);
+        SoundEffect s = Array.Find(soundDex.Sounds, sound => sound.name == nombre);
         if (s != null)
             s.source.pitch = pitch;
         else
@@ -41,7 +42,7 @@ public class AudioManager : MonoBehaviour
 
     public void ChangePitch(string nombre, float pitch, float volume)
     {
-        SoundEffect s = Array.Find(Sounds, sound => sound.name == nombre);
+        SoundEffect s = Array.Find(soundDex.Sounds, sound => sound.name == nombre);
         if (s != null)
         {
             s.source.pitch = pitch;
@@ -54,7 +55,7 @@ public class AudioManager : MonoBehaviour
 
     public void Play(string nombre)
     {
-        SoundEffect s = Array.Find(Sounds, sound => sound.name == nombre);
+        SoundEffect s = Array.Find(soundDex.Sounds, sound => sound.name == nombre);
         if(s != null) 
         {
             s.source.Play();
@@ -69,7 +70,7 @@ public class AudioManager : MonoBehaviour
     public void Stop(string nombre)
     {
         SoundEffect s = null;
-        foreach (var sound in Sounds)
+        foreach (var sound in soundDex.Sounds)
         {
             if (sound.name == nombre)
                 s = sound;
